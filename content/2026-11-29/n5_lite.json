@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "level": "n5_lite",
+  "title": "わたしのノート",
+  "text": "わたしのノートは緑色です。薄いですが、軽いです。中に好きな絵があります。とても大事なノートです。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "ノート", "basic_form": "ノート", "reading": "ノート", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "緑色", "basic_form": "緑色", "reading": "みどりいろ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "薄い", "basic_form": "薄い", "reading": "うすい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号" },
+    { "surface_form": "軽い", "basic_form": "軽い", "reading": "かるい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "中", "basic_form": "中", "reading": "なか", "pos": "名詞" },
+    { "surface_form": "に", "basic_form": "に", "reading": "に", "pos": "助詞" },
+    { "surface_form": "好きな", "basic_form": "好き", "reading": "すきな", "pos": "形容動詞" },
+    { "surface_form": "絵", "basic_form": "絵", "reading": "え", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "大事な", "basic_form": "大事", "reading": "だいじな", "pos": "形容動詞" },
+    { "surface_form": "ノート", "basic_form": "ノート", "reading": "ノート", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "ノート": { "meaning": "筆記本" },
+    "緑色": { "meaning": "綠色" },
+    "薄い": { "meaning": "薄的" },
+    "軽い": { "meaning": "輕的" },
+    "中": { "meaning": "裡面" },
+    "好き": { "meaning": "喜歡" },
+    "絵": { "meaning": "畫" },
+    "ある": { "meaning": "有、存在" },
+    "とても": { "meaning": "非常" },
+    "大事": { "meaning": "重要" }
+  },
+  "particles": {
+    "は": "主題標記，提示句子的主題",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "が": "可作主語標記，或接在です後面表示「雖然、但是」的轉折",
+    "に": "表示時間點、對象，或存在的場所"
+  },
+  "translations": [
+    [ { "text": "我的筆記本是綠色的。", "word": "ノート" } ],
+    [ { "text": "雖然很薄，但是很輕。", "word": "軽い" } ],
+    [ { "text": "裡面有我喜歡的畫。", "word": "ある" } ],
+    [ { "text": "是非常重要的筆記本。", "word": "大事" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 1, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった" },
+    { "sentence": 2, "pattern": "〜に（時間/対象/到達点）", "note": "表示時間點、動作對象、或到達的地點" },
+    { "sentence": 3, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" }
+  ]
+}
