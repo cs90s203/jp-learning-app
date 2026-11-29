@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "level": "n5_lite",
+  "title": "わたしの眼鏡",
+  "text": "わたしの眼鏡は黒いです。軽いですが、丈夫です。いつも鞄の中にあります。とても便利な眼鏡です。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "眼鏡", "basic_form": "眼鏡", "reading": "めがね", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "黒い", "basic_form": "黒い", "reading": "くろい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "軽い", "basic_form": "軽い", "reading": "かるい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号" },
+    { "surface_form": "丈夫", "basic_form": "丈夫", "reading": "じょうぶ", "pos": "形容動詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "いつも", "basic_form": "いつも", "reading": "いつも", "pos": "副詞" },
+    { "surface_form": "鞄", "basic_form": "鞄", "reading": "かばん", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "中", "basic_form": "中", "reading": "なか", "pos": "名詞" },
+    { "surface_form": "に", "basic_form": "に", "reading": "に", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "便利な", "basic_form": "便利", "reading": "べんりな", "pos": "形容動詞" },
+    { "surface_form": "眼鏡", "basic_form": "眼鏡", "reading": "めがね", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "眼鏡": { "meaning": "眼鏡" },
+    "黒い": { "meaning": "黑色的" },
+    "軽い": { "meaning": "輕的" },
+    "丈夫": { "meaning": "堅固、耐用" },
+    "いつも": { "meaning": "總是" },
+    "鞄": { "meaning": "包包" },
+    "中": { "meaning": "裡面" },
+    "ある": { "meaning": "有、存在" },
+    "とても": { "meaning": "非常" },
+    "便利": { "meaning": "方便" }
+  },
+  "particles": {
+    "は": "主題標記，提示句子的主題",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "が": "可作主語標記，或接在です後面表示「雖然、但是」的轉折",
+    "に": "表示時間點、對象，或存在的場所"
+  },
+  "translations": [
+    [ { "text": "我的眼鏡是黑色的。", "word": "眼鏡" } ],
+    [ { "text": "雖然很輕，但是很堅固。", "word": "丈夫" } ],
+    [ { "text": "一直放在包包裡面。", "word": "鞄" } ],
+    [ { "text": "是非常方便的眼鏡。", "word": "便利" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 1, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった" },
+    { "sentence": 2, "pattern": "〜に（時間/対象/到達点）", "note": "表示時間點、動作對象、或到達的地點" },
+    { "sentence": 3, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" }
+  ]
+}
