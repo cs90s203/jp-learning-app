@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-01",
+  "level": "n5",
+  "title": "図書館で本を借りた",
+  "text": "今日、近くの図書館で、おもしろそうな本を三冊借りた。カウンターの人がとても親切で、使い方を丁寧に教えてくれた。借りた本は分厚かったが、表紙の絵がかわいくて、読むのが楽しみになった。家に帰ってから、さっそく一冊目を開いてみた。",
+  "tokens": [
+    {
+      "surface_form": "今日",
+      "basic_form": "今日",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近く",
+      "basic_form": "近く",
+      "reading": "ちかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "図書館",
+      "basic_form": "図書館",
+      "reading": "としょかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "おもしろそうな",
+      "basic_form": "面白い",
+      "reading": "おもしろそうな",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "三冊",
+      "basic_form": "三冊",
+      "reading": "さんさつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "借りた",
+      "basic_form": "借りる",
+      "reading": "かりた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "カウンター",
+      "basic_form": "カウンター",
+      "reading": "かうんたー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "親切で",
+      "basic_form": "親切",
+      "reading": "しんせつで",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "使い方",
+      "basic_form": "使い方",
+      "reading": "つかいかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "丁寧に",
+      "basic_form": "丁寧",
+      "reading": "ていねいに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "教えて",
+      "basic_form": "教える",
+      "reading": "おしえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれた",
+      "basic_form": "くれる",
+      "reading": "くれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "借りた",
+      "basic_form": "借りる",
+      "reading": "かりた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "分厚かった",
+      "basic_form": "分厚い",
+      "reading": "ぶあつかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "表紙",
+      "basic_form": "表紙",
+      "reading": "ひょうし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "絵",
+      "basic_form": "絵",
+      "reading": "え",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かわいくて",
+      "basic_form": "かわいい",
+      "reading": "かわいくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "読む",
+      "basic_form": "読む",
+      "reading": "よむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しみ",
+      "basic_form": "楽しみ",
+      "reading": "たのしみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家",
+      "basic_form": "家",
+      "reading": "いえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰って",
+      "basic_form": "帰る",
+      "reading": "かえって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "さっそく",
+      "basic_form": "さっそく",
+      "reading": "さっそく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "一冊目",
+      "basic_form": "一冊目",
+      "reading": "いっさつめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "開いて",
+      "basic_form": "開く",
+      "reading": "ひらいて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みた",
+      "basic_form": "みる",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今日": {
+      "meaning": "今天"
+    },
+    "近く": {
+      "meaning": "附近"
+    },
+    "図書館": {
+      "meaning": "圖書館"
+    },
+    "面白い": {
+      "meaning": "有趣的"
+    },
+    "本": {
+      "meaning": "書"
+    },
+    "三冊": {
+      "meaning": "三本"
+    },
+    "借りる": {
+      "meaning": "借"
+    },
+    "カウンター": {
+      "meaning": "櫃檯"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "親切": {
+      "meaning": "親切"
+    },
+    "使い方": {
+      "meaning": "使用方法"
+    },
+    "丁寧": {
+      "meaning": "仔細、禮貌地"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "くれる": {
+      "meaning": "給（我）"
+    },
+    "分厚い": {
+      "meaning": "厚的"
+    },
+    "表紙": {
+      "meaning": "封面"
+    },
+    "絵": {
+      "meaning": "畫、插圖"
+    },
+    "かわいい": {
+      "meaning": "可愛的"
+    },
+    "読む": {
+      "meaning": "讀"
+    },
+    "楽しみ": {
+      "meaning": "期待、樂趣"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "家": {
+      "meaning": "家"
+    },
+    "帰る": {
+      "meaning": "回去"
+    },
+    "さっそく": {
+      "meaning": "馬上、立刻"
+    },
+    "一冊目": {
+      "meaning": "第一本"
+    },
+    "開く": {
+      "meaning": "打開"
+    },
+    "みる": {
+      "meaning": "嘗試（〜てみる）"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "を": "標示動作的對象",
+    "が": "標示句子的主語",
+    "は": "主題標記，提示句子的主題",
+    "に": "表示時間點、對象，或到達的地點",
+    "から": "「從〜」，起點"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天在附近的圖書館，借了三本看起來很有趣的書。",
+        "word": "図書館"
+      }
+    ],
+    [
+      {
+        "text": "櫃檯的人非常親切，仔細地教了我使用方法。",
+        "word": "親切"
+      }
+    ],
+    [
+      {
+        "text": "借的書雖然很厚，但封面的畫很可愛，讓我開始期待閱讀。",
+        "word": "かわいい"
+      }
+    ],
+    [
+      {
+        "text": "回家後，馬上翻開了第一本。",
+        "word": "一冊目"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜を（受詞標記）",
+      "note": "標示動作的對象"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜くて／〜で（形容詞て形）",
+      "note": "連接兩個形容詞子句，表示並列或原因"
+    },
+    {
+      "sentence": 2,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    },
+    {
+      "sentence": 3,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    }
+  ]
+}

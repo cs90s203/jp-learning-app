@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-01",
+  "level": "n4",
+  "title": "父との釣り",
+  "text": "先週の土曜日、父と近くの川へ釣りに行った。父は昔からよく釣りをしているので、道具の使い方も魚のいる場所もよく知っていた。わたしは何度も糸を垂らしたが、なかなか魚がかからなくて、少し焦った。それでも父がコツを教えてくれたり、一緒に待ってくれたりしたおかげで、最後には小さな魚を一匹釣ることができた。久しぶりに父とゆっくり話せて、とても楽しい一日だった。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "土曜日",
+      "basic_form": "土曜日",
+      "reading": "どようび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "父",
+      "basic_form": "父",
+      "reading": "ちち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "近く",
+      "basic_form": "近く",
+      "reading": "ちかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "川",
+      "basic_form": "川",
+      "reading": "かわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "釣り",
+      "basic_form": "釣り",
+      "reading": "つり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行った",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "父",
+      "basic_form": "父",
+      "reading": "ちち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "昔",
+      "basic_form": "昔",
+      "reading": "むかし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よく",
+      "basic_form": "よく",
+      "reading": "よく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "釣り",
+      "basic_form": "釣り",
+      "reading": "つり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "している",
+      "basic_form": "する",
+      "reading": "している",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "道具",
+      "basic_form": "道具",
+      "reading": "どうぐ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使い方",
+      "basic_form": "使い方",
+      "reading": "つかいかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "魚",
+      "basic_form": "魚",
+      "reading": "さかな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いる",
+      "basic_form": "いる",
+      "reading": "いる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "場所",
+      "basic_form": "場所",
+      "reading": "ばしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よく",
+      "basic_form": "よく",
+      "reading": "よく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "知っていた",
+      "basic_form": "知る",
+      "reading": "しっていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "何度",
+      "basic_form": "何度",
+      "reading": "なんど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "糸",
+      "basic_form": "糸",
+      "reading": "いと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "垂らした",
+      "basic_form": "垂らす",
+      "reading": "たらした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "なかなか",
+      "basic_form": "なかなか",
+      "reading": "なかなか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "魚",
+      "basic_form": "魚",
+      "reading": "さかな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かからなくて",
+      "basic_form": "かかる",
+      "reading": "かからなくて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "焦った",
+      "basic_form": "焦る",
+      "reading": "あせった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "それでも",
+      "basic_form": "それでも",
+      "reading": "それでも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "父",
+      "basic_form": "父",
+      "reading": "ちち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "コツ",
+      "basic_form": "コツ",
+      "reading": "こつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教えて",
+      "basic_form": "教える",
+      "reading": "おしえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれたり",
+      "basic_form": "くれる",
+      "reading": "くれたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一緒に",
+      "basic_form": "一緒に",
+      "reading": "いっしょに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "待って",
+      "basic_form": "待つ",
+      "reading": "まって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれたり",
+      "basic_form": "くれる",
+      "reading": "くれたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "おかげ",
+      "basic_form": "おかげ",
+      "reading": "おかげ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最後",
+      "basic_form": "最後",
+      "reading": "さいご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "小さな",
+      "basic_form": "小さな",
+      "reading": "ちいさな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "魚",
+      "basic_form": "魚",
+      "reading": "さかな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一匹",
+      "basic_form": "一匹",
+      "reading": "いっぴき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "釣る",
+      "basic_form": "釣る",
+      "reading": "つる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "久しぶりに",
+      "basic_form": "久しぶりに",
+      "reading": "ひさしぶりに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "父",
+      "basic_form": "父",
+      "reading": "ちち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ゆっくり",
+      "basic_form": "ゆっくり",
+      "reading": "ゆっくり",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "話せて",
+      "basic_form": "話す",
+      "reading": "はなせて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "楽しい",
+      "basic_form": "楽しい",
+      "reading": "たのしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "一日",
+      "basic_form": "一日",
+      "reading": "いちにち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上星期"
+    },
+    "土曜日": {
+      "meaning": "星期六"
+    },
+    "父": {
+      "meaning": "爸爸"
+    },
+    "近く": {
+      "meaning": "附近"
+    },
+    "川": {
+      "meaning": "河"
+    },
+    "釣り": {
+      "meaning": "釣魚"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "昔": {
+      "meaning": "以前"
+    },
+    "よく": {
+      "meaning": "經常"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "いる": {
+      "meaning": "有、在（生物存在）"
+    },
+    "道具": {
+      "meaning": "工具"
+    },
+    "使い方": {
+      "meaning": "使用方法"
+    },
+    "魚": {
+      "meaning": "魚"
+    },
+    "場所": {
+      "meaning": "地方"
+    },
+    "知る": {
+      "meaning": "知道"
+    },
+    "わたし": {
+      "meaning": "我"
+    },
+    "何度": {
+      "meaning": "好幾次"
+    },
+    "糸": {
+      "meaning": "釣線"
+    },
+    "垂らす": {
+      "meaning": "垂放、放下"
+    },
+    "なかなか": {
+      "meaning": "怎麼也（不）、不容易"
+    },
+    "かかる": {
+      "meaning": "上鉤、花費"
+    },
+    "少し": {
+      "meaning": "稍微"
+    },
+    "焦る": {
+      "meaning": "著急"
+    },
+    "それでも": {
+      "meaning": "即使如此"
+    },
+    "コツ": {
+      "meaning": "訣竅"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "くれる": {
+      "meaning": "給（我）"
+    },
+    "一緒に": {
+      "meaning": "一起"
+    },
+    "待つ": {
+      "meaning": "等待"
+    },
+    "おかげ": {
+      "meaning": "多虧"
+    },
+    "最後": {
+      "meaning": "最後"
+    },
+    "小さな": {
+      "meaning": "小的"
+    },
+    "一匹": {
+      "meaning": "一條（魚）"
+    },
+    "釣る": {
+      "meaning": "釣"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "できる": {
+      "meaning": "能夠、做到"
+    },
+    "久しぶりに": {
+      "meaning": "久違地"
+    },
+    "ゆっくり": {
+      "meaning": "悠閒地"
+    },
+    "話す": {
+      "meaning": "說話"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "楽しい": {
+      "meaning": "愉快的"
+    },
+    "一日": {
+      "meaning": "一天"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "と": "連接名詞表示「和」，或表示「跟誰一起」",
+    "へ": "表示移動的方向",
+    "に": "表示時間點、對象，或到達的地點",
+    "は": "主題標記，提示句子的主題",
+    "から": "「從〜」，表示起點或原因",
+    "を": "標示動作的對象",
+    "ので": "「因為〜」，客觀原因，比から更委婉/書面",
+    "も": "「也」",
+    "が": "標示句子的主語，或表示轉折「但是」",
+    "で": "表示動作發生的場所，或使用的方法/工具"
+  },
+  "translations": [
+    [
+      {
+        "text": "上星期六，我和爸爸去附近的河邊釣魚。",
+        "word": "釣り"
+      }
+    ],
+    [
+      {
+        "text": "爸爸從以前就常常釣魚，所以很清楚工具的用法和有魚的地方。",
+        "word": "知る"
+      }
+    ],
+    [
+      {
+        "text": "我試了好幾次放下釣線，但怎麼也釣不到魚，有點著急。",
+        "word": "焦る"
+      }
+    ],
+    [
+      {
+        "text": "即使如此，多虧爸爸教我訣竅、陪我一起等待，最後終於釣到了一條小魚。",
+        "word": "おかげ"
+      }
+    ],
+    [
+      {
+        "text": "久違地和爸爸悠閒地聊天，是非常愉快的一天。",
+        "word": "久しぶりに"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜ので（因為）",
+      "note": "客觀原因，比から更委婉/書面"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜てあげる／〜てくれる／〜てもらう",
+      "note": "授受表現（幫忙的方向性）"
+    }
+  ]
+}

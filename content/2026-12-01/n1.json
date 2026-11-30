@@ -1,0 +1,1520 @@
+{
+  "date": "2026-12-01",
+  "level": "n1",
+  "title": "残業規制の強化をめぐる議論",
+  "text": "長時間労働の是正を目的とした残業規制の強化をめぐる議論が、産業界と労働者の双方を巻き込んで続いている。推進派は、過労死等の労働災害を減らすためには罰則を伴う上限規制が不可欠であり、企業側の自主性に委ねるだけでは実効性に乏しいと主張する。これに対し経営側は、繁忙期の人員調整が利かなくなれば納期の遅延や品質の低下を招きかねず、特に人手不足に喘ぐ中小企業にとっては死活問題になりかねないと懸念を示す。双方の主張を踏まえれば、規制の強化そのものを否定する声は少ないものの、業種ごとの実情に応じた猶予期間の設定や、適正な価格転嫁を伴う取引慣行の是正なくしては、規制だけが先行し現場が疲弊するだけに終わりかねない。実際、下請け企業の間では、発注側の都合で短納期を押しつけられる商慣行が温存されたままでは、規制順守と経営存続の両立は困難だとの声も聞かれる。実効性のある制度設計に向けて、労使双方が歩み寄れるかが今後の焦点となる。",
+  "tokens": [
+    {
+      "surface_form": "長時間労働",
+      "basic_form": "長時間労働",
+      "reading": "ちょうじかんろうどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "是正",
+      "basic_form": "是正",
+      "reading": "ぜせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "目的",
+      "basic_form": "目的",
+      "reading": "もくてき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "残業規制",
+      "basic_form": "残業規制",
+      "reading": "ざんぎょうきせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強化",
+      "basic_form": "強化",
+      "reading": "きょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐる",
+      "basic_form": "巡る",
+      "reading": "めぐる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "産業界",
+      "basic_form": "産業界",
+      "reading": "さんぎょうかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "労働者",
+      "basic_form": "労働者",
+      "reading": "ろうどうしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "双方",
+      "basic_form": "双方",
+      "reading": "そうほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "巻き込んで",
+      "basic_form": "巻き込む",
+      "reading": "まきこんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "続いている",
+      "basic_form": "続く",
+      "reading": "つづいている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "推進派",
+      "basic_form": "推進派",
+      "reading": "すいしんは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "過労死",
+      "basic_form": "過労死",
+      "reading": "かろうし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "等",
+      "basic_form": "等",
+      "reading": "とう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "労働災害",
+      "basic_form": "労働災害",
+      "reading": "ろうどうさいがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "減らす",
+      "basic_form": "減らす",
+      "reading": "へらす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ため",
+      "basic_form": "ため",
+      "reading": "ため",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "罰則",
+      "basic_form": "罰則",
+      "reading": "ばっそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伴う",
+      "basic_form": "伴う",
+      "reading": "ともなう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "上限規制",
+      "basic_form": "上限規制",
+      "reading": "じょうげんきせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不可欠で",
+      "basic_form": "不可欠",
+      "reading": "ふかけつで",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "企業側",
+      "basic_form": "企業側",
+      "reading": "きぎょうがわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自主性",
+      "basic_form": "自主性",
+      "reading": "じしゅせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "委ねる",
+      "basic_form": "委ねる",
+      "reading": "ゆだねる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実効性",
+      "basic_form": "実効性",
+      "reading": "じっこうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "乏しい",
+      "basic_form": "乏しい",
+      "reading": "とぼしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "主張する",
+      "basic_form": "主張する",
+      "reading": "しゅちょうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これ",
+      "basic_form": "これ",
+      "reading": "これ",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対し",
+      "basic_form": "対する",
+      "reading": "たいし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "経営側",
+      "basic_form": "経営側",
+      "reading": "けいえいがわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "繁忙期",
+      "basic_form": "繁忙期",
+      "reading": "はんぼうき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人員調整",
+      "basic_form": "人員調整",
+      "reading": "じんいんちょうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "利かなくなれば",
+      "basic_form": "利く",
+      "reading": "きかなくなれば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "納期",
+      "basic_form": "納期",
+      "reading": "のうき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "遅延",
+      "basic_form": "遅延",
+      "reading": "ちえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "品質",
+      "basic_form": "品質",
+      "reading": "ひんしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "低下",
+      "basic_form": "低下",
+      "reading": "ていか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "招きかねず",
+      "basic_form": "招く",
+      "reading": "まねきかねず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "人手不足",
+      "basic_form": "人手不足",
+      "reading": "ひとでぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "喘ぐ",
+      "basic_form": "喘ぐ",
+      "reading": "あえぐ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "中小企業",
+      "basic_form": "中小企業",
+      "reading": "ちゅうしょうきぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "死活問題",
+      "basic_form": "死活問題",
+      "reading": "しかつもんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なりかねない",
+      "basic_form": "なる",
+      "reading": "なりかねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "懸念",
+      "basic_form": "懸念",
+      "reading": "けねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "示す",
+      "basic_form": "示す",
+      "reading": "しめす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "双方",
+      "basic_form": "双方",
+      "reading": "そうほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "主張",
+      "basic_form": "主張",
+      "reading": "しゅちょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "踏まえれば",
+      "basic_form": "踏まえる",
+      "reading": "ふまえれば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "規制",
+      "basic_form": "規制",
+      "reading": "きせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強化",
+      "basic_form": "強化",
+      "reading": "きょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "否定する",
+      "basic_form": "否定する",
+      "reading": "ひていする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少ない",
+      "basic_form": "少ない",
+      "reading": "すくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "ものの",
+      "basic_form": "ものの",
+      "reading": "ものの",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "業種",
+      "basic_form": "業種",
+      "reading": "ぎょうしゅ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ごとの",
+      "basic_form": "ごとの",
+      "reading": "ごとの",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実情",
+      "basic_form": "実情",
+      "reading": "じつじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "応じた",
+      "basic_form": "応じる",
+      "reading": "おうじた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "猶予期間",
+      "basic_form": "猶予期間",
+      "reading": "ゆうよきかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "設定",
+      "basic_form": "設定",
+      "reading": "せってい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "適正な",
+      "basic_form": "適正",
+      "reading": "てきせいな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "価格転嫁",
+      "basic_form": "価格転嫁",
+      "reading": "かかくてんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伴う",
+      "basic_form": "伴う",
+      "reading": "ともなう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "取引慣行",
+      "basic_form": "取引慣行",
+      "reading": "とりひきかんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "是正",
+      "basic_form": "是正",
+      "reading": "ぜせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "なくして",
+      "basic_form": "ない",
+      "reading": "なくして",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "規制",
+      "basic_form": "規制",
+      "reading": "きせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "先行し",
+      "basic_form": "先行する",
+      "reading": "せんこうし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "現場",
+      "basic_form": "現場",
+      "reading": "げんば",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "疲弊する",
+      "basic_form": "疲弊する",
+      "reading": "ひへいする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "終わりかねない",
+      "basic_form": "終わる",
+      "reading": "おわりかねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "下請け企業",
+      "basic_form": "下請け企業",
+      "reading": "したうけきぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "間",
+      "basic_form": "間",
+      "reading": "あいだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "発注側",
+      "basic_form": "発注側",
+      "reading": "はっちゅうがわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "都合",
+      "basic_form": "都合",
+      "reading": "つごう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "短納期",
+      "basic_form": "短納期",
+      "reading": "たんのうき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "押しつけられる",
+      "basic_form": "押しつける",
+      "reading": "おしつけられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "商慣行",
+      "basic_form": "商慣行",
+      "reading": "しょうかんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "温存された",
+      "basic_form": "温存する",
+      "reading": "おんぞんされた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "まま",
+      "basic_form": "まま",
+      "reading": "まま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "規制順守",
+      "basic_form": "規制順守",
+      "reading": "きせいじゅんしゅ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "経営存続",
+      "basic_form": "経営存続",
+      "reading": "けいえいそんぞく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "両立",
+      "basic_form": "両立",
+      "reading": "りょうりつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "困難",
+      "basic_form": "困難",
+      "reading": "こんなん",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "聞かれる",
+      "basic_form": "聞く",
+      "reading": "きかれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実効性",
+      "basic_form": "実効性",
+      "reading": "じっこうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "制度設計",
+      "basic_form": "制度設計",
+      "reading": "せいどせっけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "向けて",
+      "basic_form": "向ける",
+      "reading": "むけて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "労使双方",
+      "basic_form": "労使双方",
+      "reading": "ろうしそうほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "歩み寄れる",
+      "basic_form": "歩み寄る",
+      "reading": "あゆみよれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "焦点",
+      "basic_form": "焦点",
+      "reading": "しょうてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なる",
+      "basic_form": "なる",
+      "reading": "なる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "長時間労働": {
+      "meaning": "長時間勞動"
+    },
+    "是正": {
+      "meaning": "導正、糾正"
+    },
+    "目的": {
+      "meaning": "目的"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "残業規制": {
+      "meaning": "加班規制"
+    },
+    "強化": {
+      "meaning": "加強"
+    },
+    "巡る": {
+      "meaning": "圍繞"
+    },
+    "議論": {
+      "meaning": "議論"
+    },
+    "産業界": {
+      "meaning": "產業界"
+    },
+    "労働者": {
+      "meaning": "勞動者"
+    },
+    "双方": {
+      "meaning": "雙方"
+    },
+    "巻き込む": {
+      "meaning": "捲入、牽動"
+    },
+    "続く": {
+      "meaning": "持續"
+    },
+    "推進派": {
+      "meaning": "推動派"
+    },
+    "過労死": {
+      "meaning": "過勞死"
+    },
+    "等": {
+      "meaning": "等"
+    },
+    "労働災害": {
+      "meaning": "勞動災害"
+    },
+    "減らす": {
+      "meaning": "減少"
+    },
+    "ため": {
+      "meaning": "為了"
+    },
+    "罰則": {
+      "meaning": "罰則"
+    },
+    "伴う": {
+      "meaning": "伴隨"
+    },
+    "上限規制": {
+      "meaning": "上限規制"
+    },
+    "不可欠": {
+      "meaning": "不可或缺的"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "企業側": {
+      "meaning": "企業方"
+    },
+    "自主性": {
+      "meaning": "自主性"
+    },
+    "委ねる": {
+      "meaning": "委託、交由"
+    },
+    "実効性": {
+      "meaning": "實效性"
+    },
+    "乏しい": {
+      "meaning": "缺乏的"
+    },
+    "主張する": {
+      "meaning": "主張"
+    },
+    "これ": {
+      "meaning": "這個"
+    },
+    "対する": {
+      "meaning": "針對、對於"
+    },
+    "経営側": {
+      "meaning": "經營方"
+    },
+    "繁忙期": {
+      "meaning": "繁忙期"
+    },
+    "人員調整": {
+      "meaning": "人力調度"
+    },
+    "利く": {
+      "meaning": "有效、起作用"
+    },
+    "納期": {
+      "meaning": "交期"
+    },
+    "遅延": {
+      "meaning": "延遲"
+    },
+    "品質": {
+      "meaning": "品質"
+    },
+    "低下": {
+      "meaning": "下滑"
+    },
+    "招く": {
+      "meaning": "招致"
+    },
+    "特に": {
+      "meaning": "特別是"
+    },
+    "人手不足": {
+      "meaning": "人手不足"
+    },
+    "喘ぐ": {
+      "meaning": "苦於、喘息"
+    },
+    "中小企業": {
+      "meaning": "中小企業"
+    },
+    "死活問題": {
+      "meaning": "攸關存亡的問題"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "懸念": {
+      "meaning": "擔憂"
+    },
+    "示す": {
+      "meaning": "顯示、表明"
+    },
+    "主張": {
+      "meaning": "主張"
+    },
+    "踏まえる": {
+      "meaning": "根據、基於"
+    },
+    "規制": {
+      "meaning": "規制"
+    },
+    "その": {
+      "meaning": "那個"
+    },
+    "もの": {
+      "meaning": "（事、物）"
+    },
+    "否定する": {
+      "meaning": "否定"
+    },
+    "声": {
+      "meaning": "聲音、意見"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "業種": {
+      "meaning": "業種"
+    },
+    "実情": {
+      "meaning": "實情"
+    },
+    "応じる": {
+      "meaning": "因應、回應"
+    },
+    "猶予期間": {
+      "meaning": "緩衝期"
+    },
+    "設定": {
+      "meaning": "設定"
+    },
+    "適正": {
+      "meaning": "合理、適當的"
+    },
+    "価格転嫁": {
+      "meaning": "價格轉嫁"
+    },
+    "取引慣行": {
+      "meaning": "交易慣例"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "先行する": {
+      "meaning": "先行"
+    },
+    "現場": {
+      "meaning": "現場"
+    },
+    "疲弊する": {
+      "meaning": "疲弊、疲憊"
+    },
+    "終わる": {
+      "meaning": "結束"
+    },
+    "実際": {
+      "meaning": "事實上"
+    },
+    "下請け企業": {
+      "meaning": "下包企業"
+    },
+    "間": {
+      "meaning": "之間"
+    },
+    "発注側": {
+      "meaning": "發包方"
+    },
+    "都合": {
+      "meaning": "方便、情況"
+    },
+    "短納期": {
+      "meaning": "短交期"
+    },
+    "押しつける": {
+      "meaning": "強加、硬塞"
+    },
+    "商慣行": {
+      "meaning": "商業慣例"
+    },
+    "温存する": {
+      "meaning": "保留、維持原狀"
+    },
+    "まま": {
+      "meaning": "保持原狀"
+    },
+    "規制順守": {
+      "meaning": "遵守規制"
+    },
+    "経営存続": {
+      "meaning": "經營存續"
+    },
+    "両立": {
+      "meaning": "兩全、兼顧"
+    },
+    "困難": {
+      "meaning": "困難"
+    },
+    "聞く": {
+      "meaning": "聽到"
+    },
+    "制度設計": {
+      "meaning": "制度設計"
+    },
+    "向ける": {
+      "meaning": "朝向"
+    },
+    "労使双方": {
+      "meaning": "勞資雙方"
+    },
+    "歩み寄る": {
+      "meaning": "互相讓步、靠攏"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "焦点": {
+      "meaning": "焦點"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "を": "標示動作的對象",
+    "と": "引用內容，或表示「和」",
+    "が": "標示句子的主語",
+    "に": "表示時間點、對象，或到達的地點",
+    "は": "主題標記，提示句子的主題",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "や": "連接名詞表示「和」，列舉其中幾項",
+    "だけ": "「只有〜」，表示限定範圍",
+    "にとって": "「對〜來說」，立場觀點",
+    "ものの": "「雖然〜」，書面逆接",
+    "ごとの": "「每個〜的」",
+    "も": "「也」",
+    "か": "表示疑問或不確定"
+  },
+  "translations": [
+    [
+      {
+        "text": "以導正長時間勞動為目的的加班規制強化，其議論持續延燒，牽動著產業界與勞動者雙方。",
+        "word": "議論"
+      }
+    ],
+    [
+      {
+        "text": "推動派主張，為了減少過勞死等勞動災害，附帶罰則的上限規制不可或缺，僅仰賴企業的自主性將缺乏實效性。",
+        "word": "不可欠"
+      }
+    ],
+    [
+      {
+        "text": "對此，經營方則擔憂，一旦繁忙期的人力調度失去彈性，恐將招致交期延遲與品質下滑，對苦於人手不足的中小企業而言，甚至可能演變成攸關存亡的問題。",
+        "word": "死活問題"
+      }
+    ],
+    [
+      {
+        "text": "綜合雙方主張來看，否定加強規制本身的聲音並不多，但若不能依業種實情設定緩衝期，也不導正伴隨合理價格轉嫁的交易慣例，恐怕只會讓規制一味先行、使現場疲於奔命。",
+        "word": "猶予期間"
+      }
+    ],
+    [
+      {
+        "text": "事實上，下包企業之間也有聲音指出，若發包方一味壓短交期的商業慣例持續被維持，遵守規制與維持經營恐怕難以兩全。",
+        "word": "商慣行"
+      }
+    ],
+    [
+      {
+        "text": "為了打造具實效性的制度設計，勞資雙方能否相互讓步，將成為今後的焦點。",
+        "word": "歩み寄る"
+      }
+    ]
+  ],
+  "grammar_notes": []
+}

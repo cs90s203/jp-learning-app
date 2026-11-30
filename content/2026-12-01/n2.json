@@ -1,0 +1,1022 @@
+{
+  "date": "2026-12-01",
+  "level": "n2",
+  "title": "ワーケーションの広がり",
+  "text": "近年、旅行先やリゾート地で働きながら休暇を楽しむワーケーションという働き方が広がりつつある。コロナ禍をきっかけにリモートワークの環境が整ったことで、場所にとらわれずに働ける人が増えたことが背景にあるとされる。自治体の中には、地域活性化の観点からワーケーション向けの施設を整備し、企業の誘致に力を入れているところも少なくない。利用者にとっては、日常から離れた環境で気分転換をしながら生産性を高められるという利点がある一方、仕事と休暇の境界が曖昧になり、かえって気が休まらないという指摘も根強い。制度として定着させるには、労働時間の管理や費用負担のルールづくりが欠かせないだろう。",
+  "tokens": [
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "旅行先",
+      "basic_form": "旅行先",
+      "reading": "りょこうさき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "リゾート地",
+      "basic_form": "リゾート地",
+      "reading": "りぞーとち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "働きながら",
+      "basic_form": "働く",
+      "reading": "はたらきながら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "休暇",
+      "basic_form": "休暇",
+      "reading": "きゅうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しむ",
+      "basic_form": "楽しむ",
+      "reading": "たのしむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ワーケーション",
+      "basic_form": "ワーケーション",
+      "reading": "わーけーしょん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "働き方",
+      "basic_form": "働き方",
+      "reading": "はたらきかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がりつつある",
+      "basic_form": "広がる",
+      "reading": "ひろがりつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "コロナ禍",
+      "basic_form": "コロナ禍",
+      "reading": "ころなか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "リモートワーク",
+      "basic_form": "リモートワーク",
+      "reading": "りもーとわーく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "環境",
+      "basic_form": "環境",
+      "reading": "かんきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整った",
+      "basic_form": "整う",
+      "reading": "ととのった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "場所",
+      "basic_form": "場所",
+      "reading": "ばしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とらわれずに",
+      "basic_form": "とらわれる",
+      "reading": "とらわれずに",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "働ける",
+      "basic_form": "働く",
+      "reading": "はたらける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増えた",
+      "basic_form": "増える",
+      "reading": "ふえた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "される",
+      "basic_form": "する",
+      "reading": "される",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自治体",
+      "basic_form": "自治体",
+      "reading": "じちたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中",
+      "basic_form": "中",
+      "reading": "なか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地域活性化",
+      "basic_form": "地域活性化",
+      "reading": "ちいきかっせいか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "観点",
+      "basic_form": "観点",
+      "reading": "かんてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ワーケーション向け",
+      "basic_form": "ワーケーション向け",
+      "reading": "わーけーしょんむけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "施設",
+      "basic_form": "施設",
+      "reading": "しせつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整備し",
+      "basic_form": "整備する",
+      "reading": "せいびし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "誘致",
+      "basic_form": "誘致",
+      "reading": "ゆうち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "力",
+      "basic_form": "力",
+      "reading": "ちから",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "入れている",
+      "basic_form": "入れる",
+      "reading": "いれている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ところ",
+      "basic_form": "ところ",
+      "reading": "ところ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "利用者",
+      "basic_form": "利用者",
+      "reading": "りようしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "日常",
+      "basic_form": "日常",
+      "reading": "にちじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "離れた",
+      "basic_form": "離れる",
+      "reading": "はなれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "環境",
+      "basic_form": "環境",
+      "reading": "かんきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "気分転換",
+      "basic_form": "気分転換",
+      "reading": "きぶんてんかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "しながら",
+      "basic_form": "する",
+      "reading": "しながら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "生産性",
+      "basic_form": "生産性",
+      "reading": "せいさんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高められる",
+      "basic_form": "高める",
+      "reading": "たかめられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "利点",
+      "basic_form": "利点",
+      "reading": "りてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "一方",
+      "basic_form": "一方",
+      "reading": "いっぽう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "仕事",
+      "basic_form": "仕事",
+      "reading": "しごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休暇",
+      "basic_form": "休暇",
+      "reading": "きゅうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "境界",
+      "basic_form": "境界",
+      "reading": "きょうかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "曖昧に",
+      "basic_form": "曖昧",
+      "reading": "あいまいに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "なり",
+      "basic_form": "なる",
+      "reading": "なり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "かえって",
+      "basic_form": "かえって",
+      "reading": "かえって",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "気",
+      "basic_form": "気",
+      "reading": "き",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休まらない",
+      "basic_form": "休まる",
+      "reading": "やすまらない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "根強い",
+      "basic_form": "根強い",
+      "reading": "ねづよい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度",
+      "basic_form": "制度",
+      "reading": "せいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "として",
+      "basic_form": "として",
+      "reading": "として",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "定着させる",
+      "basic_form": "定着させる",
+      "reading": "ていちゃくさせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "労働時間",
+      "basic_form": "労働時間",
+      "reading": "ろうどうじかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "管理",
+      "basic_form": "管理",
+      "reading": "かんり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "費用負担",
+      "basic_form": "費用負担",
+      "reading": "ひようふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ルールづくり",
+      "basic_form": "ルールづくり",
+      "reading": "るーるづくり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "欠かせない",
+      "basic_form": "欠かす",
+      "reading": "かかせない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だろう",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "近年": {
+      "meaning": "近年"
+    },
+    "旅行先": {
+      "meaning": "旅行地"
+    },
+    "リゾート地": {
+      "meaning": "度假勝地"
+    },
+    "働く": {
+      "meaning": "工作"
+    },
+    "休暇": {
+      "meaning": "休假"
+    },
+    "楽しむ": {
+      "meaning": "享受"
+    },
+    "ワーケーション": {
+      "meaning": "工作度假（Workation）"
+    },
+    "働き方": {
+      "meaning": "工作方式"
+    },
+    "広がる": {
+      "meaning": "擴展、普及"
+    },
+    "コロナ禍": {
+      "meaning": "新冠疫情"
+    },
+    "きっかけ": {
+      "meaning": "契機、起因"
+    },
+    "リモートワーク": {
+      "meaning": "遠距工作"
+    },
+    "環境": {
+      "meaning": "環境"
+    },
+    "整う": {
+      "meaning": "完備、整頓好"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "場所": {
+      "meaning": "地方"
+    },
+    "とらわれる": {
+      "meaning": "被束縛、受限"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "自治体": {
+      "meaning": "地方自治體"
+    },
+    "中": {
+      "meaning": "當中"
+    },
+    "地域活性化": {
+      "meaning": "地域活化"
+    },
+    "観点": {
+      "meaning": "觀點"
+    },
+    "ワーケーション向け": {
+      "meaning": "面向工作度假的"
+    },
+    "施設": {
+      "meaning": "設施"
+    },
+    "整備する": {
+      "meaning": "整頓、建置"
+    },
+    "企業": {
+      "meaning": "企業"
+    },
+    "誘致": {
+      "meaning": "招攬、招商"
+    },
+    "力": {
+      "meaning": "力量、心力"
+    },
+    "入れる": {
+      "meaning": "投入"
+    },
+    "ところ": {
+      "meaning": "地方、情況"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "利用者": {
+      "meaning": "使用者"
+    },
+    "日常": {
+      "meaning": "日常"
+    },
+    "離れる": {
+      "meaning": "離開、遠離"
+    },
+    "気分転換": {
+      "meaning": "轉換心情"
+    },
+    "生産性": {
+      "meaning": "生產力"
+    },
+    "高める": {
+      "meaning": "提高"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "利点": {
+      "meaning": "優點"
+    },
+    "一方": {
+      "meaning": "另一方面"
+    },
+    "仕事": {
+      "meaning": "工作"
+    },
+    "境界": {
+      "meaning": "界線"
+    },
+    "曖昧": {
+      "meaning": "曖昧、模糊"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "かえって": {
+      "meaning": "反而"
+    },
+    "気": {
+      "meaning": "心情"
+    },
+    "休まる": {
+      "meaning": "得到休息、安心"
+    },
+    "指摘": {
+      "meaning": "指出、指摘"
+    },
+    "根強い": {
+      "meaning": "根深蒂固的"
+    },
+    "制度": {
+      "meaning": "制度"
+    },
+    "定着させる": {
+      "meaning": "使扎根、使固定下來"
+    },
+    "労働時間": {
+      "meaning": "勞動時間"
+    },
+    "管理": {
+      "meaning": "管理"
+    },
+    "費用負担": {
+      "meaning": "費用負擔"
+    },
+    "ルールづくり": {
+      "meaning": "制定規則"
+    },
+    "欠かす": {
+      "meaning": "缺少"
+    }
+  },
+  "particles": {
+    "や": "連接名詞表示「和」，列舉其中幾項",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "を": "標示動作的對象",
+    "と": "引用內容，或表示「和」",
+    "が": "標示句子的主語",
+    "に": "表示時間點、對象，或到達的地點",
+    "から": "「從〜」，表示起點或依據",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題標記，提示句子的主題",
+    "にとって": "「對〜來說」，立場觀點",
+    "も": "「也」",
+    "として": "「作為〜」的身分/立場"
+  },
+  "translations": [
+    [
+      {
+        "text": "近年，一邊在旅行地或度假勝地工作、一邊享受休假的「工作度假」這種工作方式正在擴展開來。",
+        "word": "ワーケーション"
+      }
+    ],
+    [
+      {
+        "text": "據說背景在於，新冠疫情為契機讓遠距工作的環境變得完備，不受地點限制也能工作的人增加了。",
+        "word": "きっかけ"
+      }
+    ],
+    [
+      {
+        "text": "在地方自治體當中，不少地方從地域活化的觀點出發，整頓面向工作度假的設施，並致力於招攬企業。",
+        "word": "地域活性化"
+      }
+    ],
+    [
+      {
+        "text": "對使用者而言，雖然有在脫離日常的環境中轉換心情、同時提高生產力的優點，但另一方面，工作與休假的界線變得模糊，也有不少人指出反而無法真正休息。",
+        "word": "気分転換"
+      }
+    ],
+    [
+      {
+        "text": "要讓它作為一種制度扎根下來，勞動時間的管理與費用負擔的規則制定都是不可或缺的。",
+        "word": "定着させる"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜をきっかけに",
+      "note": "「以〜為契機」"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜にとって",
+      "note": "「對〜來說」，立場觀點"
+    }
+  ]
+}
