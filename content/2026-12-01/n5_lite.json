@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-01",
+  "level": "n5_lite",
+  "title": "わたしの傘",
+  "text": "わたしの傘は赤いです。小さいですが、丈夫です。雨の日はいつも使います。とても大切な傘です。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "傘",
+      "basic_form": "傘",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "赤い",
+      "basic_form": "赤い",
+      "reading": "あかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "丈夫",
+      "basic_form": "丈夫",
+      "reading": "じょうぶ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "雨",
+      "basic_form": "雨",
+      "reading": "あめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "ひ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いつも",
+      "basic_form": "いつも",
+      "reading": "いつも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "使います",
+      "basic_form": "使う",
+      "reading": "つかいます",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "大切な",
+      "basic_form": "大切",
+      "reading": "たいせつな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "傘",
+      "basic_form": "傘",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "傘": {
+      "meaning": "傘"
+    },
+    "赤い": {
+      "meaning": "紅色的"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "丈夫": {
+      "meaning": "堅固、耐用"
+    },
+    "雨": {
+      "meaning": "雨"
+    },
+    "日": {
+      "meaning": "天、日子"
+    },
+    "いつも": {
+      "meaning": "總是"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "大切": {
+      "meaning": "重要、珍惜"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題標記，提示句子的主題",
+    "が": "可作主語標記，或接在です後面表示「雖然、但是」的轉折"
+  },
+  "translations": [
+    [
+      {
+        "text": "我的傘是紅色的。",
+        "word": "傘"
+      }
+    ],
+    [
+      {
+        "text": "雖然很小，但是很堅固。",
+        "word": "丈夫"
+      }
+    ],
+    [
+      {
+        "text": "下雨天我總是會用它。",
+        "word": "使う"
+      }
+    ],
+    [
+      {
+        "text": "是我非常珍惜的傘。",
+        "word": "大切"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜は〜です／〜ではありません",
+      "note": "「是」的肯定/否定敘述句"
+    },
+    {
+      "sentence": 1,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    },
+    {
+      "sentence": 2,
+      "pattern": "動詞ます形",
+      "note": "禮貌體現在式，肯定/否定/過去/過去否定四段變化"
+    },
+    {
+      "sentence": 3,
+      "pattern": "な形容詞（現在/否定/過去/過去否定）",
+      "note": "な形容詞加です的四段變化"
+    }
+  ]
+}

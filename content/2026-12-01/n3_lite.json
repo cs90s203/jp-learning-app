@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-01",
+  "level": "n3_lite",
+  "title": "囲碁を始めてみた",
+  "text": "半年ほど前から、囲碁を始めてみた。きっかけは、同僚が休み時間に楽しそうに打っているのを見たことだった。最初はルールがまったく分からず、簡単な本を読んでも頭に入らなかったが、実際に打ってみると少しずつ理解できるようになった。まだまだ弱いけれど、一手ごとに考える時間が、仕事の疲れを忘れさせてくれる。これからも続けていきたいと思っている。",
+  "tokens": [
+    {
+      "surface_form": "半年",
+      "basic_form": "半年",
+      "reading": "はんとし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ほど",
+      "basic_form": "ほど",
+      "reading": "ほど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "前",
+      "basic_form": "前",
+      "reading": "まえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "囲碁",
+      "basic_form": "囲碁",
+      "reading": "いご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "始めて",
+      "basic_form": "始める",
+      "reading": "はじめて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みた",
+      "basic_form": "みる",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "同僚",
+      "basic_form": "同僚",
+      "reading": "どうりょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休み時間",
+      "basic_form": "休み時間",
+      "reading": "やすみじかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しそうに",
+      "basic_form": "楽しい",
+      "reading": "たのしそうに",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "打っている",
+      "basic_form": "打つ",
+      "reading": "うっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見た",
+      "basic_form": "見る",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ルール",
+      "basic_form": "ルール",
+      "reading": "るーる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "まったく",
+      "basic_form": "まったく",
+      "reading": "まったく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "分からず",
+      "basic_form": "分かる",
+      "reading": "わからず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "簡単な",
+      "basic_form": "簡単",
+      "reading": "かんたんな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "読んで",
+      "basic_form": "読む",
+      "reading": "よんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "頭",
+      "basic_form": "頭",
+      "reading": "あたま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "入らなかった",
+      "basic_form": "入る",
+      "reading": "はいらなかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際に",
+      "basic_form": "実際に",
+      "reading": "じっさいに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "打って",
+      "basic_form": "打つ",
+      "reading": "うって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みる",
+      "basic_form": "みる",
+      "reading": "みる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "ずつ",
+      "basic_form": "ずつ",
+      "reading": "ずつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "理解できる",
+      "basic_form": "理解できる",
+      "reading": "りかいできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ように",
+      "basic_form": "ように",
+      "reading": "ように",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "まだまだ",
+      "basic_form": "まだまだ",
+      "reading": "まだまだ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "弱い",
+      "basic_form": "弱い",
+      "reading": "よわい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "けれど",
+      "basic_form": "けれど",
+      "reading": "けれど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一手",
+      "basic_form": "一手",
+      "reading": "いって",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ごとに",
+      "basic_form": "ごとに",
+      "reading": "ごとに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "考える",
+      "basic_form": "考える",
+      "reading": "かんがえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "時間",
+      "basic_form": "時間",
+      "reading": "じかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "仕事",
+      "basic_form": "仕事",
+      "reading": "しごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "疲れ",
+      "basic_form": "疲れ",
+      "reading": "つかれ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "忘れさせて",
+      "basic_form": "忘れる",
+      "reading": "わすれさせて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれる",
+      "basic_form": "くれる",
+      "reading": "くれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これから",
+      "basic_form": "これから",
+      "reading": "これから",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "続けて",
+      "basic_form": "続ける",
+      "reading": "つづけて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いきたい",
+      "basic_form": "いく",
+      "reading": "いきたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思っている",
+      "basic_form": "思う",
+      "reading": "おもっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "半年": {
+      "meaning": "半年"
+    },
+    "前": {
+      "meaning": "之前"
+    },
+    "囲碁": {
+      "meaning": "圍棋"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "みる": {
+      "meaning": "嘗試（〜てみる）"
+    },
+    "きっかけ": {
+      "meaning": "契機、起因"
+    },
+    "同僚": {
+      "meaning": "同事"
+    },
+    "休み時間": {
+      "meaning": "休息時間"
+    },
+    "楽しい": {
+      "meaning": "開心的"
+    },
+    "打つ": {
+      "meaning": "下（棋）"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "最初": {
+      "meaning": "一開始"
+    },
+    "ルール": {
+      "meaning": "規則"
+    },
+    "まったく": {
+      "meaning": "完全（不）"
+    },
+    "分かる": {
+      "meaning": "明白、理解"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "本": {
+      "meaning": "書"
+    },
+    "読む": {
+      "meaning": "讀"
+    },
+    "頭": {
+      "meaning": "頭腦"
+    },
+    "入る": {
+      "meaning": "進入"
+    },
+    "実際に": {
+      "meaning": "實際上"
+    },
+    "少し": {
+      "meaning": "稍微"
+    },
+    "理解できる": {
+      "meaning": "能夠理解"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "まだまだ": {
+      "meaning": "還、仍然"
+    },
+    "弱い": {
+      "meaning": "弱的"
+    },
+    "一手": {
+      "meaning": "一手棋"
+    },
+    "考える": {
+      "meaning": "思考"
+    },
+    "時間": {
+      "meaning": "時間"
+    },
+    "仕事": {
+      "meaning": "工作"
+    },
+    "疲れ": {
+      "meaning": "疲憊"
+    },
+    "忘れる": {
+      "meaning": "忘記"
+    },
+    "くれる": {
+      "meaning": "為（我）做、給（我）"
+    },
+    "これから": {
+      "meaning": "今後"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "いく": {
+      "meaning": "（持續）下去"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    }
+  },
+  "particles": {
+    "ほど": "表示大約的程度，「大約〜」",
+    "から": "「從〜」，表示起點",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "を": "標示動作的對象",
+    "は": "主題標記，提示句子的主題",
+    "が": "標示句子的主語",
+    "に": "表示時間點、對象，或到達的地點",
+    "も": "「也」",
+    "と": "表示「一〜就〜」的條件關係，或引用內容",
+    "けれど": "「雖然、但是」的轉折",
+    "ごとに": "「每當〜」",
+    "ように": "逐漸變得〜的樣子，常接〜ようになる"
+  },
+  "translations": [
+    [
+      {
+        "text": "大約半年前，我開始嘗試學圍棋。",
+        "word": "囲碁"
+      }
+    ],
+    [
+      {
+        "text": "契機是看到同事在休息時間開心地下棋。",
+        "word": "きっかけ"
+      }
+    ],
+    [
+      {
+        "text": "一開始完全不懂規則，就算讀簡單的書也記不住，但實際下棋之後漸漸能理解了。",
+        "word": "理解できる"
+      }
+    ],
+    [
+      {
+        "text": "雖然還很弱，但每下一手都要思考的這段時間，能讓我忘記工作的疲憊。",
+        "word": "一手"
+      }
+    ],
+    [
+      {
+        "text": "我想今後也要繼續下去。",
+        "word": "続ける"
+      }
+    ]
+  ],
+  "grammar_notes": []
+}

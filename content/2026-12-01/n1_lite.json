@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-01",
+  "level": "n1_lite",
+  "title": "獣医師不足をめぐる課題",
+  "text": "地方の動物病院を中心に、獣医師不足が深刻な課題となっている。ペットを飼う世帯が増え続けている一方、獣医師の多くは都市部の病院や、より待遇のよい分野に集中する傾向があり、地方では一人の獣医師が広範囲の診療を担わざるを得ない状況に置かれている。夜間や休日の緊急対応に追われ、心身ともに疲弊して離職する例も少なくないという。さらに、家畜を扱う産業動物分野では担い手の減少がより顕著で、地域の畜産業そのものが立ち行かなくなる懸念も指摘されている。背景には、長時間労働に見合うだけの報酬が得られていないという構造的な問題があり、待遇改善なくして人材の定着は望めないとの指摘もある。行政による支援策の拡充が急がれる。",
+  "tokens": [
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "動物病院",
+      "basic_form": "動物病院",
+      "reading": "どうぶつびょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中心",
+      "basic_form": "中心",
+      "reading": "ちゅうしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "獣医師",
+      "basic_form": "獣医師",
+      "reading": "じゅういし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "不足",
+      "basic_form": "不足",
+      "reading": "ふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "深刻な",
+      "basic_form": "深刻",
+      "reading": "しんこくな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっている",
+      "basic_form": "なる",
+      "reading": "なっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ペット",
+      "basic_form": "ペット",
+      "reading": "ぺっと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "飼う",
+      "basic_form": "飼う",
+      "reading": "かう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "世帯",
+      "basic_form": "世帯",
+      "reading": "せたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増え続けている",
+      "basic_form": "増え続ける",
+      "reading": "ふえつづけている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "一方",
+      "basic_form": "一方",
+      "reading": "いっぽう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "獣医師",
+      "basic_form": "獣医師",
+      "reading": "じゅういし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多く",
+      "basic_form": "多く",
+      "reading": "おおく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "病院",
+      "basic_form": "病院",
+      "reading": "びょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "待遇",
+      "basic_form": "待遇",
+      "reading": "たいぐう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よい",
+      "basic_form": "よい",
+      "reading": "よい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "分野",
+      "basic_form": "分野",
+      "reading": "ぶんや",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "集中する",
+      "basic_form": "集中する",
+      "reading": "しゅうちゅうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "傾向",
+      "basic_form": "傾向",
+      "reading": "けいこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一人",
+      "basic_form": "一人",
+      "reading": "ひとり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "獣医師",
+      "basic_form": "獣医師",
+      "reading": "じゅういし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広範囲",
+      "basic_form": "広範囲",
+      "reading": "こうはんい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "診療",
+      "basic_form": "診療",
+      "reading": "しんりょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "担わざる",
+      "basic_form": "担う",
+      "reading": "になわざる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "得ない",
+      "basic_form": "得る",
+      "reading": "えない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "状況",
+      "basic_form": "状況",
+      "reading": "じょうきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "置かれている",
+      "basic_form": "置く",
+      "reading": "おかれている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "夜間",
+      "basic_form": "夜間",
+      "reading": "やかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休日",
+      "basic_form": "休日",
+      "reading": "きゅうじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "緊急対応",
+      "basic_form": "緊急対応",
+      "reading": "きんきゅうたいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "追われ",
+      "basic_form": "追う",
+      "reading": "おわれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "心身",
+      "basic_form": "心身",
+      "reading": "しんしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "とも",
+      "basic_form": "とも",
+      "reading": "とも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "疲弊して",
+      "basic_form": "疲弊する",
+      "reading": "ひへいして",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "離職する",
+      "basic_form": "離職する",
+      "reading": "りしょくする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "例",
+      "basic_form": "例",
+      "reading": "れい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家畜",
+      "basic_form": "家畜",
+      "reading": "かちく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "扱う",
+      "basic_form": "扱う",
+      "reading": "あつかう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "産業動物分野",
+      "basic_form": "産業動物分野",
+      "reading": "さんぎょうどうぶつぶんや",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "担い手",
+      "basic_form": "担い手",
+      "reading": "にないて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "減少",
+      "basic_form": "減少",
+      "reading": "げんしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "顕著で",
+      "basic_form": "顕著",
+      "reading": "けんちょで",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地域",
+      "basic_form": "地域",
+      "reading": "ちいき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "畜産業",
+      "basic_form": "畜産業",
+      "reading": "ちくさんぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "立ち行かなくなる",
+      "basic_form": "立ち行く",
+      "reading": "たちゆかなくなる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "懸念",
+      "basic_form": "懸念",
+      "reading": "けねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘されている",
+      "basic_form": "指摘する",
+      "reading": "してきされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "長時間労働",
+      "basic_form": "長時間労働",
+      "reading": "ちょうじかんろうどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見合う",
+      "basic_form": "見合う",
+      "reading": "みあう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "報酬",
+      "basic_form": "報酬",
+      "reading": "ほうしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "得られていない",
+      "basic_form": "得る",
+      "reading": "えられていない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "構造的な",
+      "basic_form": "構造的",
+      "reading": "こうぞうてきな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "問題",
+      "basic_form": "問題",
+      "reading": "もんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "待遇改善",
+      "basic_form": "待遇改善",
+      "reading": "たいぐうかいぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "なくして",
+      "basic_form": "ない",
+      "reading": "なくして",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "人材",
+      "basic_form": "人材",
+      "reading": "じんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "定着",
+      "basic_form": "定着",
+      "reading": "ていちゃく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "望めない",
+      "basic_form": "望む",
+      "reading": "のぞめない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "行政",
+      "basic_form": "行政",
+      "reading": "ぎょうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よる",
+      "basic_form": "よる",
+      "reading": "よる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "支援策",
+      "basic_form": "支援策",
+      "reading": "しえんさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "拡充",
+      "basic_form": "拡充",
+      "reading": "かくじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急がれる",
+      "basic_form": "急ぐ",
+      "reading": "いそがれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "地方": {
+      "meaning": "地方"
+    },
+    "動物病院": {
+      "meaning": "動物醫院"
+    },
+    "中心": {
+      "meaning": "中心"
+    },
+    "獣医師": {
+      "meaning": "獸醫師"
+    },
+    "不足": {
+      "meaning": "不足"
+    },
+    "深刻": {
+      "meaning": "嚴重的"
+    },
+    "課題": {
+      "meaning": "課題"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "ペット": {
+      "meaning": "寵物"
+    },
+    "飼う": {
+      "meaning": "飼養"
+    },
+    "世帯": {
+      "meaning": "家庭、戶"
+    },
+    "増え続ける": {
+      "meaning": "持續增加"
+    },
+    "一方": {
+      "meaning": "另一方面"
+    },
+    "多く": {
+      "meaning": "多數"
+    },
+    "都市部": {
+      "meaning": "都市地區"
+    },
+    "病院": {
+      "meaning": "醫院"
+    },
+    "より": {
+      "meaning": "更、較"
+    },
+    "待遇": {
+      "meaning": "待遇"
+    },
+    "よい": {
+      "meaning": "好的"
+    },
+    "分野": {
+      "meaning": "領域"
+    },
+    "集中する": {
+      "meaning": "集中"
+    },
+    "傾向": {
+      "meaning": "傾向"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "一人": {
+      "meaning": "一人"
+    },
+    "広範囲": {
+      "meaning": "廣泛範圍"
+    },
+    "診療": {
+      "meaning": "診療"
+    },
+    "担う": {
+      "meaning": "承擔"
+    },
+    "得る": {
+      "meaning": "獲得"
+    },
+    "状況": {
+      "meaning": "狀況"
+    },
+    "置く": {
+      "meaning": "放置、置於"
+    },
+    "夜間": {
+      "meaning": "夜間"
+    },
+    "休日": {
+      "meaning": "假日"
+    },
+    "緊急対応": {
+      "meaning": "緊急應對"
+    },
+    "追う": {
+      "meaning": "追趕、追逐"
+    },
+    "心身": {
+      "meaning": "身心"
+    },
+    "とも": {
+      "meaning": "都、一起"
+    },
+    "疲弊する": {
+      "meaning": "疲憊、疲弊"
+    },
+    "離職する": {
+      "meaning": "離職"
+    },
+    "例": {
+      "meaning": "例子"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "さらに": {
+      "meaning": "此外、更"
+    },
+    "家畜": {
+      "meaning": "家畜"
+    },
+    "扱う": {
+      "meaning": "處理、經手"
+    },
+    "産業動物分野": {
+      "meaning": "產業動物領域"
+    },
+    "担い手": {
+      "meaning": "擔綱者、承擔的人"
+    },
+    "減少": {
+      "meaning": "減少"
+    },
+    "顕著": {
+      "meaning": "顯著的"
+    },
+    "地域": {
+      "meaning": "地區"
+    },
+    "畜産業": {
+      "meaning": "畜產業"
+    },
+    "その": {
+      "meaning": "那個"
+    },
+    "もの": {
+      "meaning": "（事、物）"
+    },
+    "立ち行く": {
+      "meaning": "維持下去、運作下去"
+    },
+    "懸念": {
+      "meaning": "擔憂"
+    },
+    "指摘する": {
+      "meaning": "指出"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "長時間労働": {
+      "meaning": "長時間勞動"
+    },
+    "見合う": {
+      "meaning": "相稱、相符"
+    },
+    "報酬": {
+      "meaning": "報酬"
+    },
+    "構造的": {
+      "meaning": "結構性的"
+    },
+    "問題": {
+      "meaning": "問題"
+    },
+    "待遇改善": {
+      "meaning": "待遇改善"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "人材": {
+      "meaning": "人才"
+    },
+    "定着": {
+      "meaning": "扎根、留任"
+    },
+    "望む": {
+      "meaning": "期望"
+    },
+    "指摘": {
+      "meaning": "指出、指摘意見"
+    },
+    "行政": {
+      "meaning": "行政（機關）"
+    },
+    "よる": {
+      "meaning": "依據、根據"
+    },
+    "支援策": {
+      "meaning": "支援措施"
+    },
+    "拡充": {
+      "meaning": "擴充"
+    },
+    "急ぐ": {
+      "meaning": "加快、急迫"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "を": "標示動作的對象",
+    "に": "表示時間點、對象，或到達的地點",
+    "が": "標示句子的主語",
+    "と": "引用內容，或表示「變成〜」的結果",
+    "や": "連接名詞表示「和」，列舉其中幾項",
+    "は": "主題標記，提示句子的主題",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "だけ": "「只有〜」，表示限定範圍",
+    "も": "「也」"
+  },
+  "translations": [
+    [
+      {
+        "text": "以地方的動物醫院為中心，獸醫師不足已成為嚴重的課題。",
+        "word": "獣医師"
+      }
+    ],
+    [
+      {
+        "text": "飼養寵物的家庭持續增加，但另一方面，多數獸醫師集中在都市地區的醫院，或待遇較好的領域，導致地方上常常由一位獸醫師被迫承擔廣泛範圍的診療。",
+        "word": "担う"
+      }
+    ],
+    [
+      {
+        "text": "由於被夜間和假日的緊急應對追著跑，身心俱疲而離職的例子也不少。",
+        "word": "疲弊する"
+      }
+    ],
+    [
+      {
+        "text": "此外，在處理家畜的產業動物領域，承擔人力的減少更為顯著，也有人擔憂地方的畜產業本身恐將無法維持下去。",
+        "word": "担い手"
+      }
+    ],
+    [
+      {
+        "text": "背景在於存在著結構性問題：薪酬與長時間勞動不相稱，而若不改善待遇，便難以期待人才留任。",
+        "word": "見合う"
+      }
+    ],
+    [
+      {
+        "text": "亟需加快行政方面支援措施的擴充。",
+        "word": "拡充"
+      }
+    ]
+  ],
+  "grammar_notes": []
+}
