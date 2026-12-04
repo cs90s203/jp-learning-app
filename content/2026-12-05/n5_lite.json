@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "level": "n5_lite",
+  "title": "わたしの筆箱",
+  "text": "わたしの筆箱は青いです。中に鉛筆が五本あります。消しゴムも一つあります。とても便利です。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "筆箱", "basic_form": "筆箱", "reading": "ふでばこ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "青い", "basic_form": "青い", "reading": "あおい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "中", "basic_form": "中", "reading": "なか", "pos": "名詞" },
+    { "surface_form": "に", "basic_form": "に", "reading": "に", "pos": "助詞" },
+    { "surface_form": "鉛筆", "basic_form": "鉛筆", "reading": "えんぴつ", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "五本", "basic_form": "五本", "reading": "ごほん", "pos": "名詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "消しゴム", "basic_form": "消しゴム", "reading": "けしゴム", "pos": "名詞" },
+    { "surface_form": "も", "basic_form": "も", "reading": "も", "pos": "助詞" },
+    { "surface_form": "一つ", "basic_form": "一つ", "reading": "ひとつ", "pos": "名詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "便利", "basic_form": "便利", "reading": "べんり", "pos": "形容動詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "筆箱": { "meaning": "筆盒" },
+    "青い": { "meaning": "藍色的" },
+    "中": { "meaning": "裡面" },
+    "鉛筆": { "meaning": "鉛筆" },
+    "五本": { "meaning": "五支" },
+    "ある": { "meaning": "有、在（表示存在）" },
+    "消しゴム": { "meaning": "橡皮擦" },
+    "一つ": { "meaning": "一個" },
+    "とても": { "meaning": "非常" },
+    "便利": { "meaning": "方便" }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題標記，提示句子的主題",
+    "に": "表示事物存在的場所",
+    "が": "標示句子的主語",
+    "も": "「也」，會取代が/を，但と、で等助詞保留"
+  },
+  "translations": [
+    [ { "text": "我的筆盒是藍色的。", "word": "筆箱" } ],
+    [ { "text": "裡面有五支鉛筆。", "word": "鉛筆" } ],
+    [ { "text": "也有一個橡皮擦。", "word": "消しゴム" } ],
+    [ { "text": "非常方便。", "word": "便利" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 1, "pattern": "〜に（時間/對象/到達點）", "note": "表示時間點、動作對象、或到達的地點" },
+    { "sentence": 2, "pattern": "〜も（也）", "note": "「也」，會取代が/を，但と、で等助詞保留" },
+    { "sentence": 3, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" }
+  ]
+}
