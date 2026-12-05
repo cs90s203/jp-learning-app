@@ -1,0 +1,1043 @@
+{
+  "date": "2026-12-06",
+  "level": "n2",
+  "title": "ジョブ型雇用の広がり",
+  "text": "日本の企業ではこれまで、仕事内容を限定せずに人材を採用し、異動や転勤を通じて育成する「メンバーシップ型雇用」が主流だった。しかし近年、担当する職務や必要なスキルをあらかじめ明確にした上で採用する「ジョブ型雇用」を導入する企業が増えつつある。背景には、専門人材を確保したい企業側の事情に加え、年功序列にとらわれず実力に応じて評価されたいという働き手の意識の変化もあるとされる。もっとも、導入したからといって、すぐに成果が上がるわけではない。評価制度や賃金体系を一から見直す必要があり、形だけの導入にとどまる企業も少なくない。今後は、どこまで制度を実質的に機能させられるかが問われるだろう。",
+  "tokens": [
+    {
+      "surface_form": "日本",
+      "basic_form": "日本",
+      "reading": "にほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "これまで",
+      "basic_form": "これまで",
+      "reading": "これまで",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "仕事内容",
+      "basic_form": "仕事内容",
+      "reading": "しごとないよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "限定せずに",
+      "basic_form": "限定する",
+      "reading": "げんていせずに",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人材",
+      "basic_form": "人材",
+      "reading": "じんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "採用し",
+      "basic_form": "採用する",
+      "reading": "さいようし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "異動",
+      "basic_form": "異動",
+      "reading": "いどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "転勤",
+      "basic_form": "転勤",
+      "reading": "てんきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を通じて",
+      "basic_form": "を通じて",
+      "reading": "をつうじて",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "育成する",
+      "basic_form": "育成する",
+      "reading": "いくせいする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "メンバーシップ型雇用",
+      "basic_form": "メンバーシップ型雇用",
+      "reading": "めんばーしっぷがたこよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "主流",
+      "basic_form": "主流",
+      "reading": "しゅりゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "しかし",
+      "basic_form": "しかし",
+      "reading": "しかし",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "担当する",
+      "basic_form": "担当する",
+      "reading": "たんとうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "職務",
+      "basic_form": "職務",
+      "reading": "しょくむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "必要な",
+      "basic_form": "必要",
+      "reading": "ひつような",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "スキル",
+      "basic_form": "スキル",
+      "reading": "すきる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あらかじめ",
+      "basic_form": "あらかじめ",
+      "reading": "あらかじめ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "明確",
+      "basic_form": "明確",
+      "reading": "めいかく",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "上",
+      "basic_form": "上",
+      "reading": "うえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "採用する",
+      "basic_form": "採用する",
+      "reading": "さいようする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ジョブ型雇用",
+      "basic_form": "ジョブ型雇用",
+      "reading": "じょぶがたこよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "導入する",
+      "basic_form": "導入する",
+      "reading": "どうにゅうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増えつつある",
+      "basic_form": "増える",
+      "reading": "ふえつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "専門人材",
+      "basic_form": "専門人材",
+      "reading": "せんもんじんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "確保したい",
+      "basic_form": "確保する",
+      "reading": "かくほしたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "企業側",
+      "basic_form": "企業側",
+      "reading": "きぎょうがわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "事情",
+      "basic_form": "事情",
+      "reading": "じじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "加え",
+      "basic_form": "加える",
+      "reading": "くわえ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "年功序列",
+      "basic_form": "年功序列",
+      "reading": "ねんこうじょれつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とらわれず",
+      "basic_form": "とらわれる",
+      "reading": "とらわれず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "実力",
+      "basic_form": "実力",
+      "reading": "じつりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に応じて",
+      "basic_form": "に応じて",
+      "reading": "におうじて",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "評価されたい",
+      "basic_form": "評価する",
+      "reading": "ひょうかされたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "働き手",
+      "basic_form": "働き手",
+      "reading": "はたらきて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "意識",
+      "basic_form": "意識",
+      "reading": "いしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "変化",
+      "basic_form": "変化",
+      "reading": "へんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "される",
+      "basic_form": "する",
+      "reading": "される",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もっとも",
+      "basic_form": "もっとも",
+      "reading": "もっとも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "導入した",
+      "basic_form": "導入する",
+      "reading": "どうにゅうした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いって",
+      "basic_form": "いう",
+      "reading": "いって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すぐに",
+      "basic_form": "すぐ",
+      "reading": "すぐに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "成果",
+      "basic_form": "成果",
+      "reading": "せいか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "上がる",
+      "basic_form": "上がる",
+      "reading": "あがる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "わけ",
+      "basic_form": "わけ",
+      "reading": "わけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ない",
+      "basic_form": "ない",
+      "reading": "ない",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "評価制度",
+      "basic_form": "評価制度",
+      "reading": "ひょうかせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "賃金体系",
+      "basic_form": "賃金体系",
+      "reading": "ちんぎんたいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一から",
+      "basic_form": "一から",
+      "reading": "いちから",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "見直す",
+      "basic_form": "見直す",
+      "reading": "みなおす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "必要",
+      "basic_form": "必要",
+      "reading": "ひつよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "形",
+      "basic_form": "形",
+      "reading": "かたち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "導入",
+      "basic_form": "導入",
+      "reading": "どうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とどまる",
+      "basic_form": "とどまる",
+      "reading": "とどまる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "どこまで",
+      "basic_form": "どこまで",
+      "reading": "どこまで",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "制度",
+      "basic_form": "制度",
+      "reading": "せいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実質的に",
+      "basic_form": "実質的",
+      "reading": "じっしつてきに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "機能させられる",
+      "basic_form": "機能する",
+      "reading": "きのうさせられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "問われる",
+      "basic_form": "問う",
+      "reading": "とわれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だろう",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "日本": {
+      "meaning": "日本"
+    },
+    "企業": {
+      "meaning": "企業"
+    },
+    "これまで": {
+      "meaning": "至今為止"
+    },
+    "仕事内容": {
+      "meaning": "工作內容"
+    },
+    "限定する": {
+      "meaning": "限定"
+    },
+    "人材": {
+      "meaning": "人才"
+    },
+    "採用する": {
+      "meaning": "錄用、採用"
+    },
+    "異動": {
+      "meaning": "職位調動"
+    },
+    "転勤": {
+      "meaning": "調職、調任"
+    },
+    "育成する": {
+      "meaning": "培育"
+    },
+    "メンバーシップ型雇用": {
+      "meaning": "成員型雇用"
+    },
+    "主流": {
+      "meaning": "主流"
+    },
+    "しかし": {
+      "meaning": "但是"
+    },
+    "近年": {
+      "meaning": "近年"
+    },
+    "担当する": {
+      "meaning": "負責"
+    },
+    "職務": {
+      "meaning": "職務"
+    },
+    "必要": {
+      "meaning": "必要的"
+    },
+    "スキル": {
+      "meaning": "技能"
+    },
+    "あらかじめ": {
+      "meaning": "事先"
+    },
+    "明確": {
+      "meaning": "明確"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "上": {
+      "meaning": "之後、基礎上"
+    },
+    "ジョブ型雇用": {
+      "meaning": "職務型雇用"
+    },
+    "導入する": {
+      "meaning": "導入、引進"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "専門人材": {
+      "meaning": "專業人才"
+    },
+    "確保する": {
+      "meaning": "確保"
+    },
+    "企業側": {
+      "meaning": "企業方"
+    },
+    "事情": {
+      "meaning": "原因、情況"
+    },
+    "加える": {
+      "meaning": "加上、附加"
+    },
+    "年功序列": {
+      "meaning": "論資排輩制度"
+    },
+    "とらわれる": {
+      "meaning": "受到束縛"
+    },
+    "実力": {
+      "meaning": "實力"
+    },
+    "評価する": {
+      "meaning": "評價"
+    },
+    "働き手": {
+      "meaning": "勞動者"
+    },
+    "意識": {
+      "meaning": "意識"
+    },
+    "変化": {
+      "meaning": "變化"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "もっとも": {
+      "meaning": "不過、話雖如此"
+    },
+    "いう": {
+      "meaning": "說"
+    },
+    "すぐ": {
+      "meaning": "馬上"
+    },
+    "成果": {
+      "meaning": "成果"
+    },
+    "上がる": {
+      "meaning": "提升、出現"
+    },
+    "わけ": {
+      "meaning": "原因、道理（此處表「並非…」）"
+    },
+    "評価制度": {
+      "meaning": "評鑑制度"
+    },
+    "賃金体系": {
+      "meaning": "薪資制度"
+    },
+    "一から": {
+      "meaning": "從頭開始"
+    },
+    "見直す": {
+      "meaning": "重新檢討"
+    },
+    "形": {
+      "meaning": "形式"
+    },
+    "導入": {
+      "meaning": "導入、引進"
+    },
+    "とどまる": {
+      "meaning": "停留在…"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "どこまで": {
+      "meaning": "到什麼程度"
+    },
+    "制度": {
+      "meaning": "制度"
+    },
+    "実質的": {
+      "meaning": "實質上的"
+    },
+    "機能する": {
+      "meaning": "發揮功能"
+    },
+    "問う": {
+      "meaning": "質問、受到檢驗"
+    }
+  },
+  "particles": {
+    "の": "連體修飾助詞",
+    "で": "表示場所、狀態，或在「わけではない」中作為だ的連用形",
+    "は": "主題標記",
+    "を": "受詞標記",
+    "を通じて": "「透過〜」，媒介或期間",
+    "が": "主格標記",
+    "に": "表示動作的到達點、對象，或抽象的基準",
+    "に応じて": "「依據〜而」，對應變化",
+    "という": "「叫做〜」，用於引用名稱或說法",
+    "と": "引用助詞",
+    "から": "表示原因，接續助詞",
+    "だけ": "「只有、僅僅」"
+  },
+  "translations": [
+    [
+      {
+        "text": "日本企業過去以不限定工作內容、透過調動和輪調培養人才的「成員型雇用」為主流。",
+        "word": "メンバーシップ型雇用"
+      }
+    ],
+    [
+      {
+        "text": "但近年來，先明確訂定負責職務與所需技能後再進行錄用的「職務型雇用」，",
+        "word": "ジョブ型雇用"
+      },
+      {
+        "text": "導入的企業正逐漸增加。",
+        "word": "導入する"
+      }
+    ],
+    [
+      {
+        "text": "背後的原因，除了企業想確保專業人才之外，",
+        "word": "専門人材"
+      },
+      {
+        "text": "也有勞動者希望不受年資排輩影響、依能力受到評價的意識轉變。",
+        "word": "に応じて"
+      }
+    ],
+    [
+      {
+        "text": "不過，並不是說導入之後馬上就能看到成效。",
+        "word": "わけ"
+      }
+    ],
+    [
+      {
+        "text": "評鑑制度與薪資制度都必須從頭檢討，",
+        "word": "見直す"
+      },
+      {
+        "text": "許多企業只是形式上導入而已。",
+        "word": "とどまる"
+      }
+    ],
+    [
+      {
+        "text": "今後，制度能否配合企業自身文化發揮實質作用，將會受到檢驗。",
+        "word": "機能する"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜を通じて／〜を通して",
+      "note": "「透過〜」，媒介或期間"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜に応じて",
+      "note": "「依據〜而」，對應變化"
+    }
+  ]
+}

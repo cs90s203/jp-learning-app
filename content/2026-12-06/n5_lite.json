@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-06",
+  "level": "n5_lite",
+  "title": "わたしの財布",
+  "text": "わたしの財布は茶色です。小さくて、軽いです。中にお金とカード、それからレシートがあります。とても便利です。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "財布", "basic_form": "財布", "reading": "さいふ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "茶色", "basic_form": "茶色", "reading": "ちゃいろ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "小さくて", "basic_form": "小さい", "reading": "ちいさくて", "pos": "形容詞" },
+    { "surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号" },
+    { "surface_form": "軽い", "basic_form": "軽い", "reading": "かるい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "中", "basic_form": "中", "reading": "なか", "pos": "名詞" },
+    { "surface_form": "に", "basic_form": "に", "reading": "に", "pos": "助詞" },
+    { "surface_form": "お金", "basic_form": "お金", "reading": "おかね", "pos": "名詞" },
+    { "surface_form": "と", "basic_form": "と", "reading": "と", "pos": "助詞" },
+    { "surface_form": "カード", "basic_form": "カード", "reading": "かーど", "pos": "名詞" },
+    { "surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号" },
+    { "surface_form": "それから", "basic_form": "それから", "reading": "それから", "pos": "接続詞" },
+    { "surface_form": "レシート", "basic_form": "レシート", "reading": "れしーと", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "便利", "basic_form": "便利", "reading": "べんり", "pos": "形容動詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "財布": { "meaning": "錢包" },
+    "茶色": { "meaning": "茶色、咖啡色" },
+    "小さい": { "meaning": "小的" },
+    "軽い": { "meaning": "輕的" },
+    "中": { "meaning": "裡面、中間" },
+    "お金": { "meaning": "錢" },
+    "カード": { "meaning": "卡片" },
+    "それから": { "meaning": "然後、還有" },
+    "ある": { "meaning": "有、存在" },
+    "レシート": { "meaning": "收據" },
+    "とても": { "meaning": "非常" },
+    "便利": { "meaning": "方便" }
+  },
+  "particles": {
+    "は": "主題標記，標示句子的主題",
+    "の": "所有格助詞，表示「…的」所屬關係",
+    "と": "並列助詞，連接名詞表示「和」",
+    "が": "主格標記，標示存在句中「有…」的主語",
+    "に": "表示存在的場所，「在…裡」"
+  },
+  "translations": [
+    [ { "text": "我的錢包是茶色的。", "word": "財布" } ],
+    [ { "text": "小小的，", "word": "小さい" }, { "text": "而且很輕。", "word": "軽い" } ],
+    [ { "text": "裡面有錢和卡片，", "word": "お金" }, { "text": "還有收據。", "word": "レシート" } ],
+    [ { "text": "非常方便。", "word": "便利" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 1, "pattern": "〜くて／〜で（形容詞て形）", "note": "連接兩個形容詞子句，表示並列或原因" },
+    { "sentence": 2, "pattern": "〜と（並列/一起）", "note": "連接名詞表示「和」，或表示「跟誰一起」" },
+    { "sentence": 2, "pattern": "〜が（主語標記）", "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）" }
+  ]
+}

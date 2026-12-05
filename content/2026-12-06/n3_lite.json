@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-06",
+  "level": "n3_lite",
+  "title": "ヨガを始めてみた",
+  "text": "半年前から、近くのスタジオでヨガを始めてみた。最初は体が硬くて、簡単なポーズもうまくできなかった。でも、先生が優しく教えてくれたので、少しずつ慣れてきた。今では毎朝起きてから、十五分だけでも体を動かすようにしている。続けているうちに、肩こりが軽くなったし、夜もよく眠れるようになった。これからも無理をしないで、楽しみながら続けていきたいと思う。",
+  "tokens": [
+    {
+      "surface_form": "半年",
+      "basic_form": "半年",
+      "reading": "はんとし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "前",
+      "basic_form": "前",
+      "reading": "まえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近く",
+      "basic_form": "近く",
+      "reading": "ちかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "スタジオ",
+      "basic_form": "スタジオ",
+      "reading": "すたじお",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ヨガ",
+      "basic_form": "ヨガ",
+      "reading": "よが",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "始めて",
+      "basic_form": "始める",
+      "reading": "はじめて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みた",
+      "basic_form": "みる",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体",
+      "basic_form": "体",
+      "reading": "からだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "硬くて",
+      "basic_form": "硬い",
+      "reading": "かたくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "簡単な",
+      "basic_form": "簡単",
+      "reading": "かんたんな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "ポーズ",
+      "basic_form": "ポーズ",
+      "reading": "ぽーず",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "うまく",
+      "basic_form": "うまい",
+      "reading": "うまく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "できなかった",
+      "basic_form": "できる",
+      "reading": "できなかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "でも",
+      "basic_form": "でも",
+      "reading": "でも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "優しく",
+      "basic_form": "優しい",
+      "reading": "やさしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "教えて",
+      "basic_form": "教える",
+      "reading": "おしえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれた",
+      "basic_form": "くれる",
+      "reading": "くれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "ずつ",
+      "basic_form": "ずつ",
+      "reading": "ずつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "慣れて",
+      "basic_form": "慣れる",
+      "reading": "なれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "きた",
+      "basic_form": "くる",
+      "reading": "きた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今",
+      "basic_form": "今",
+      "reading": "いま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "毎朝",
+      "basic_form": "毎朝",
+      "reading": "まいあさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "起きて",
+      "basic_form": "起きる",
+      "reading": "おきて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "十五分",
+      "basic_form": "十五分",
+      "reading": "じゅうごふん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "でも",
+      "basic_form": "でも",
+      "reading": "でも",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体",
+      "basic_form": "体",
+      "reading": "からだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "動かす",
+      "basic_form": "動かす",
+      "reading": "うごかす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "している",
+      "basic_form": "する",
+      "reading": "している",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "続けている",
+      "basic_form": "続ける",
+      "reading": "つづけている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "肩こり",
+      "basic_form": "肩こり",
+      "reading": "かたこり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "軽く",
+      "basic_form": "軽い",
+      "reading": "かるく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "し",
+      "basic_form": "し",
+      "reading": "し",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "夜",
+      "basic_form": "夜",
+      "reading": "よる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よく",
+      "basic_form": "よく",
+      "reading": "よく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "眠れる",
+      "basic_form": "眠れる",
+      "reading": "ねむれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これから",
+      "basic_form": "これから",
+      "reading": "これから",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "無理",
+      "basic_form": "無理",
+      "reading": "むり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "しないで",
+      "basic_form": "する",
+      "reading": "しないで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "楽しみながら",
+      "basic_form": "楽しむ",
+      "reading": "たのしみながら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "続けて",
+      "basic_form": "続ける",
+      "reading": "つづけて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いきたい",
+      "basic_form": "いく",
+      "reading": "いきたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思う",
+      "basic_form": "思う",
+      "reading": "おもう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "半年": {
+      "meaning": "半年"
+    },
+    "前": {
+      "meaning": "之前"
+    },
+    "近く": {
+      "meaning": "附近"
+    },
+    "スタジオ": {
+      "meaning": "工作室、教室"
+    },
+    "ヨガ": {
+      "meaning": "瑜珈"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "みる": {
+      "meaning": "試著做（嘗試）"
+    },
+    "最初": {
+      "meaning": "一開始、最初"
+    },
+    "体": {
+      "meaning": "身體"
+    },
+    "硬い": {
+      "meaning": "僵硬的、硬的"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "ポーズ": {
+      "meaning": "姿勢"
+    },
+    "うまい": {
+      "meaning": "熟練的、好的"
+    },
+    "できる": {
+      "meaning": "能夠、做得到"
+    },
+    "でも": {
+      "meaning": "不過、但是"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "優しい": {
+      "meaning": "溫柔的、親切的"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "くれる": {
+      "meaning": "（別人為我）做…"
+    },
+    "少し": {
+      "meaning": "一點點"
+    },
+    "慣れる": {
+      "meaning": "習慣"
+    },
+    "くる": {
+      "meaning": "逐漸變得…（朝向現在的變化）"
+    },
+    "今": {
+      "meaning": "現在"
+    },
+    "毎朝": {
+      "meaning": "每天早上"
+    },
+    "起きる": {
+      "meaning": "起床"
+    },
+    "十五分": {
+      "meaning": "十五分鐘"
+    },
+    "動かす": {
+      "meaning": "活動、使…動"
+    },
+    "よう": {
+      "meaning": "用於「ように」「ようになる」等句型，表示樣態或目標"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "うち": {
+      "meaning": "…的時候、…之內"
+    },
+    "肩こり": {
+      "meaning": "肩膀痠痛"
+    },
+    "軽い": {
+      "meaning": "輕的"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "夜": {
+      "meaning": "晚上"
+    },
+    "よく": {
+      "meaning": "經常、很好地"
+    },
+    "眠れる": {
+      "meaning": "睡得著"
+    },
+    "これから": {
+      "meaning": "今後、接下來"
+    },
+    "無理": {
+      "meaning": "勉強、不合理"
+    },
+    "楽しむ": {
+      "meaning": "享受"
+    },
+    "いく": {
+      "meaning": "（て形+いく）表示朝未來持續"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    }
+  },
+  "particles": {
+    "から": "表示起點，「從…」，或接在て形之後表示先後",
+    "の": "連體修飾助詞，連接兩個名詞",
+    "で": "表示動作發生的場所",
+    "を": "受詞標記，標示動作的對象",
+    "は": "主題標記",
+    "が": "主格標記",
+    "も": "「也」，或表示「即使…也」的強調語氣",
+    "ので": "表示客觀原因，「因為」，比から更委婉、書面",
+    "ずつ": "「每次…」，表示等量漸進",
+    "に": "表示動作的目標或抽象到達點，此處用於「ように」「ようになる」句型",
+    "だけ": "「只有、僅僅」",
+    "し": "列舉原因或並列事項的語氣助詞，「而且」",
+    "と": "引用助詞，用於「と思う」之前，表示所想的內容"
+  },
+  "translations": [
+    [
+      {
+        "text": "半年前開始，我在附近的教室嘗試學瑜珈。",
+        "word": "ヨガ"
+      }
+    ],
+    [
+      {
+        "text": "一開始身體很僵硬，",
+        "word": "硬い"
+      },
+      {
+        "text": "連簡單的姿勢都做不好。",
+        "word": "ポーズ"
+      }
+    ],
+    [
+      {
+        "text": "不過，因為老師很親切地教我，",
+        "word": "優しい"
+      },
+      {
+        "text": "我漸漸習慣了。",
+        "word": "慣れる"
+      }
+    ],
+    [
+      {
+        "text": "現在每天早上起床後，",
+        "word": "起きる"
+      },
+      {
+        "text": "我會讓自己至少活動身體十五分鐘。",
+        "word": "動かす"
+      }
+    ],
+    [
+      {
+        "text": "持續做的過程中，肩膀痠痛變輕了，",
+        "word": "肩こり"
+      },
+      {
+        "text": "晚上也變得睡得很好。",
+        "word": "眠れる"
+      }
+    ],
+    [
+      {
+        "text": "今後也不勉強自己，",
+        "word": "無理"
+      },
+      {
+        "text": "想一邊享受一邊繼續下去。",
+        "word": "楽しむ"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜てみる",
+      "note": "嘗試做某事"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜てあげる／〜てくれる／〜てもらう",
+      "note": "授受表現（幫忙的方向性）"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜ので（因為）",
+      "note": "客觀原因，比から更委婉、書面"
+    }
+  ]
+}
