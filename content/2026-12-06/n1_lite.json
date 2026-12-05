@@ -1,0 +1,1104 @@
+{
+  "date": "2026-12-06",
+  "level": "n1_lite",
+  "title": "教員不足をめぐる課題",
+  "text": "公立学校における教員不足が深刻化している。文部科学省の調査によれば、年度当初から必要な人数の教員を配置できない学校は全国に広がっており、特に小学校での不足が目立つという。背景には、長時間労働や部活動の指導など、業務負担の重さが教職の魅力を下げているという事情がある。加えて、産休や育休を取得する教員が増える一方で、代わりを務める臨時採用の教員が見つからないケースも少なくない。結果として、担任を持たない教員が授業の穴を埋めたり、一人の教員が複数の学年を掛け持ちしたりするなど、現場にしわ寄せが及んでいる。教員の待遇を見直すとともに、働き方そのものを根本から改善しない限り、人材不足はさらに深刻化しかねない。",
+  "tokens": [
+    {
+      "surface_form": "公立学校",
+      "basic_form": "公立学校",
+      "reading": "こうりつがっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "における",
+      "basic_form": "における",
+      "reading": "における",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教員不足",
+      "basic_form": "教員不足",
+      "reading": "きょういんぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "深刻化している",
+      "basic_form": "深刻化する",
+      "reading": "しんこくかしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "文部科学省",
+      "basic_form": "文部科学省",
+      "reading": "もんぶかがくしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "調査",
+      "basic_form": "調査",
+      "reading": "ちょうさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "によれば",
+      "basic_form": "によれば",
+      "reading": "によれば",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "年度当初",
+      "basic_form": "年度当初",
+      "reading": "ねんどとうしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "必要な",
+      "basic_form": "必要",
+      "reading": "ひつような",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "人数",
+      "basic_form": "人数",
+      "reading": "にんずう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "配置できない",
+      "basic_form": "配置する",
+      "reading": "はいちできない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "学校",
+      "basic_form": "学校",
+      "reading": "がっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "全国",
+      "basic_form": "全国",
+      "reading": "ぜんこく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がっており",
+      "basic_form": "広がる",
+      "reading": "ひろがっており",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "小学校",
+      "basic_form": "小学校",
+      "reading": "しょうがっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不足",
+      "basic_form": "不足",
+      "reading": "ふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "目立つ",
+      "basic_form": "目立つ",
+      "reading": "めだつ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "いう",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "長時間労働",
+      "basic_form": "長時間労働",
+      "reading": "ちょうじかんろうどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "部活動",
+      "basic_form": "部活動",
+      "reading": "ぶかつどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指導",
+      "basic_form": "指導",
+      "reading": "しどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "業務負担",
+      "basic_form": "業務負担",
+      "reading": "ぎょうむふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "重さ",
+      "basic_form": "重さ",
+      "reading": "おもさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教職",
+      "basic_form": "教職",
+      "reading": "きょうしょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "魅力",
+      "basic_form": "魅力",
+      "reading": "みりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "下げている",
+      "basic_form": "下げる",
+      "reading": "さげている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "事情",
+      "basic_form": "事情",
+      "reading": "じじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "加えて",
+      "basic_form": "加える",
+      "reading": "くわえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "産休",
+      "basic_form": "産休",
+      "reading": "さんきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "育休",
+      "basic_form": "育休",
+      "reading": "いくきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "取得する",
+      "basic_form": "取得する",
+      "reading": "しゅとくする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増える",
+      "basic_form": "増える",
+      "reading": "ふえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "一方で",
+      "basic_form": "一方で",
+      "reading": "いっぽうで",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "代わり",
+      "basic_form": "代わり",
+      "reading": "かわり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "務める",
+      "basic_form": "務める",
+      "reading": "つとめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "臨時採用",
+      "basic_form": "臨時採用",
+      "reading": "りんじさいよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見つからない",
+      "basic_form": "見つかる",
+      "reading": "みつからない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ケース",
+      "basic_form": "ケース",
+      "reading": "けーす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "結果として",
+      "basic_form": "結果として",
+      "reading": "けっかとして",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "担任",
+      "basic_form": "担任",
+      "reading": "たんにん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持たない",
+      "basic_form": "持つ",
+      "reading": "もたない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "授業",
+      "basic_form": "授業",
+      "reading": "じゅぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "穴",
+      "basic_form": "穴",
+      "reading": "あな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "埋めたり",
+      "basic_form": "埋める",
+      "reading": "うめたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一人",
+      "basic_form": "一人",
+      "reading": "ひとり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "複数",
+      "basic_form": "複数",
+      "reading": "ふくすう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "学年",
+      "basic_form": "学年",
+      "reading": "がくねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "掛け持ちしたり",
+      "basic_form": "掛け持ちする",
+      "reading": "かけもちしたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "現場",
+      "basic_form": "現場",
+      "reading": "げんば",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "しわ寄せ",
+      "basic_form": "しわ寄せ",
+      "reading": "しわよせ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "及んでいる",
+      "basic_form": "及ぶ",
+      "reading": "およんでいる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "教員",
+      "basic_form": "教員",
+      "reading": "きょういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "待遇",
+      "basic_form": "待遇",
+      "reading": "たいぐう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見直す",
+      "basic_form": "見直す",
+      "reading": "みなおす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "とともに",
+      "basic_form": "とともに",
+      "reading": "とともに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "働き方",
+      "basic_form": "働き方",
+      "reading": "はたらきかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "そのもの",
+      "basic_form": "そのもの",
+      "reading": "そのもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "根本",
+      "basic_form": "根本",
+      "reading": "こんぽん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "改善しない",
+      "basic_form": "改善する",
+      "reading": "かいぜんしない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "限り",
+      "basic_form": "限り",
+      "reading": "かぎり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人材不足",
+      "basic_form": "人材不足",
+      "reading": "じんざいぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "深刻化しかねない",
+      "basic_form": "深刻化する",
+      "reading": "しんこくかしかねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "公立学校": {
+      "meaning": "公立學校"
+    },
+    "教員不足": {
+      "meaning": "教師不足"
+    },
+    "深刻化する": {
+      "meaning": "惡化、嚴重化"
+    },
+    "文部科学省": {
+      "meaning": "文部科學省"
+    },
+    "調査": {
+      "meaning": "調查"
+    },
+    "年度当初": {
+      "meaning": "學年度開始之初"
+    },
+    "必要": {
+      "meaning": "必要的"
+    },
+    "人数": {
+      "meaning": "人數"
+    },
+    "教員": {
+      "meaning": "教師"
+    },
+    "配置する": {
+      "meaning": "配置、安排"
+    },
+    "学校": {
+      "meaning": "學校"
+    },
+    "全国": {
+      "meaning": "全國"
+    },
+    "広がる": {
+      "meaning": "擴散、蔓延"
+    },
+    "特に": {
+      "meaning": "特別、尤其"
+    },
+    "小学校": {
+      "meaning": "小學"
+    },
+    "不足": {
+      "meaning": "不足"
+    },
+    "目立つ": {
+      "meaning": "顯眼、明顯"
+    },
+    "いう": {
+      "meaning": "說"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "長時間労働": {
+      "meaning": "長時間勞動"
+    },
+    "部活動": {
+      "meaning": "社團活動"
+    },
+    "指導": {
+      "meaning": "指導"
+    },
+    "業務負担": {
+      "meaning": "業務負擔"
+    },
+    "重さ": {
+      "meaning": "沉重、重量"
+    },
+    "教職": {
+      "meaning": "教職"
+    },
+    "魅力": {
+      "meaning": "魅力"
+    },
+    "下げる": {
+      "meaning": "降低"
+    },
+    "事情": {
+      "meaning": "原因、情況"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "加える": {
+      "meaning": "加上，此處作「此外」"
+    },
+    "産休": {
+      "meaning": "產假"
+    },
+    "育休": {
+      "meaning": "育嬰假"
+    },
+    "取得する": {
+      "meaning": "取得、請（假）"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "一方で": {
+      "meaning": "另一方面"
+    },
+    "代わり": {
+      "meaning": "替代、代理"
+    },
+    "務める": {
+      "meaning": "擔任"
+    },
+    "臨時採用": {
+      "meaning": "臨時聘用"
+    },
+    "見つかる": {
+      "meaning": "找到"
+    },
+    "ケース": {
+      "meaning": "案例、情況"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "担任": {
+      "meaning": "班導師"
+    },
+    "持つ": {
+      "meaning": "持有、擔任"
+    },
+    "授業": {
+      "meaning": "課程、上課"
+    },
+    "穴": {
+      "meaning": "空缺、漏洞"
+    },
+    "埋める": {
+      "meaning": "填補"
+    },
+    "一人": {
+      "meaning": "一個人"
+    },
+    "複数": {
+      "meaning": "複數、多個"
+    },
+    "学年": {
+      "meaning": "年級"
+    },
+    "掛け持ちする": {
+      "meaning": "兼任、兼顧"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "現場": {
+      "meaning": "現場、第一線"
+    },
+    "しわ寄せ": {
+      "meaning": "（負擔轉嫁造成的）影響、後果"
+    },
+    "及ぶ": {
+      "meaning": "波及、達到"
+    },
+    "待遇": {
+      "meaning": "待遇"
+    },
+    "見直す": {
+      "meaning": "重新檢討"
+    },
+    "働き方": {
+      "meaning": "工作方式"
+    },
+    "そのもの": {
+      "meaning": "本身"
+    },
+    "根本": {
+      "meaning": "根本"
+    },
+    "改善する": {
+      "meaning": "改善"
+    },
+    "限り": {
+      "meaning": "只要…（不）、除非"
+    },
+    "人材不足": {
+      "meaning": "人才不足"
+    },
+    "さらに": {
+      "meaning": "更加"
+    }
+  },
+  "particles": {
+    "における": "「在〜」，表示場所或領域，書面語",
+    "が": "主格標記",
+    "によれば": "「根據〜」，によって的條件形，表示依據的來源",
+    "から": "表示起點，「從…」",
+    "の": "連體修飾助詞",
+    "を": "受詞標記",
+    "は": "主題標記",
+    "に": "表示動作的到達點、對象",
+    "で": "表示場所、範圍",
+    "と": "引用助詞",
+    "など": "「…等等」，列舉例子",
+    "という": "「叫做〜」，用於引用名稱或說法",
+    "も": "「也」",
+    "結果として": "「結果就是」，書面連接詞",
+    "とともに": "「與〜同時」，表示同步進行"
+  },
+  "translations": [
+    [
+      {
+        "text": "公立學校的教師不足問題正日益嚴重。",
+        "word": "教員不足"
+      }
+    ],
+    [
+      {
+        "text": "根據文部科學省的調查，",
+        "word": "調査"
+      },
+      {
+        "text": "從學年度開始就無法配置足夠教師人數的學校正在全國蔓延，",
+        "word": "配置する"
+      },
+      {
+        "text": "尤其小學的師資不足特別明顯。",
+        "word": "小学校"
+      }
+    ],
+    [
+      {
+        "text": "背後原因在於，長時間勞動與社團指導等沉重的業務負擔，",
+        "word": "業務負担"
+      },
+      {
+        "text": "正在降低教職的吸引力。",
+        "word": "魅力"
+      }
+    ],
+    [
+      {
+        "text": "此外，請產假、育嬰假的教師增加的同時，",
+        "word": "育休"
+      },
+      {
+        "text": "卻常常找不到代課的臨時教師。",
+        "word": "臨時採用"
+      }
+    ],
+    [
+      {
+        "text": "結果，沒有帶班的教師得去填補其他班級的課堂空缺，",
+        "word": "担任"
+      },
+      {
+        "text": "甚至一位教師得身兼多個年級，",
+        "word": "掛け持ちする"
+      },
+      {
+        "text": "使教育現場承受了額外的負擔。",
+        "word": "しわ寄せ"
+      }
+    ],
+    [
+      {
+        "text": "若不同時檢討教師待遇、",
+        "word": "見直す"
+      },
+      {
+        "text": "並從根本改善工作方式，教師人才不足的問題恐將更加嚴重。",
+        "word": "深刻化する"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜によって",
+      "note": "依據〜／因〜而異，也用於被動的動作者（によれば為條件形，「根據〜」）"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜かねない",
+      "note": "「有可能會〜（負面）」"
+    }
+  ]
+}

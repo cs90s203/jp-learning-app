@@ -1,0 +1,1094 @@
+{
+  "date": "2026-12-06",
+  "level": "n3",
+  "title": "合気道を習い始めた理由",
+  "text": "大学時代、サークルの先輩に誘われて、初めて合気道の道場を見学した。最初は「自分には合わないだろう」と思っていたが、実際に体験してみると、力ではなく相手の動きを利用する技に驚いた。それで、週に二回道場に通うことにした。仕事で疲れている日もあるが、道場に行けば自然と気持ちが切り替わる。合気道は勝ち負けを競うものではなく、相手と呼吸を合わせることを大切にする武道だ。続けるうちに、体だけでなく、物事の考え方も少しずつ変わってきたように感じている。今では、合気道はわたしにとって趣味以上のものになった。",
+  "tokens": [
+    {
+      "surface_form": "大学",
+      "basic_form": "大学",
+      "reading": "だいがく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "時代",
+      "basic_form": "時代",
+      "reading": "じだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "サークル",
+      "basic_form": "サークル",
+      "reading": "さーくる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "先輩",
+      "basic_form": "先輩",
+      "reading": "せんぱい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "誘われて",
+      "basic_form": "誘う",
+      "reading": "さそわれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "初めて",
+      "basic_form": "初めて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "合気道",
+      "basic_form": "合気道",
+      "reading": "あいきどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "道場",
+      "basic_form": "道場",
+      "reading": "どうじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見学した",
+      "basic_form": "見学する",
+      "reading": "けんがくした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "合わない",
+      "basic_form": "合う",
+      "reading": "あわない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だろう",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思っていた",
+      "basic_form": "思う",
+      "reading": "おもっていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体験して",
+      "basic_form": "体験する",
+      "reading": "たいけんして",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みる",
+      "basic_form": "みる",
+      "reading": "みる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "力",
+      "basic_form": "力",
+      "reading": "ちから",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "相手",
+      "basic_form": "相手",
+      "reading": "あいて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "動き",
+      "basic_form": "動き",
+      "reading": "うごき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "利用する",
+      "basic_form": "利用する",
+      "reading": "りようする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "技",
+      "basic_form": "技",
+      "reading": "わざ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "驚いた",
+      "basic_form": "驚く",
+      "reading": "おどろいた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "それで",
+      "basic_form": "それで",
+      "reading": "それで",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "週",
+      "basic_form": "週",
+      "reading": "しゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "二回",
+      "basic_form": "二回",
+      "reading": "にかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "道場",
+      "basic_form": "道場",
+      "reading": "どうじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "通う",
+      "basic_form": "通う",
+      "reading": "かよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "仕事",
+      "basic_form": "仕事",
+      "reading": "しごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "疲れている",
+      "basic_form": "疲れる",
+      "reading": "つかれている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "ひ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "道場",
+      "basic_form": "道場",
+      "reading": "どうじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行けば",
+      "basic_form": "行く",
+      "reading": "いけば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "自然",
+      "basic_form": "自然",
+      "reading": "しぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "気持ち",
+      "basic_form": "気持ち",
+      "reading": "きもち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "切り替わる",
+      "basic_form": "切り替わる",
+      "reading": "きりかわる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "合気道",
+      "basic_form": "合気道",
+      "reading": "あいきどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "勝ち負け",
+      "basic_form": "勝ち負け",
+      "reading": "かちまけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "競う",
+      "basic_form": "競う",
+      "reading": "きそう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "相手",
+      "basic_form": "相手",
+      "reading": "あいて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "呼吸",
+      "basic_form": "呼吸",
+      "reading": "こきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "合わせる",
+      "basic_form": "合わせる",
+      "reading": "あわせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大切",
+      "basic_form": "大切",
+      "reading": "たいせつ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "武道",
+      "basic_form": "武道",
+      "reading": "ぶどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "続ける",
+      "basic_form": "続ける",
+      "reading": "つづける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "体",
+      "basic_form": "体",
+      "reading": "からだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "物事",
+      "basic_form": "物事",
+      "reading": "ものごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "考え方",
+      "basic_form": "考え方",
+      "reading": "かんがえかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "ずつ",
+      "basic_form": "ずつ",
+      "reading": "ずつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "変わって",
+      "basic_form": "変わる",
+      "reading": "かわって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "きた",
+      "basic_form": "くる",
+      "reading": "きた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "感じている",
+      "basic_form": "感じる",
+      "reading": "かんじている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今",
+      "basic_form": "今",
+      "reading": "いま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "合気道",
+      "basic_form": "合気道",
+      "reading": "あいきどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "趣味",
+      "basic_form": "趣味",
+      "reading": "しゅみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "以上",
+      "basic_form": "以上",
+      "reading": "いじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "大学": {
+      "meaning": "大學"
+    },
+    "時代": {
+      "meaning": "時代"
+    },
+    "サークル": {
+      "meaning": "社團"
+    },
+    "先輩": {
+      "meaning": "學長姐、前輩"
+    },
+    "誘う": {
+      "meaning": "邀約"
+    },
+    "初めて": {
+      "meaning": "第一次"
+    },
+    "合気道": {
+      "meaning": "合氣道"
+    },
+    "道場": {
+      "meaning": "道場"
+    },
+    "見学する": {
+      "meaning": "參觀見習"
+    },
+    "最初": {
+      "meaning": "一開始、最初"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "合う": {
+      "meaning": "適合、相合"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "体験する": {
+      "meaning": "體驗"
+    },
+    "みる": {
+      "meaning": "試著做（嘗試）"
+    },
+    "力": {
+      "meaning": "力氣、力量"
+    },
+    "相手": {
+      "meaning": "對方"
+    },
+    "動き": {
+      "meaning": "動作"
+    },
+    "利用する": {
+      "meaning": "利用"
+    },
+    "技": {
+      "meaning": "招式、技巧"
+    },
+    "驚く": {
+      "meaning": "驚訝"
+    },
+    "それで": {
+      "meaning": "於是、因此"
+    },
+    "週": {
+      "meaning": "星期、周"
+    },
+    "二回": {
+      "meaning": "兩次"
+    },
+    "通う": {
+      "meaning": "往返、定期去"
+    },
+    "こと": {
+      "meaning": "事情（此處指「…這件事」）"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "仕事": {
+      "meaning": "工作"
+    },
+    "疲れる": {
+      "meaning": "疲累"
+    },
+    "日": {
+      "meaning": "日子、天"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "自然": {
+      "meaning": "自然地"
+    },
+    "気持ち": {
+      "meaning": "心情"
+    },
+    "切り替わる": {
+      "meaning": "切換、轉換"
+    },
+    "勝ち負け": {
+      "meaning": "勝負、輸贏"
+    },
+    "競う": {
+      "meaning": "競爭、較量"
+    },
+    "もの": {
+      "meaning": "東西、事物"
+    },
+    "呼吸": {
+      "meaning": "呼吸"
+    },
+    "合わせる": {
+      "meaning": "配合、對齊"
+    },
+    "大切": {
+      "meaning": "重要、珍惜"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "うち": {
+      "meaning": "…的時候、…之內"
+    },
+    "体": {
+      "meaning": "身體"
+    },
+    "物事": {
+      "meaning": "事物"
+    },
+    "考え方": {
+      "meaning": "想法、思考方式"
+    },
+    "少し": {
+      "meaning": "一點點"
+    },
+    "変わる": {
+      "meaning": "改變"
+    },
+    "くる": {
+      "meaning": "逐漸變得…（朝向現在的變化）"
+    },
+    "よう": {
+      "meaning": "用於「ように」等句型，表示樣態"
+    },
+    "感じる": {
+      "meaning": "感覺"
+    },
+    "今": {
+      "meaning": "現在"
+    },
+    "わたし": {
+      "meaning": "我"
+    },
+    "趣味": {
+      "meaning": "興趣"
+    },
+    "以上": {
+      "meaning": "以上、超過"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "武道": {
+      "meaning": "武道"
+    }
+  },
+  "particles": {
+    "に": "表示動作的對象、到達點，或抽象的目標",
+    "の": "連體修飾助詞，連接兩個名詞",
+    "と": "引用助詞，或並列助詞「和」",
+    "は": "主題標記",
+    "が": "接續助詞，表示「雖然…但是」的逆接",
+    "を": "受詞標記，標示動作的對象",
+    "で": "表示場所、狀態，或在「ではなく」中作為だ的連用形",
+    "も": "「也」",
+    "だけ": "「只有、僅僅」",
+    "ずつ": "「每次…」，表示等量漸進",
+    "にとって": "「對…來說」，表示立場、觀點"
+  },
+  "translations": [
+    [
+      {
+        "text": "大學時代，我被社團的學長邀請，第一次參觀了合氣道的道場。",
+        "word": "見学する"
+      }
+    ],
+    [
+      {
+        "text": "一開始我以為「自己大概不適合」，",
+        "word": "合う"
+      },
+      {
+        "text": "但實際體驗之後，",
+        "word": "体験する"
+      },
+      {
+        "text": "卻被那種不靠蠻力、而是利用對方動作的招式嚇了一跳。",
+        "word": "利用する"
+      }
+    ],
+    [
+      {
+        "text": "於是，我決定每週去道場兩次。",
+        "word": "通う"
+      }
+    ],
+    [
+      {
+        "text": "雖然也有因為工作而疲憊的日子，",
+        "word": "疲れる"
+      },
+      {
+        "text": "但只要去道場，心情自然就會轉換過來。",
+        "word": "切り替わる"
+      }
+    ],
+    [
+      {
+        "text": "合氣道並不是比輸贏的運動，",
+        "word": "勝ち負け"
+      },
+      {
+        "text": "而是重視與對方配合呼吸的武道。",
+        "word": "呼吸"
+      }
+    ],
+    [
+      {
+        "text": "持續練習的過程中，不只是身體，",
+        "word": "続ける"
+      },
+      {
+        "text": "連思考方式也漸漸有了改變。",
+        "word": "考え方"
+      }
+    ],
+    [
+      {
+        "text": "現在，合氣道對我來說已經變成超越興趣的存在。",
+        "word": "趣味"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜ことにする／〜ことになる",
+      "note": "決定／自然而然演變成的結果"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜ものだ",
+      "note": "表示常理、感嘆、回憶中的習慣"
+    },
+    {
+      "sentence": 6,
+      "pattern": "〜にとって",
+      "note": "「對〜來說」，立場觀點"
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "date": "2026-12-06",
+  "level": "n1",
+  "title": "教育無償化をめぐる議論",
+  "text": "少子化対策の一環として、高等教育の無償化を求める声が高まって久しい。授業料や入学金の負担が重いことは、進学の断念を余儀なくされる家庭を生む一因になっているとの指摘は説得力を持つ。実際、所得制限を設けたうえで一部の世帯を対象に支援を拡充する施策はすでに進められており、その恩恵にあずかった学生も少なくない。とはいえ、財源をどう確保するかという問題は依然として横たわったままだ。無償化の対象を際限なく広げれば、税負担の増大は避けられず、かといって対象を絞りすぎれば、本来支援を必要とする層に行き渡らないというジレンマもある。さらに、大学側にとっても、授業料収入に依存せずに大学ならではの教育の質を維持できるかという課題が突きつけられている。無償化さえ実現すれば教育格差が解消されるというほど、事態は単純ではあるまい。むしろ、奨学金制度の拡充や、進学以外の選択肢への支援も含め、多角的な議論を尽くしてしかるべきだろう。",
+  "tokens": [
+    {
+      "surface_form": "少子化対策",
+      "basic_form": "少子化対策",
+      "reading": "しょうしかたいさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一環",
+      "basic_form": "一環",
+      "reading": "いっかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "として",
+      "basic_form": "として",
+      "reading": "として",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "高等教育",
+      "basic_form": "高等教育",
+      "reading": "こうとうきょういく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "無償化",
+      "basic_form": "無償化",
+      "reading": "むしょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求める",
+      "basic_form": "求める",
+      "reading": "もとめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高まって",
+      "basic_form": "高まる",
+      "reading": "たかまって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "久しい",
+      "basic_form": "久しい",
+      "reading": "ひさしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "授業料",
+      "basic_form": "授業料",
+      "reading": "じゅぎょうりょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "入学金",
+      "basic_form": "入学金",
+      "reading": "にゅうがくきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "負担",
+      "basic_form": "負担",
+      "reading": "ふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "重い",
+      "basic_form": "重い",
+      "reading": "おもい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "進学",
+      "basic_form": "進学",
+      "reading": "しんがく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "断念",
+      "basic_form": "断念",
+      "reading": "だんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "余儀なくされる",
+      "basic_form": "余儀なくされる",
+      "reading": "よぎなくされる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "家庭",
+      "basic_form": "家庭",
+      "reading": "かてい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "生む",
+      "basic_form": "生む",
+      "reading": "うむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "一因",
+      "basic_form": "一因",
+      "reading": "いちいん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっている",
+      "basic_form": "なる",
+      "reading": "なっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "説得力",
+      "basic_form": "説得力",
+      "reading": "せっとくりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持つ",
+      "basic_form": "持つ",
+      "reading": "もつ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "所得制限",
+      "basic_form": "所得制限",
+      "reading": "しょとくせいげん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "設けた",
+      "basic_form": "設ける",
+      "reading": "もうけた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うえ",
+      "basic_form": "うえ",
+      "reading": "うえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一部",
+      "basic_form": "一部",
+      "reading": "いちぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "世帯",
+      "basic_form": "世帯",
+      "reading": "せたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対象",
+      "basic_form": "対象",
+      "reading": "たいしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "支援",
+      "basic_form": "支援",
+      "reading": "しえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "拡充する",
+      "basic_form": "拡充する",
+      "reading": "かくじゅうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "施策",
+      "basic_form": "施策",
+      "reading": "しさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すでに",
+      "basic_form": "すでに",
+      "reading": "すでに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "進められており",
+      "basic_form": "進める",
+      "reading": "すすめられており",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "恩恵",
+      "basic_form": "恩恵",
+      "reading": "おんけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あずかった",
+      "basic_form": "あずかる",
+      "reading": "あずかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "学生",
+      "basic_form": "学生",
+      "reading": "がくせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とはいえ",
+      "basic_form": "とはいえ",
+      "reading": "とはいえ",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "財源",
+      "basic_form": "財源",
+      "reading": "ざいげん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "どう",
+      "basic_form": "どう",
+      "reading": "どう",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "確保する",
+      "basic_form": "確保する",
+      "reading": "かくほする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "問題",
+      "basic_form": "問題",
+      "reading": "もんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "依然として",
+      "basic_form": "依然として",
+      "reading": "いぜんとして",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "横たわった",
+      "basic_form": "横たわる",
+      "reading": "よこたわった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "まま",
+      "basic_form": "まま",
+      "reading": "まま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "無償化",
+      "basic_form": "無償化",
+      "reading": "むしょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対象",
+      "basic_form": "対象",
+      "reading": "たいしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "際限なく",
+      "basic_form": "際限ない",
+      "reading": "さいげんなく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "広げれば",
+      "basic_form": "広げる",
+      "reading": "ひろげれば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "税負担",
+      "basic_form": "税負担",
+      "reading": "ぜいふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増大",
+      "basic_form": "増大",
+      "reading": "ぞうだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "避けられず",
+      "basic_form": "避ける",
+      "reading": "さけられず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "かといって",
+      "basic_form": "かといって",
+      "reading": "かといって",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "対象",
+      "basic_form": "対象",
+      "reading": "たいしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "絞りすぎれば",
+      "basic_form": "絞りすぎる",
+      "reading": "しぼりすぎれば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "本来",
+      "basic_form": "本来",
+      "reading": "ほんらい",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "支援",
+      "basic_form": "支援",
+      "reading": "しえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "必要",
+      "basic_form": "必要",
+      "reading": "ひつよう",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "層",
+      "basic_form": "層",
+      "reading": "そう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行き渡らない",
+      "basic_form": "行き渡る",
+      "reading": "いきわたらない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ジレンマ",
+      "basic_form": "ジレンマ",
+      "reading": "じれんま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "大学側",
+      "basic_form": "大学側",
+      "reading": "だいがくがわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "授業料収入",
+      "basic_form": "授業料収入",
+      "reading": "じゅぎょうりょうしゅうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "依存せずに",
+      "basic_form": "依存する",
+      "reading": "いぞんせずに",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "大学",
+      "basic_form": "大学",
+      "reading": "だいがく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ならでは",
+      "basic_form": "ならでは",
+      "reading": "ならでは",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教育",
+      "basic_form": "教育",
+      "reading": "きょういく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "質",
+      "basic_form": "質",
+      "reading": "しつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "維持できる",
+      "basic_form": "維持する",
+      "reading": "いじできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "突きつけられている",
+      "basic_form": "突きつける",
+      "reading": "つきつけられている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "無償化",
+      "basic_form": "無償化",
+      "reading": "むしょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さえ",
+      "basic_form": "さえ",
+      "reading": "さえ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実現すれば",
+      "basic_form": "実現する",
+      "reading": "じつげんすれば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "教育格差",
+      "basic_form": "教育格差",
+      "reading": "きょういくかくさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "解消される",
+      "basic_form": "解消する",
+      "reading": "かいしょうされる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ほど",
+      "basic_form": "ほど",
+      "reading": "ほど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "事態",
+      "basic_form": "事態",
+      "reading": "じたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "単純",
+      "basic_form": "単純",
+      "reading": "たんじゅん",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あるまい",
+      "basic_form": "ある",
+      "reading": "あるまい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "むしろ",
+      "basic_form": "むしろ",
+      "reading": "むしろ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "奨学金制度",
+      "basic_form": "奨学金制度",
+      "reading": "しょうがくきんせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "拡充",
+      "basic_form": "拡充",
+      "reading": "かくじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "進学以外",
+      "basic_form": "進学以外",
+      "reading": "しんがくいがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "選択肢",
+      "basic_form": "選択肢",
+      "reading": "せんたくし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "支援",
+      "basic_form": "支援",
+      "reading": "しえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "含め",
+      "basic_form": "含める",
+      "reading": "ふくめ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "多角的な",
+      "basic_form": "多角的",
+      "reading": "たかくてきな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "尽くして",
+      "basic_form": "尽くす",
+      "reading": "つくして",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "しかるべきだろう",
+      "basic_form": "しかるべきだ",
+      "reading": "しかるべきだろう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "少子化対策": {
+      "meaning": "少子化對策"
+    },
+    "一環": {
+      "meaning": "一環"
+    },
+    "高等教育": {
+      "meaning": "高等教育"
+    },
+    "無償化": {
+      "meaning": "免費化"
+    },
+    "求める": {
+      "meaning": "要求、尋求"
+    },
+    "声": {
+      "meaning": "聲音，此處指「呼聲」"
+    },
+    "高まる": {
+      "meaning": "升高、高漲"
+    },
+    "久しい": {
+      "meaning": "（時間）已久"
+    },
+    "授業料": {
+      "meaning": "學費"
+    },
+    "入学金": {
+      "meaning": "入學金"
+    },
+    "負担": {
+      "meaning": "負擔"
+    },
+    "重い": {
+      "meaning": "沉重的"
+    },
+    "こと": {
+      "meaning": "事情"
+    },
+    "進学": {
+      "meaning": "升學"
+    },
+    "断念": {
+      "meaning": "放棄"
+    },
+    "余儀なくされる": {
+      "meaning": "被迫（不得不）"
+    },
+    "家庭": {
+      "meaning": "家庭"
+    },
+    "生む": {
+      "meaning": "產生、造成"
+    },
+    "一因": {
+      "meaning": "原因之一"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "指摘": {
+      "meaning": "指出、指摘"
+    },
+    "説得力": {
+      "meaning": "說服力"
+    },
+    "持つ": {
+      "meaning": "持有、具有"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "所得制限": {
+      "meaning": "所得限制"
+    },
+    "設ける": {
+      "meaning": "設置、訂定"
+    },
+    "うえ": {
+      "meaning": "之後、基礎上"
+    },
+    "一部": {
+      "meaning": "一部分"
+    },
+    "世帯": {
+      "meaning": "家庭、戶"
+    },
+    "対象": {
+      "meaning": "對象"
+    },
+    "支援": {
+      "meaning": "支援"
+    },
+    "拡充する": {
+      "meaning": "擴充"
+    },
+    "施策": {
+      "meaning": "政策、措施"
+    },
+    "すでに": {
+      "meaning": "已經"
+    },
+    "進める": {
+      "meaning": "推進"
+    },
+    "その": {
+      "meaning": "那個（指示連體詞）"
+    },
+    "恩恵": {
+      "meaning": "恩惠、好處"
+    },
+    "あずかる": {
+      "meaning": "蒙受、受到（恩惠）"
+    },
+    "学生": {
+      "meaning": "學生"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "とはいえ": {
+      "meaning": "話雖如此"
+    },
+    "財源": {
+      "meaning": "財源"
+    },
+    "どう": {
+      "meaning": "如何"
+    },
+    "確保する": {
+      "meaning": "確保"
+    },
+    "問題": {
+      "meaning": "問題"
+    },
+    "依然として": {
+      "meaning": "依然、仍舊"
+    },
+    "横たわる": {
+      "meaning": "橫陳、存在（問題未解決）"
+    },
+    "まま": {
+      "meaning": "…的狀態、照舊"
+    },
+    "際限ない": {
+      "meaning": "無止境的"
+    },
+    "広げる": {
+      "meaning": "擴大"
+    },
+    "税負担": {
+      "meaning": "稅賦負擔"
+    },
+    "増大": {
+      "meaning": "增大、增加"
+    },
+    "避ける": {
+      "meaning": "避免"
+    },
+    "かといって": {
+      "meaning": "話雖如此（但也不能）"
+    },
+    "絞りすぎる": {
+      "meaning": "過度限縮"
+    },
+    "本来": {
+      "meaning": "原本、本來"
+    },
+    "必要": {
+      "meaning": "必要的"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "層": {
+      "meaning": "階層、族群"
+    },
+    "行き渡る": {
+      "meaning": "普及、遍及"
+    },
+    "ジレンマ": {
+      "meaning": "兩難"
+    },
+    "ある": {
+      "meaning": "有、存在"
+    },
+    "さらに": {
+      "meaning": "此外、更加"
+    },
+    "大学側": {
+      "meaning": "大學方面"
+    },
+    "授業料収入": {
+      "meaning": "學費收入"
+    },
+    "依存する": {
+      "meaning": "依賴"
+    },
+    "大学": {
+      "meaning": "大學"
+    },
+    "教育": {
+      "meaning": "教育"
+    },
+    "質": {
+      "meaning": "品質"
+    },
+    "維持する": {
+      "meaning": "維持"
+    },
+    "課題": {
+      "meaning": "課題、待解決的問題"
+    },
+    "突きつける": {
+      "meaning": "擺在眼前、逼迫面對"
+    },
+    "実現する": {
+      "meaning": "實現"
+    },
+    "教育格差": {
+      "meaning": "教育落差"
+    },
+    "解消する": {
+      "meaning": "消解、解決"
+    },
+    "事態": {
+      "meaning": "事態"
+    },
+    "単純": {
+      "meaning": "單純"
+    },
+    "むしろ": {
+      "meaning": "不如說、反而"
+    },
+    "奨学金制度": {
+      "meaning": "獎學金制度"
+    },
+    "拡充": {
+      "meaning": "擴充"
+    },
+    "進学以外": {
+      "meaning": "升學以外"
+    },
+    "選択肢": {
+      "meaning": "選項"
+    },
+    "含める": {
+      "meaning": "包含"
+    },
+    "多角的": {
+      "meaning": "多角度的、多方面的"
+    },
+    "議論": {
+      "meaning": "討論"
+    },
+    "尽くす": {
+      "meaning": "窮盡、用盡"
+    },
+    "しかるべきだ": {
+      "meaning": "理應如此"
+    }
+  },
+  "particles": {
+    "の": "連體修飾助詞",
+    "として": "「作為〜」的身分/立場",
+    "を": "受詞標記",
+    "が": "主格標記",
+    "は": "主題標記",
+    "と": "引用助詞，用於「との指摘」等句型中，相當於という的縮約形",
+    "に": "表示動作的到達點、對象",
+    "で": "表示場所、狀態，或在「ではあるまい」中作為だ的連用形",
+    "も": "「也」",
+    "か": "表示疑問，此處用於間接問句",
+    "という": "「叫做〜」，用於引用名稱或說法",
+    "へ": "方向助詞",
+    "にとって": "「對…來來說」，表示立場、觀點",
+    "ならでは": "「唯有〜才有的」，N1文法點",
+    "さえ": "「連〜、甚至〜」，常搭配ば形成「さえ〜ば」",
+    "ほど": "「〜的程度」，此處強調語氣"
+  },
+  "translations": [
+    [
+      {
+        "text": "作為少子化對策的一環，要求高等教育免費化的呼聲已持續已久。",
+        "word": "無償化"
+      }
+    ],
+    [
+      {
+        "text": "學費與入學金負擔沉重，",
+        "word": "負担"
+      },
+      {
+        "text": "是造成一些家庭被迫放棄升學的原因之一，",
+        "word": "余儀なくされる"
+      },
+      {
+        "text": "這樣的指摘具有說服力。",
+        "word": "説得力"
+      }
+    ],
+    [
+      {
+        "text": "事實上，設定所得限制、針對部分家庭擴充支援的政策已在推行，",
+        "word": "拡充する"
+      },
+      {
+        "text": "受惠的學生也不在少數。",
+        "word": "恩恵"
+      }
+    ],
+    [
+      {
+        "text": "話雖如此，財源該如何確保的問題依然懸而未決。",
+        "word": "とはいえ"
+      }
+    ],
+    [
+      {
+        "text": "如果毫無限制地擴大免費化的對象，稅負增加將無法避免，",
+        "word": "際限ない"
+      },
+      {
+        "text": "但若把對象限縮過頭，",
+        "word": "絞りすぎる"
+      },
+      {
+        "text": "又會面臨本來真正需要支援的族群得不到照顧的兩難。",
+        "word": "行き渡る"
+      }
+    ],
+    [
+      {
+        "text": "此外，對大學而言，",
+        "word": "大学側"
+      },
+      {
+        "text": "不依賴學費收入、同時維持大學應有的教育品質，也是一項被擺在眼前的課題。",
+        "word": "ならでは"
+      }
+    ],
+    [
+      {
+        "text": "但事態恐怕沒有簡單到只要免費化就能消解教育差距。",
+        "word": "教育格差"
+      }
+    ],
+    [
+      {
+        "text": "不如說，包含擴充獎學金制度、以及對升學以外選項的支援在內，理應窮盡多方面的討論。",
+        "word": "しかるべきだ"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜を余儀なくされる",
+      "note": "「被迫〜」，書面被動"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜ならでは",
+      "note": "「唯有〜才有的」"
+    },
+    {
+      "sentence": 7,
+      "pattern": "〜てしかるべきだ",
+      "note": "「理應〜」"
+    }
+  ]
+}
