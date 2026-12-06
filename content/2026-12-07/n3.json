@@ -1,0 +1,1077 @@
+{
+  "date": "2026-12-07",
+  "level": "n3",
+  "title": "華道を習い始めた理由",
+  "text": "以前から日本の伝統文化に興味があったが、きっかけがなくてなかなか一歩を踏み出せずにいた。しかし先日、友人の個展で美しい花の作品を見て、「自分もこんなふうに花を活けてみたい」と強く思うようになった。それで思い切って近所の華道教室に通い始めることにした。最初は花材の扱い方すら分からず戸惑うことが多かったが、先生は一つ一つ丁寧に教えてくれる。花を生けるという行為は単なる飾りつけではなく、花と向き合いながら自分の心を整える時間でもあると気づかされた。これからも焦らず、自分のペースで続けていきたいと思っている。",
+  "tokens": [
+    {
+      "surface_form": "以前",
+      "basic_form": "以前",
+      "reading": "いぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "日本",
+      "basic_form": "日本",
+      "reading": "にっぽん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伝統",
+      "basic_form": "伝統",
+      "reading": "でんとう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "文化",
+      "basic_form": "文化",
+      "reading": "ぶんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "興味",
+      "basic_form": "興味",
+      "reading": "きょうみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あった",
+      "basic_form": "ある",
+      "reading": "あった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なかなか",
+      "basic_form": "中々",
+      "reading": "なかなか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "いち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "歩",
+      "basic_form": "歩",
+      "reading": "ほ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "踏み出せず",
+      "basic_form": "踏み出す",
+      "reading": "ふみだせず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いた",
+      "basic_form": "いる",
+      "reading": "いた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "しかし",
+      "basic_form": "しかし",
+      "reading": "しかし",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "先日",
+      "basic_form": "先日",
+      "reading": "せんじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友人",
+      "basic_form": "友人",
+      "reading": "ゆうじん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "個展",
+      "basic_form": "個展",
+      "reading": "こてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "美しい",
+      "basic_form": "美しい",
+      "reading": "うつくしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作品",
+      "basic_form": "作品",
+      "reading": "さくひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見",
+      "basic_form": "見る",
+      "reading": "み",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "補助記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "こんな",
+      "basic_form": "こんな",
+      "reading": "こんな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "ふう",
+      "basic_form": "風",
+      "reading": "ふう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "活けてみたい",
+      "basic_form": "生ける",
+      "reading": "いけてみたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "補助記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強く",
+      "basic_form": "強い",
+      "reading": "つよく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "思う",
+      "basic_form": "思う",
+      "reading": "おもう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "それ",
+      "basic_form": "それ",
+      "reading": "それ",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思い切っ",
+      "basic_form": "思い切る",
+      "reading": "おもいきっ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "近所",
+      "basic_form": "近所",
+      "reading": "きんじょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "華道",
+      "basic_form": "華道",
+      "reading": "かどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "教室",
+      "basic_form": "教室",
+      "reading": "きょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "通い",
+      "basic_form": "通う",
+      "reading": "かよい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "始める",
+      "basic_form": "始める",
+      "reading": "はじめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "花材",
+      "basic_form": "花材",
+      "reading": "かざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "扱い",
+      "basic_form": "扱う",
+      "reading": "あつかい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "方",
+      "basic_form": "方",
+      "reading": "かた",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "すら",
+      "basic_form": "すら",
+      "reading": "すら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "分からず",
+      "basic_form": "分かる",
+      "reading": "わからず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "戸惑う",
+      "basic_form": "戸惑う",
+      "reading": "とまどう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多かった",
+      "basic_form": "多い",
+      "reading": "おおかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "つ",
+      "basic_form": "つ",
+      "reading": "つ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "つ",
+      "basic_form": "つ",
+      "reading": "つ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "丁寧",
+      "basic_form": "丁寧",
+      "reading": "ていねい",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "教えてくれる",
+      "basic_form": "教える",
+      "reading": "おしえてくれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "生ける",
+      "basic_form": "生ける",
+      "reading": "いける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "行為",
+      "basic_form": "行為",
+      "reading": "こうい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "単なる",
+      "basic_form": "単なる",
+      "reading": "たんなる",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "飾りつけ",
+      "basic_form": "飾り付け",
+      "reading": "かざりつけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "向き合い",
+      "basic_form": "向き合う",
+      "reading": "むきあい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "心",
+      "basic_form": "心",
+      "reading": "こころ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整える",
+      "basic_form": "整える",
+      "reading": "ととのえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "時間",
+      "basic_form": "時間",
+      "reading": "じかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "気づかされた",
+      "basic_form": "気付かす",
+      "reading": "きづかされた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これ",
+      "basic_form": "これ",
+      "reading": "これ",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "焦らず",
+      "basic_form": "焦る",
+      "reading": "あせらず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ペース",
+      "basic_form": "ペース",
+      "reading": "ぺーす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "続けていきたい",
+      "basic_form": "続ける",
+      "reading": "つづけていきたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思っている",
+      "basic_form": "思う",
+      "reading": "おもっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "以前": {
+      "meaning": "以前"
+    },
+    "日本": {
+      "meaning": "日本"
+    },
+    "伝統": {
+      "meaning": "傳統"
+    },
+    "文化": {
+      "meaning": "文化"
+    },
+    "興味": {
+      "meaning": "興趣"
+    },
+    "ある": {
+      "meaning": "有；存在"
+    },
+    "きっかけ": {
+      "meaning": "契機；開端"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "中々": {
+      "meaning": "遲遲；怎麼也（不）"
+    },
+    "一": {
+      "meaning": "一"
+    },
+    "歩": {
+      "meaning": "步"
+    },
+    "踏み出す": {
+      "meaning": "踏出；邁出"
+    },
+    "いる": {
+      "meaning": "（持續狀態）"
+    },
+    "しかし": {
+      "meaning": "但是"
+    },
+    "先日": {
+      "meaning": "前幾天"
+    },
+    "友人": {
+      "meaning": "朋友"
+    },
+    "個展": {
+      "meaning": "個展"
+    },
+    "美しい": {
+      "meaning": "美麗的"
+    },
+    "花": {
+      "meaning": "花"
+    },
+    "作品": {
+      "meaning": "作品"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "こんな": {
+      "meaning": "這樣的"
+    },
+    "風": {
+      "meaning": "樣子；方式"
+    },
+    "生ける": {
+      "meaning": "插（花）"
+    },
+    "強い": {
+      "meaning": "強烈的"
+    },
+    "思う": {
+      "meaning": "想；覺得"
+    },
+    "よう": {
+      "meaning": "表示變化或樣態"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "それ": {
+      "meaning": "那"
+    },
+    "思い切る": {
+      "meaning": "下定決心"
+    },
+    "近所": {
+      "meaning": "附近；鄰近"
+    },
+    "華道": {
+      "meaning": "華道（插花藝術）"
+    },
+    "教室": {
+      "meaning": "教室；課程"
+    },
+    "通う": {
+      "meaning": "往來；上（課）"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "こと": {
+      "meaning": "事情"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "最初": {
+      "meaning": "一開始"
+    },
+    "花材": {
+      "meaning": "花材"
+    },
+    "扱う": {
+      "meaning": "處理；對待"
+    },
+    "分かる": {
+      "meaning": "明白；懂"
+    },
+    "戸惑う": {
+      "meaning": "困惑；不知所措"
+    },
+    "多い": {
+      "meaning": "多的"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "丁寧": {
+      "meaning": "仔細；禮貌"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "行為": {
+      "meaning": "行為"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "単なる": {
+      "meaning": "單純的；只是"
+    },
+    "飾り付け": {
+      "meaning": "裝飾"
+    },
+    "向き合う": {
+      "meaning": "面對；正視"
+    },
+    "心": {
+      "meaning": "內心；心"
+    },
+    "整える": {
+      "meaning": "整理；調整"
+    },
+    "時間": {
+      "meaning": "時間"
+    },
+    "気付かす": {
+      "meaning": "使（人）察覺"
+    },
+    "これ": {
+      "meaning": "這"
+    },
+    "焦る": {
+      "meaning": "著急；焦躁"
+    },
+    "ペース": {
+      "meaning": "步調；節奏"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "自分": {
+      "meaning": "自己"
+    }
+  },
+  "particles": {
+    "から": "表示起點，「從〜」",
+    "に": "表示對象或到達點",
+    "が": "標示句子的主語，此處也可表示「雖然〜但是」的逆接語氣",
+    "て": "連接兩個動作或狀態，表示先後或原因",
+    "を": "標示動作的對象",
+    "と": "表示引用的內容，或連接名詞表示「和」",
+    "も": "「也」",
+    "で": "表示動作發生的場所，或原因",
+    "は": "提示句子的主題",
+    "すら": "「連〜都」，強調極端的例子",
+    "の": "表示所屬或修飾關係",
+    "だ": "斷定助動詞，常以「ではなく」的形式表示否定",
+    "ながら": "表示兩個動作同時進行，「一邊〜一邊」"
+  },
+  "translations": [
+    [
+      {
+        "text": "我從以前就對日本的傳統文化有興趣，但一直沒有契機，遲遲無法踏出第一步。",
+        "word": "きっかけ"
+      }
+    ],
+    [
+      {
+        "text": "但前幾天，在朋友的個展上看到美麗的花藝作品，便強烈地想著「我也想試著像這樣插花看看」。",
+        "word": "生ける"
+      }
+    ],
+    [
+      {
+        "text": "於是我下定決心，開始去附近的華道教室上課。",
+        "word": "思い切る"
+      }
+    ],
+    [
+      {
+        "text": "一開始連花材的處理方式都不懂，常常感到困惑，但老師總是一一仔細地教我。",
+        "word": "戸惑う"
+      }
+    ],
+    [
+      {
+        "text": "我察覺到，插花這個行為並不只是單純的裝飾，更是一段一邊面對花朵、一邊整理自己內心的時間。",
+        "word": "気付かす"
+      }
+    ],
+    [
+      {
+        "text": "今後也想不急不徐，照自己的步調繼續下去。",
+        "word": "焦る"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜ずに",
+      "note": "「不〜地」，書面的ない形替代"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜ことにする／〜ことになる",
+      "note": "決定／自然而然演變成的結果"
+    }
+  ]
+}

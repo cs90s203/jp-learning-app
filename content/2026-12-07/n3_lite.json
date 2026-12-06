@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-07",
+  "level": "n3_lite",
+  "title": "スキーを始めてみた",
+  "text": "今年の冬、ずっと気になっていたスキーをついに始めてみることにした。最初はまっすぐ滑ることさえ難しくて、何度も転んでしまった。インストラクターの説明を聞きながら練習するうちに、少しずつ体の使い方が分かってきた。三日目にはゆるやかな坂をスムーズに滑れるようになり、思わず声が出るほどうれしかった。雪山の景色も想像していた以上に美しく、すっかりスキーの魅力にはまってしまった。",
+  "tokens": [
+    {
+      "surface_form": "今年",
+      "basic_form": "今年",
+      "reading": "ことし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "冬",
+      "basic_form": "冬",
+      "reading": "ふゆ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ずっと",
+      "basic_form": "ずっと",
+      "reading": "ずっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "気",
+      "basic_form": "気",
+      "reading": "き",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっていた",
+      "basic_form": "なる",
+      "reading": "なっていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "スキー",
+      "basic_form": "スキー",
+      "reading": "すきー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ついに",
+      "basic_form": "遂に",
+      "reading": "ついに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "始めてみる",
+      "basic_form": "始める",
+      "reading": "はじめてみる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "まっすぐ",
+      "basic_form": "真っ直ぐ",
+      "reading": "まっすぐ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "滑る",
+      "basic_form": "滑る",
+      "reading": "すべる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さえ",
+      "basic_form": "さえ",
+      "reading": "さえ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "難しく",
+      "basic_form": "難しい",
+      "reading": "むずかしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "何",
+      "basic_form": "何",
+      "reading": "なん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "度",
+      "basic_form": "度",
+      "reading": "ど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "転んでしまった",
+      "basic_form": "転ぶ",
+      "reading": "ころんでしまった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "インストラクター",
+      "basic_form": "インストラクター",
+      "reading": "いんすとらくたー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "説明",
+      "basic_form": "説明",
+      "reading": "せつめい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "聞き",
+      "basic_form": "聞く",
+      "reading": "きき",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "練習",
+      "basic_form": "練習",
+      "reading": "れんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "ずつ",
+      "basic_form": "ずつ",
+      "reading": "ずつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体",
+      "basic_form": "体",
+      "reading": "からだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使い",
+      "basic_form": "使う",
+      "reading": "つかい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "方",
+      "basic_form": "方",
+      "reading": "かた",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "分かってきた",
+      "basic_form": "分かる",
+      "reading": "わかってきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "三",
+      "basic_form": "三",
+      "reading": "みっ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "か",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "目",
+      "basic_form": "目",
+      "reading": "め",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ゆるやか",
+      "basic_form": "緩やか",
+      "reading": "ゆるやか",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "だ",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "坂",
+      "basic_form": "坂",
+      "reading": "さか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "スムーズ",
+      "basic_form": "スムーズ",
+      "reading": "すむーず",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "滑れる",
+      "basic_form": "滑る",
+      "reading": "すべれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なり",
+      "basic_form": "なる",
+      "reading": "なり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "思わず",
+      "basic_form": "思う",
+      "reading": "おもわず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "出る",
+      "basic_form": "出る",
+      "reading": "でる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ほど",
+      "basic_form": "ほど",
+      "reading": "ほど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "うれしかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "雪山",
+      "basic_form": "雪山",
+      "reading": "ゆきやま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "景色",
+      "basic_form": "景色",
+      "reading": "けしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "想像",
+      "basic_form": "想像",
+      "reading": "そうぞう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "していた",
+      "basic_form": "する",
+      "reading": "していた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "以上",
+      "basic_form": "以上",
+      "reading": "いじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "美しく",
+      "basic_form": "美しい",
+      "reading": "うつくしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すっかり",
+      "basic_form": "すっかり",
+      "reading": "すっかり",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "スキー",
+      "basic_form": "スキー",
+      "reading": "すきー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "魅力",
+      "basic_form": "魅力",
+      "reading": "みりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "はまってしまった",
+      "basic_form": "はまる",
+      "reading": "はまってしまった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今年": {
+      "meaning": "今年"
+    },
+    "冬": {
+      "meaning": "冬天"
+    },
+    "ずっと": {
+      "meaning": "一直"
+    },
+    "気": {
+      "meaning": "在意；介意"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "スキー": {
+      "meaning": "滑雪"
+    },
+    "遂に": {
+      "meaning": "終於"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "こと": {
+      "meaning": "事情"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "最初": {
+      "meaning": "一開始；最初"
+    },
+    "真っ直ぐ": {
+      "meaning": "筆直地"
+    },
+    "滑る": {
+      "meaning": "滑"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "何": {
+      "meaning": "什麼；多少"
+    },
+    "度": {
+      "meaning": "次（量詞）"
+    },
+    "転ぶ": {
+      "meaning": "跌倒"
+    },
+    "インストラクター": {
+      "meaning": "教練"
+    },
+    "説明": {
+      "meaning": "說明"
+    },
+    "聞く": {
+      "meaning": "聽"
+    },
+    "練習": {
+      "meaning": "練習"
+    },
+    "うち": {
+      "meaning": "在〜期間；之內"
+    },
+    "少し": {
+      "meaning": "一點點"
+    },
+    "体": {
+      "meaning": "身體"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "分かる": {
+      "meaning": "明白；懂"
+    },
+    "三": {
+      "meaning": "三"
+    },
+    "緩やか": {
+      "meaning": "平緩的；緩和的"
+    },
+    "坂": {
+      "meaning": "坡道"
+    },
+    "スムーズ": {
+      "meaning": "順暢；流暢"
+    },
+    "よう": {
+      "meaning": "表示樣態、方式，「〜的樣子」"
+    },
+    "思う": {
+      "meaning": "不由得；不假思索地想"
+    },
+    "声": {
+      "meaning": "聲音"
+    },
+    "出る": {
+      "meaning": "發出；出來"
+    },
+    "嬉しい": {
+      "meaning": "開心的"
+    },
+    "雪山": {
+      "meaning": "雪山"
+    },
+    "景色": {
+      "meaning": "景色"
+    },
+    "想像": {
+      "meaning": "想像"
+    },
+    "以上": {
+      "meaning": "以上"
+    },
+    "美しい": {
+      "meaning": "美麗的"
+    },
+    "すっかり": {
+      "meaning": "完全地"
+    },
+    "魅力": {
+      "meaning": "魅力"
+    },
+    "はまる": {
+      "meaning": "沉迷；陷入"
+    }
+  },
+  "particles": {
+    "に": "表示變化的結果、對象，或動作發生的時間",
+    "を": "標示動作的對象",
+    "さえ": "「連〜都」，強調極端的例子",
+    "て": "連接兩個句子或狀態，表示原因或先後",
+    "も": "「也」，常與疑問詞連用表示強調",
+    "ながら": "表示兩個動作同時進行，「一邊〜一邊」",
+    "ずつ": "表示等量漸進，「漸漸地」",
+    "が": "標示句子的主語",
+    "な": "な形容詞修飾名詞時插入的連體形",
+    "ほど": "表示程度，「〜到〜的地步」",
+    "の": "表示所屬或修飾關係"
+  },
+  "translations": [
+    [
+      {
+        "text": "今年冬天，我終於開始嘗試一直很在意的滑雪了。",
+        "word": "スキー"
+      }
+    ],
+    [
+      {
+        "text": "一開始連筆直地滑行都很困難，跌倒了好幾次。",
+        "word": "転ぶ"
+      }
+    ],
+    [
+      {
+        "text": "一邊聽教練的說明一邊練習的過程中，漸漸抓到了身體使用的方式。",
+        "word": "分かる"
+      }
+    ],
+    [
+      {
+        "text": "第三天已經能順暢地滑下平緩的坡道，開心得不由自主地叫出聲來。",
+        "word": "嬉しい"
+      }
+    ],
+    [
+      {
+        "text": "雪山的景色也比想像中還要美麗，讓我完全迷上了滑雪的魅力。",
+        "word": "はまる"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜ことにする／〜ことになる",
+      "note": "決定／自然而然演變成的結果"
+    }
+  ]
+}

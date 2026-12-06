@@ -1,0 +1,1061 @@
+{
+  "date": "2026-12-07",
+  "level": "n2_lite",
+  "title": "スマート家電の普及",
+  "text": "近年、スマートフォンと連携できる家電製品が急速に普及している。例えば、外出先からエアコンの電源を入れたり、冷蔵庫の中身を確認したりすることが、スマホ一つで簡単にできるようになった。こうした製品は、特に共働き世帯や一人暮らしの人々から高く評価されている。帰宅前に部屋を暖めておけば、家に着いてすぐ快適に過ごせるからだ。一方で、初期費用の高さや、通信障害が起きた際に家電が動かなくなるという不安を感じる人も少なくない。便利さと安心感をどう両立させるかが、今後の課題だと言えるだろう。",
+  "tokens": [
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "スマート",
+      "basic_form": "スマート",
+      "reading": "すまーと",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "フォン",
+      "basic_form": "フォン",
+      "reading": "ふぉん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "連携",
+      "basic_form": "連携",
+      "reading": "れんけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "できる",
+      "basic_form": "できる",
+      "reading": "できる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "家電",
+      "basic_form": "家電",
+      "reading": "かでん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "製品",
+      "basic_form": "製品",
+      "reading": "せいひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急速",
+      "basic_form": "急速",
+      "reading": "きゅうそく",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "普及",
+      "basic_form": "普及",
+      "reading": "ふきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "している",
+      "basic_form": "する",
+      "reading": "している",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "例えば",
+      "basic_form": "例えば",
+      "reading": "たとえば",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "外出",
+      "basic_form": "外出",
+      "reading": "がいしゅつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "先",
+      "basic_form": "先",
+      "reading": "さき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "エアコン",
+      "basic_form": "エアコン",
+      "reading": "えあこん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "電源",
+      "basic_form": "電源",
+      "reading": "でんげん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "入れ",
+      "basic_form": "入れる",
+      "reading": "いれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "冷蔵",
+      "basic_form": "冷蔵",
+      "reading": "れいぞう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "庫",
+      "basic_form": "庫",
+      "reading": "こ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中身",
+      "basic_form": "中身",
+      "reading": "なかみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "確認",
+      "basic_form": "確認",
+      "reading": "かくにん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "し",
+      "basic_form": "する",
+      "reading": "し",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "スマホ",
+      "basic_form": "スマホ",
+      "reading": "すまほ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "つ",
+      "basic_form": "つ",
+      "reading": "つ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "簡単",
+      "basic_form": "簡単",
+      "reading": "かんたん",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "できる",
+      "basic_form": "できる",
+      "reading": "できる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "こう",
+      "basic_form": "こう",
+      "reading": "こう",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "製品",
+      "basic_form": "製品",
+      "reading": "せいひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "共働き",
+      "basic_form": "共働き",
+      "reading": "ともばたらき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "世帯",
+      "basic_form": "世帯",
+      "reading": "せたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一人暮らし",
+      "basic_form": "一人暮らし",
+      "reading": "ひとりぐらし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人々",
+      "basic_form": "人々",
+      "reading": "ひとびと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高く",
+      "basic_form": "高い",
+      "reading": "たかく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "評価",
+      "basic_form": "評価",
+      "reading": "ひょうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "されている",
+      "basic_form": "する",
+      "reading": "されている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "帰宅",
+      "basic_form": "帰宅",
+      "reading": "きたく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "前",
+      "basic_form": "前",
+      "reading": "まえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "部屋",
+      "basic_form": "部屋",
+      "reading": "へや",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "暖めておけ",
+      "basic_form": "温める",
+      "reading": "あたためておけ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ば",
+      "basic_form": "ば",
+      "reading": "ば",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家",
+      "basic_form": "家",
+      "reading": "いえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着い",
+      "basic_form": "着く",
+      "reading": "つい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すぐ",
+      "basic_form": "すぐ",
+      "reading": "すぐ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "快適",
+      "basic_form": "快適",
+      "reading": "かいてき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "過ごせる",
+      "basic_form": "過ごす",
+      "reading": "すごせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方",
+      "basic_form": "一方",
+      "reading": "いっぽう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "初期",
+      "basic_form": "初期",
+      "reading": "しょき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "費用",
+      "basic_form": "費用",
+      "reading": "ひよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高",
+      "basic_form": "高い",
+      "reading": "たか",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "さ",
+      "basic_form": "さ",
+      "reading": "さ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "通信",
+      "basic_form": "通信",
+      "reading": "つうしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "障害",
+      "basic_form": "障害",
+      "reading": "しょうがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "起きた",
+      "basic_form": "起きる",
+      "reading": "おきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "際",
+      "basic_form": "際",
+      "reading": "さい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "家電",
+      "basic_form": "家電",
+      "reading": "かでん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "動かなく",
+      "basic_form": "動く",
+      "reading": "うごかなく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "なる",
+      "basic_form": "なる",
+      "reading": "なる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "不安",
+      "basic_form": "不安",
+      "reading": "ふあん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "感じる",
+      "basic_form": "感じる",
+      "reading": "かんじる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "便利",
+      "basic_form": "便利",
+      "reading": "べんり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さ",
+      "basic_form": "さ",
+      "reading": "さ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "安心",
+      "basic_form": "安心",
+      "reading": "あんしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "感",
+      "basic_form": "感",
+      "reading": "かん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "どう",
+      "basic_form": "どう",
+      "reading": "どう",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "両立",
+      "basic_form": "両立",
+      "reading": "りょうりつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "させる",
+      "basic_form": "する",
+      "reading": "させる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言える",
+      "basic_form": "言う",
+      "reading": "いえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だ",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "近年": {
+      "meaning": "近年來"
+    },
+    "スマート": {
+      "meaning": "智慧型"
+    },
+    "フォン": {
+      "meaning": "電話"
+    },
+    "連携": {
+      "meaning": "連動；聯動"
+    },
+    "できる": {
+      "meaning": "能夠；可以"
+    },
+    "家電": {
+      "meaning": "家電"
+    },
+    "製品": {
+      "meaning": "產品"
+    },
+    "急速": {
+      "meaning": "急速；快速"
+    },
+    "普及": {
+      "meaning": "普及"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "例えば": {
+      "meaning": "例如"
+    },
+    "外出": {
+      "meaning": "外出"
+    },
+    "先": {
+      "meaning": "地點；之處"
+    },
+    "エアコン": {
+      "meaning": "冷氣"
+    },
+    "電源": {
+      "meaning": "電源"
+    },
+    "入れる": {
+      "meaning": "打開；放入"
+    },
+    "冷蔵": {
+      "meaning": "冷藏"
+    },
+    "中身": {
+      "meaning": "內容物"
+    },
+    "確認": {
+      "meaning": "確認"
+    },
+    "こと": {
+      "meaning": "事情"
+    },
+    "スマホ": {
+      "meaning": "智慧型手機"
+    },
+    "一": {
+      "meaning": "一"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "よう": {
+      "meaning": "表示樣態、方式"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "こう": {
+      "meaning": "這樣"
+    },
+    "特に": {
+      "meaning": "特別是"
+    },
+    "共働き": {
+      "meaning": "雙薪（家庭）"
+    },
+    "世帯": {
+      "meaning": "家庭；戶"
+    },
+    "一人暮らし": {
+      "meaning": "獨居"
+    },
+    "人々": {
+      "meaning": "人們"
+    },
+    "高い": {
+      "meaning": "高的"
+    },
+    "評価": {
+      "meaning": "評價；肯定"
+    },
+    "帰宅": {
+      "meaning": "回家"
+    },
+    "前": {
+      "meaning": "之前"
+    },
+    "部屋": {
+      "meaning": "房間"
+    },
+    "温める": {
+      "meaning": "使溫暖；加溫"
+    },
+    "家": {
+      "meaning": "家"
+    },
+    "着く": {
+      "meaning": "抵達"
+    },
+    "すぐ": {
+      "meaning": "馬上"
+    },
+    "快適": {
+      "meaning": "舒適"
+    },
+    "過ごす": {
+      "meaning": "度過"
+    },
+    "一方": {
+      "meaning": "另一方面"
+    },
+    "初期": {
+      "meaning": "初期"
+    },
+    "費用": {
+      "meaning": "費用"
+    },
+    "通信": {
+      "meaning": "通訊"
+    },
+    "障害": {
+      "meaning": "障礙；故障"
+    },
+    "起きる": {
+      "meaning": "發生"
+    },
+    "際": {
+      "meaning": "…之際；…時候"
+    },
+    "動く": {
+      "meaning": "運作；移動"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "不安": {
+      "meaning": "不安；擔心"
+    },
+    "感じる": {
+      "meaning": "感覺"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "便利": {
+      "meaning": "方便"
+    },
+    "安心": {
+      "meaning": "安心"
+    },
+    "感": {
+      "meaning": "感；感覺"
+    },
+    "どう": {
+      "meaning": "如何"
+    },
+    "両立": {
+      "meaning": "兼顧；並存"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "課題": {
+      "meaning": "課題；問題"
+    }
+  },
+  "particles": {
+    "と": "表示並列，或連接名詞表示「和」",
+    "が": "標示句子的主語",
+    "に": "表示變化的結果，或動作發生的時間點",
+    "から": "表示起點，「從〜」",
+    "を": "標示動作的對象",
+    "たり": "列舉動作，「或做〜或做〜」",
+    "で": "表示使用的方法/工具，或所處狀態",
+    "や": "列舉其中幾個例子，「〜和〜等」",
+    "の": "表示所屬或修飾關係",
+    "は": "提示句子的主題",
+    "ば": "表示假設條件，「如果〜的話」",
+    "も": "「也」",
+    "だ": "斷定助動詞",
+    "か": "此處表示疑問內容的名詞化，相當於「〜嗎」"
+  },
+  "translations": [
+    [
+      {
+        "text": "近年，能與智慧型手機連動的家電產品正急速普及。",
+        "word": "普及"
+      }
+    ],
+    [
+      {
+        "text": "例如，從外出的地方打開冷氣電源、確認冰箱裡的內容物，只要一支手機就能輕鬆完成。",
+        "word": "スマホ"
+      }
+    ],
+    [
+      {
+        "text": "這類產品特別受到雙薪家庭和獨居人士的高度肯定。",
+        "word": "一人暮らし"
+      }
+    ],
+    [
+      {
+        "text": "如果在回家前先把房間弄暖，一到家就能馬上過得很舒適。",
+        "word": "快適"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，也有不少人擔心初期費用偏高，以及通訊中斷時家電無法運作的問題。",
+        "word": "不安"
+      }
+    ],
+    [
+      {
+        "text": "如何兼顧便利性與安心感，可以說是今後的課題。",
+        "word": "両立"
+      }
+    ]
+  ],
+  "grammar_notes": []
+}
