@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-07",
+  "level": "n4",
+  "title": "家族との雪遊び",
+  "text": "先週の週末、家族と近くの山に雪遊びに行った。朝は寒かったが、みんな元気に雪だるまを作ったり、そりで滑ったりした。弟は雪合戦がしたくて、何度もわたしに雪玉を投げてきた。お昼は温かいスープを飲みながら、みんなで休んだ。帰りの車の中で、みんな疲れてすぐに眠ってしまった。久しぶりに家族みんなで笑った一日だった。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "週末",
+      "basic_form": "週末",
+      "reading": "しゅうまつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家族",
+      "basic_form": "家族",
+      "reading": "かぞく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "近く",
+      "basic_form": "近く",
+      "reading": "ちかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "山",
+      "basic_form": "山",
+      "reading": "やま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "雪遊び",
+      "basic_form": "雪遊び",
+      "reading": "ゆきあそび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行った",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "朝",
+      "basic_form": "朝",
+      "reading": "あさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "寒かった",
+      "basic_form": "寒い",
+      "reading": "さむかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "みんな",
+      "basic_form": "皆",
+      "reading": "みんな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "元気",
+      "basic_form": "元気",
+      "reading": "げんき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "雪",
+      "basic_form": "雪",
+      "reading": "ゆき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だるま",
+      "basic_form": "だるま",
+      "reading": "だるま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作っ",
+      "basic_form": "作る",
+      "reading": "つくっ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "そり",
+      "basic_form": "そり",
+      "reading": "そり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "滑っ",
+      "basic_form": "滑る",
+      "reading": "すべっ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "弟",
+      "basic_form": "弟",
+      "reading": "おとうと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "雪",
+      "basic_form": "雪",
+      "reading": "ゆき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "合戦",
+      "basic_form": "合戦",
+      "reading": "かっせん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "したく",
+      "basic_form": "する",
+      "reading": "したく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "何",
+      "basic_form": "何",
+      "reading": "なん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "度",
+      "basic_form": "度",
+      "reading": "ど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "わたし",
+      "basic_form": "私",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "雪玉",
+      "basic_form": "雪玉",
+      "reading": "ゆきだま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "投げてきた",
+      "basic_form": "投げる",
+      "reading": "なげてきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "お",
+      "basic_form": "御",
+      "reading": "お",
+      "pos": "接頭辞"
+    },
+    {
+      "surface_form": "昼",
+      "basic_form": "昼",
+      "reading": "ひる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "温かい",
+      "basic_form": "温かい",
+      "reading": "あたたかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "スープ",
+      "basic_form": "スープ",
+      "reading": "すーぷ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "飲み",
+      "basic_form": "飲む",
+      "reading": "のみ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "みんな",
+      "basic_form": "皆",
+      "reading": "みんな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休んだ",
+      "basic_form": "休む",
+      "reading": "やすんだ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "帰り",
+      "basic_form": "帰り",
+      "reading": "かえり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "車",
+      "basic_form": "車",
+      "reading": "くるま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中",
+      "basic_form": "中",
+      "reading": "なか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "みんな",
+      "basic_form": "皆",
+      "reading": "みんな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "疲れ",
+      "basic_form": "疲れる",
+      "reading": "つかれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すぐ",
+      "basic_form": "すぐ",
+      "reading": "すぐ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "眠ってしまった",
+      "basic_form": "眠る",
+      "reading": "ねむってしまった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "久し",
+      "basic_form": "久しい",
+      "reading": "ひさし",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "ぶり",
+      "basic_form": "振り",
+      "reading": "ぶり",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "家族",
+      "basic_form": "家族",
+      "reading": "かぞく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "みんな",
+      "basic_form": "皆",
+      "reading": "みんな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "笑った",
+      "basic_form": "笑う",
+      "reading": "わらった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "いち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "にち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上星期"
+    },
+    "週末": {
+      "meaning": "週末"
+    },
+    "家族": {
+      "meaning": "家人；家族"
+    },
+    "近く": {
+      "meaning": "附近"
+    },
+    "山": {
+      "meaning": "山"
+    },
+    "雪遊び": {
+      "meaning": "玩雪"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "朝": {
+      "meaning": "早上"
+    },
+    "寒い": {
+      "meaning": "冷的"
+    },
+    "皆": {
+      "meaning": "大家"
+    },
+    "元気": {
+      "meaning": "有精神；健康"
+    },
+    "雪": {
+      "meaning": "雪"
+    },
+    "だるま": {
+      "meaning": "不倒翁（此指雪人）"
+    },
+    "作る": {
+      "meaning": "做；製作"
+    },
+    "そり": {
+      "meaning": "雪橇"
+    },
+    "滑る": {
+      "meaning": "滑"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "弟": {
+      "meaning": "弟弟"
+    },
+    "合戦": {
+      "meaning": "戰鬥；對戰"
+    },
+    "何": {
+      "meaning": "什麼；多少"
+    },
+    "度": {
+      "meaning": "次（量詞）"
+    },
+    "私": {
+      "meaning": "我"
+    },
+    "雪玉": {
+      "meaning": "雪球"
+    },
+    "投げる": {
+      "meaning": "丟"
+    },
+    "昼": {
+      "meaning": "中午"
+    },
+    "温かい": {
+      "meaning": "溫暖的"
+    },
+    "スープ": {
+      "meaning": "湯"
+    },
+    "飲む": {
+      "meaning": "喝"
+    },
+    "休む": {
+      "meaning": "休息"
+    },
+    "帰り": {
+      "meaning": "回程；回去"
+    },
+    "車": {
+      "meaning": "車子"
+    },
+    "中": {
+      "meaning": "裡面"
+    },
+    "疲れる": {
+      "meaning": "累；疲倦"
+    },
+    "すぐ": {
+      "meaning": "馬上"
+    },
+    "眠る": {
+      "meaning": "睡著"
+    },
+    "久しい": {
+      "meaning": "好久（不見）"
+    },
+    "一": {
+      "meaning": "一"
+    },
+    "日": {
+      "meaning": "天；日子"
+    },
+    "笑う": {
+      "meaning": "笑"
+    }
+  },
+  "particles": {
+    "と": "連接名詞表示「和」，或表示「跟誰一起」",
+    "に": "表示到達的地點、時間、或動作的對象",
+    "は": "提示句子的主題",
+    "が": "標示主語，此處也可表示「雖然〜但是」的逆接語氣",
+    "たり": "列舉動作，「或做〜或做〜」",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "て": "連接兩個動作，表示先後順序",
+    "も": "「也」，常與疑問詞連用表示「無論多少次」等強調語氣",
+    "を": "標示動作的對象",
+    "ながら": "表示兩個動作同時進行，「一邊〜一邊」",
+    "の": "表示所屬或修飾關係"
+  },
+  "translations": [
+    [
+      {
+        "text": "上星期的週末，我和家人去附近的山上玩雪了。",
+        "word": "雪遊び"
+      }
+    ],
+    [
+      {
+        "text": "早上雖然很冷，但大家精神十足地堆雪人、又玩了雪橇。",
+        "word": "元気"
+      }
+    ],
+    [
+      {
+        "text": "弟弟想打雪仗，一直向我丟雪球。",
+        "word": "投げる"
+      }
+    ],
+    [
+      {
+        "text": "中午大家一邊喝溫熱的湯，一邊休息。",
+        "word": "温かい"
+      }
+    ],
+    [
+      {
+        "text": "回程的車上，大家都累得馬上就睡著了。",
+        "word": "疲れる"
+      }
+    ],
+    [
+      {
+        "text": "這是久違地全家人一起笑著度過的一天。",
+        "word": "笑う"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "普通形（辞書形/ない形/た形/なかった形）",
+      "note": "常體，用於複句、思考/傳聞句型前接"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜てしまう",
+      "note": "動作完成（遺憾/徹底語氣）"
+    }
+  ]
+}

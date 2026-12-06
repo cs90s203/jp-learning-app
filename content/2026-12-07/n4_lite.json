@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-07",
+  "level": "n4_lite",
+  "title": "はじめての藍染め体験",
+  "text": "先週、はじめて藍染め体験に行ってみた。白いハンカチを藍色に染めた。布を水につけたり絞ったりして、模様を作った。色がだんだん濃くなっていくのが面白かった。先生はとても親切だった。最後に自分だけの模様ができて、すごくうれしかった。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "はじめて",
+      "basic_form": "初めて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "藍染め",
+      "basic_form": "藍染め",
+      "reading": "あいぞめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "体験",
+      "basic_form": "体験",
+      "reading": "たいけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行ってみた",
+      "basic_form": "行く",
+      "reading": "いってみた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "白い",
+      "basic_form": "白い",
+      "reading": "しろい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "ハンカチ",
+      "basic_form": "ハンカチ",
+      "reading": "はんかち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "藍色",
+      "basic_form": "藍色",
+      "reading": "あいいろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "染めた",
+      "basic_form": "染める",
+      "reading": "そめた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "布",
+      "basic_form": "布",
+      "reading": "ぬの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "水",
+      "basic_form": "水",
+      "reading": "みず",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "つけ",
+      "basic_form": "付ける",
+      "reading": "つけ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "絞っ",
+      "basic_form": "絞る",
+      "reading": "しぼっ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たり",
+      "basic_form": "たり",
+      "reading": "たり",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "し",
+      "basic_form": "する",
+      "reading": "し",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "模様",
+      "basic_form": "模様",
+      "reading": "もよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作った",
+      "basic_form": "作る",
+      "reading": "つくった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "色",
+      "basic_form": "色",
+      "reading": "いろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だんだん",
+      "basic_form": "段々",
+      "reading": "だんだん",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "濃く",
+      "basic_form": "濃い",
+      "reading": "こく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "なっていく",
+      "basic_form": "なる",
+      "reading": "なっていく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "面白かった",
+      "basic_form": "面白い",
+      "reading": "おもしろかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "親切",
+      "basic_form": "親切",
+      "reading": "しんせつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最後",
+      "basic_form": "最後",
+      "reading": "さいご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "模様",
+      "basic_form": "模様",
+      "reading": "もよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "でき",
+      "basic_form": "できる",
+      "reading": "でき",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すごく",
+      "basic_form": "凄い",
+      "reading": "すごく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "うれしかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上星期"
+    },
+    "初めて": {
+      "meaning": "第一次"
+    },
+    "藍染め": {
+      "meaning": "藍染（一種染布工藝）"
+    },
+    "体験": {
+      "meaning": "體驗"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "白い": {
+      "meaning": "白色的"
+    },
+    "ハンカチ": {
+      "meaning": "手帕"
+    },
+    "藍色": {
+      "meaning": "藍色"
+    },
+    "染める": {
+      "meaning": "染（色）"
+    },
+    "布": {
+      "meaning": "布"
+    },
+    "水": {
+      "meaning": "水"
+    },
+    "付ける": {
+      "meaning": "浸泡；沾上"
+    },
+    "絞る": {
+      "meaning": "擰；絞"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "模様": {
+      "meaning": "花紋；圖案"
+    },
+    "作る": {
+      "meaning": "製作"
+    },
+    "色": {
+      "meaning": "顏色"
+    },
+    "段々": {
+      "meaning": "漸漸"
+    },
+    "濃い": {
+      "meaning": "濃的；深的"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "面白い": {
+      "meaning": "有趣的"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "親切": {
+      "meaning": "親切"
+    },
+    "最後": {
+      "meaning": "最後"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "できる": {
+      "meaning": "完成；能夠"
+    },
+    "凄い": {
+      "meaning": "非常；厲害"
+    },
+    "嬉しい": {
+      "meaning": "開心的"
+    }
+  },
+  "particles": {
+    "に": "表示動作對象或到達的地點",
+    "を": "標示動作的對象",
+    "たり": "列舉動作，「或做〜或做〜」",
+    "て": "連接兩個動作，表示先後順序",
+    "が": "標示句子的主語，或用於修飾子句中",
+    "の": "此處使名詞化，把前面的子句變成名詞性質的「〜的事」",
+    "は": "提示句子的主題",
+    "だけ": "表示限定範圍，「只有〜」"
+  },
+  "translations": [
+    [
+      {
+        "text": "上星期，我第一次去體驗了藍染。",
+        "word": "初めて"
+      }
+    ],
+    [
+      {
+        "text": "把白色的手帕染成了藍色。",
+        "word": "染める"
+      }
+    ],
+    [
+      {
+        "text": "把布泡在水裡，又擰又絞，做出了花紋。",
+        "word": "絞る"
+      }
+    ],
+    [
+      {
+        "text": "顏色漸漸變深的樣子很有趣。",
+        "word": "段々"
+      }
+    ],
+    [
+      {
+        "text": "老師人非常親切。",
+        "word": "親切"
+      }
+    ],
+    [
+      {
+        "text": "最後做出了只屬於自己的花紋，非常開心。",
+        "word": "嬉しい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜てみる",
+      "note": "嘗試做某事"
+    },
+    {
+      "sentence": 4,
+      "pattern": "普通形（辞書形/ない形/た形/なかった形）",
+      "note": "常體，用於複句、思考/傳聞句型前接"
+    }
+  ]
+}

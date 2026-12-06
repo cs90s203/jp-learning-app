@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-07",
+  "level": "n5",
+  "title": "駅で切符を買った",
+  "text": "今日、駅で切符を買いました。電車は十時に来て、わたしはすぐに乗りました。友達と一緒に窓の外を見ました。山がとてもきれいでした。電車の中でお弁当を食べました。楽しい一日でした。",
+  "tokens": [
+    {
+      "surface_form": "今日",
+      "basic_form": "今日",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "駅",
+      "basic_form": "駅",
+      "reading": "えき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "切符",
+      "basic_form": "切符",
+      "reading": "きっぷ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買いました",
+      "basic_form": "買う",
+      "reading": "かいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "電車",
+      "basic_form": "電車",
+      "reading": "でんしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "十",
+      "basic_form": "十",
+      "reading": "じゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "時",
+      "basic_form": "時",
+      "reading": "じ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "来て",
+      "basic_form": "くる",
+      "reading": "きて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "わたし",
+      "basic_form": "私",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すぐ",
+      "basic_form": "すぐ",
+      "reading": "すぐ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "乗りました",
+      "basic_form": "乗る",
+      "reading": "のりました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一緒",
+      "basic_form": "一緒",
+      "reading": "いっしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "窓",
+      "basic_form": "窓",
+      "reading": "まど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "外",
+      "basic_form": "外",
+      "reading": "そと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見ました",
+      "basic_form": "見る",
+      "reading": "みました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "山",
+      "basic_form": "山",
+      "reading": "やま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "きれい",
+      "basic_form": "きれい",
+      "reading": "きれい",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "でした",
+      "basic_form": "です",
+      "reading": "でした",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "電車",
+      "basic_form": "電車",
+      "reading": "でんしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中",
+      "basic_form": "中",
+      "reading": "なか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "お",
+      "basic_form": "御",
+      "reading": "お",
+      "pos": "接頭辞"
+    },
+    {
+      "surface_form": "弁当",
+      "basic_form": "弁当",
+      "reading": "べんとう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "食べました",
+      "basic_form": "食べる",
+      "reading": "たべました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "楽しい",
+      "basic_form": "楽しい",
+      "reading": "たのしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "一",
+      "basic_form": "一",
+      "reading": "いち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "にち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "でした",
+      "basic_form": "です",
+      "reading": "でした",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今日": {
+      "meaning": "今天"
+    },
+    "駅": {
+      "meaning": "車站"
+    },
+    "切符": {
+      "meaning": "車票"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "電車": {
+      "meaning": "電車"
+    },
+    "十": {
+      "meaning": "十"
+    },
+    "時": {
+      "meaning": "…點鐘"
+    },
+    "くる": {
+      "meaning": "來"
+    },
+    "私": {
+      "meaning": "我"
+    },
+    "すぐ": {
+      "meaning": "馬上；立刻"
+    },
+    "乗る": {
+      "meaning": "搭乘"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "一緒": {
+      "meaning": "一起"
+    },
+    "窓": {
+      "meaning": "窗戶"
+    },
+    "外": {
+      "meaning": "外面"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "山": {
+      "meaning": "山"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "きれい": {
+      "meaning": "漂亮；美麗"
+    },
+    "中": {
+      "meaning": "裡面"
+    },
+    "弁当": {
+      "meaning": "便當"
+    },
+    "食べる": {
+      "meaning": "吃"
+    },
+    "楽しい": {
+      "meaning": "開心的；快樂的"
+    },
+    "一": {
+      "meaning": "一"
+    },
+    "日": {
+      "meaning": "天；日子"
+    }
+  },
+  "particles": {
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "を": "標示動作的對象",
+    "に": "表示時間點、動作對象、或到達的地點",
+    "は": "提示句子的主題",
+    "と": "連接名詞表示「和」，或表示「跟誰一起」",
+    "が": "標示句子的主語"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天在車站買了車票。",
+        "word": "切符"
+      }
+    ],
+    [
+      {
+        "text": "電車十點到了，我馬上就搭上了。",
+        "word": "乗る"
+      }
+    ],
+    [
+      {
+        "text": "我和朋友一起看了窗外。",
+        "word": "友達"
+      }
+    ],
+    [
+      {
+        "text": "山非常漂亮。",
+        "word": "きれい"
+      }
+    ],
+    [
+      {
+        "text": "在電車裡吃了便當。",
+        "word": "弁当"
+      }
+    ],
+    [
+      {
+        "text": "是開心的一天。",
+        "word": "楽しい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "動詞ます形",
+      "note": "禮貌體現在式，肯定/否定/過去/過去否定四段變化"
+    },
+    {
+      "sentence": 1,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜と（並列/一起）",
+      "note": "連接名詞表示「和」，或表示「跟誰一起」"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜で（場所/方法）",
+      "note": "表示動作發生的場所，或使用的方法/工具"
+    }
+  ]
+}

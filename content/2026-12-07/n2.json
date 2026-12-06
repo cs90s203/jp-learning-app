@@ -1,0 +1,1300 @@
+{
+  "date": "2026-12-07",
+  "level": "n2",
+  "title": "地方移住の広がり",
+  "text": "コロナ禍をきっかけにリモートワークが定着して以来、都市部から地方へ移住する人の数が着実に増えている。総務省の調査によれば、地方移住に関する相談件数はここ数年で大幅に増加しており、特に二十代から四十代の層における関心の高まりが顕著だという。背景には、満員電車や住居費の高さといった都市生活特有のストレスから解放されたいという思いに加え、子育て環境や自然とのふれあいを重視する価値観の変化があると考えられる。もっとも、地方には地方なりの人間関係の濃さや、インフラの不便さといった課題も存在する。移住を成功させるためには、理想だけでなく現実的な情報収集と準備が欠かせないと言えるだろう。",
+  "tokens": [
+    {
+      "surface_form": "コロナ",
+      "basic_form": "コロナ",
+      "reading": "ころな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "禍",
+      "basic_form": "禍",
+      "reading": "か",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "リモート",
+      "basic_form": "リモート",
+      "reading": "りもーと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ワーク",
+      "basic_form": "ワーク",
+      "reading": "わーく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "定着",
+      "basic_form": "定着",
+      "reading": "ていちゃく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "し",
+      "basic_form": "する",
+      "reading": "し",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "て",
+      "basic_form": "て",
+      "reading": "て",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "以来",
+      "basic_form": "以来",
+      "reading": "いらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都市",
+      "basic_form": "都市",
+      "reading": "とし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "部",
+      "basic_form": "部",
+      "reading": "ぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "移住",
+      "basic_form": "移住",
+      "reading": "いじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "数",
+      "basic_form": "数",
+      "reading": "かず",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着実",
+      "basic_form": "着実",
+      "reading": "ちゃくじつ",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "増えている",
+      "basic_form": "増える",
+      "reading": "ふえている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "総務",
+      "basic_form": "総務",
+      "reading": "そうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "省",
+      "basic_form": "省",
+      "reading": "しょう",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "調査",
+      "basic_form": "調査",
+      "reading": "ちょうさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "よれ",
+      "basic_form": "よる",
+      "reading": "よれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ば",
+      "basic_form": "ば",
+      "reading": "ば",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "移住",
+      "basic_form": "移住",
+      "reading": "いじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "関する",
+      "basic_form": "関する",
+      "reading": "かんする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "相談",
+      "basic_form": "相談",
+      "reading": "そうだん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "件数",
+      "basic_form": "件数",
+      "reading": "けんすう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ここ",
+      "basic_form": "ここ",
+      "reading": "ここ",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "数",
+      "basic_form": "数",
+      "reading": "すう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "年",
+      "basic_form": "年",
+      "reading": "ねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大幅",
+      "basic_form": "大幅",
+      "reading": "おおはば",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "増加",
+      "basic_form": "増加",
+      "reading": "ぞうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "しており",
+      "basic_form": "する",
+      "reading": "しており",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "二十",
+      "basic_form": "二十",
+      "reading": "にじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "代",
+      "basic_form": "代",
+      "reading": "だい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "四十",
+      "basic_form": "四十",
+      "reading": "よんじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "代",
+      "basic_form": "代",
+      "reading": "だい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "層",
+      "basic_form": "層",
+      "reading": "そう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "おける",
+      "basic_form": "おける",
+      "reading": "おける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "関心",
+      "basic_form": "関心",
+      "reading": "かんしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高まり",
+      "basic_form": "高まり",
+      "reading": "たかまり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "顕著",
+      "basic_form": "顕著",
+      "reading": "けんちょ",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "満員",
+      "basic_form": "満員",
+      "reading": "まんいん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "電車",
+      "basic_form": "電車",
+      "reading": "でんしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "住居",
+      "basic_form": "住居",
+      "reading": "じゅうきょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "費",
+      "basic_form": "費",
+      "reading": "ひ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高",
+      "basic_form": "高い",
+      "reading": "たか",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "さ",
+      "basic_form": "さ",
+      "reading": "さ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いった",
+      "basic_form": "言う",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "都市",
+      "basic_form": "都市",
+      "reading": "とし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "生活",
+      "basic_form": "生活",
+      "reading": "せいかつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "特有",
+      "basic_form": "特有",
+      "reading": "とくゆう",
+      "pos": "形状詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ストレス",
+      "basic_form": "ストレス",
+      "reading": "すとれす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "解放",
+      "basic_form": "解放",
+      "reading": "かいほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "されたい",
+      "basic_form": "する",
+      "reading": "されたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いう",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "思い",
+      "basic_form": "思い",
+      "reading": "おもい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "加え",
+      "basic_form": "加える",
+      "reading": "くわえ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "子育て",
+      "basic_form": "子育て",
+      "reading": "こそだて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "環境",
+      "basic_form": "環境",
+      "reading": "かんきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自然",
+      "basic_form": "自然",
+      "reading": "しぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ふれあい",
+      "basic_form": "触れ合い",
+      "reading": "ふれあい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "重視",
+      "basic_form": "重視",
+      "reading": "じゅうし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "価値",
+      "basic_form": "価値",
+      "reading": "かち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "観",
+      "basic_form": "観",
+      "reading": "かん",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "変化",
+      "basic_form": "変化",
+      "reading": "へんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "考えられる",
+      "basic_form": "考える",
+      "reading": "かんがえられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もっとも",
+      "basic_form": "もっとも",
+      "reading": "もっとも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "なり",
+      "basic_form": "形",
+      "reading": "なり",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人間",
+      "basic_form": "人間",
+      "reading": "にんげん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "関係",
+      "basic_form": "関係",
+      "reading": "かんけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "濃",
+      "basic_form": "濃い",
+      "reading": "こ",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "さ",
+      "basic_form": "さ",
+      "reading": "さ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "インフラ",
+      "basic_form": "インフラ",
+      "reading": "いんふら",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不便",
+      "basic_form": "不便",
+      "reading": "ふべん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さ",
+      "basic_form": "さ",
+      "reading": "さ",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いった",
+      "basic_form": "言う",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "存在",
+      "basic_form": "存在",
+      "reading": "そんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "移住",
+      "basic_form": "移住",
+      "reading": "いじゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "成功",
+      "basic_form": "成功",
+      "reading": "せいこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "させる",
+      "basic_form": "する",
+      "reading": "させる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ため",
+      "basic_form": "ため",
+      "reading": "ため",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "理想",
+      "basic_form": "理想",
+      "reading": "りそう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "だ",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "現実",
+      "basic_form": "現実",
+      "reading": "げんじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "的",
+      "basic_form": "的",
+      "reading": "てき",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "だ",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "情報",
+      "basic_form": "情報",
+      "reading": "じょうほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "収集",
+      "basic_form": "収集",
+      "reading": "しゅうしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "準備",
+      "basic_form": "準備",
+      "reading": "じゅんび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "欠かせない",
+      "basic_form": "欠かす",
+      "reading": "かかせない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言える",
+      "basic_form": "言う",
+      "reading": "いえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だ",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "コロナ": {
+      "meaning": "新冠（病毒）"
+    },
+    "禍": {
+      "meaning": "禍害；災禍"
+    },
+    "きっかけ": {
+      "meaning": "契機"
+    },
+    "リモート": {
+      "meaning": "遠端"
+    },
+    "ワーク": {
+      "meaning": "工作"
+    },
+    "定着": {
+      "meaning": "普及；扎根"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "以来": {
+      "meaning": "以來"
+    },
+    "都市": {
+      "meaning": "都市"
+    },
+    "部": {
+      "meaning": "地區；部分"
+    },
+    "地方": {
+      "meaning": "地方"
+    },
+    "移住": {
+      "meaning": "移居"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "数": {
+      "meaning": "數量"
+    },
+    "着実": {
+      "meaning": "穩健；踏實"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "総務": {
+      "meaning": "總務"
+    },
+    "調査": {
+      "meaning": "調查"
+    },
+    "よる": {
+      "meaning": "根據；依據"
+    },
+    "関する": {
+      "meaning": "關於"
+    },
+    "相談": {
+      "meaning": "諮詢；商量"
+    },
+    "件数": {
+      "meaning": "件數"
+    },
+    "ここ": {
+      "meaning": "這；最近（此指「這幾年」）"
+    },
+    "年": {
+      "meaning": "年"
+    },
+    "大幅": {
+      "meaning": "大幅"
+    },
+    "増加": {
+      "meaning": "增加"
+    },
+    "特に": {
+      "meaning": "特別是"
+    },
+    "二十": {
+      "meaning": "二十"
+    },
+    "代": {
+      "meaning": "世代；年齡層"
+    },
+    "四十": {
+      "meaning": "四十"
+    },
+    "層": {
+      "meaning": "階層；群體"
+    },
+    "おける": {
+      "meaning": "在〜（方面/之中）"
+    },
+    "関心": {
+      "meaning": "關心；關注"
+    },
+    "高まり": {
+      "meaning": "升高；高漲"
+    },
+    "顕著": {
+      "meaning": "顯著"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "満員": {
+      "meaning": "客滿；擁擠"
+    },
+    "電車": {
+      "meaning": "電車"
+    },
+    "住居": {
+      "meaning": "住宅；居所"
+    },
+    "高い": {
+      "meaning": "高的"
+    },
+    "生活": {
+      "meaning": "生活"
+    },
+    "特有": {
+      "meaning": "特有"
+    },
+    "ストレス": {
+      "meaning": "壓力"
+    },
+    "解放": {
+      "meaning": "解放；擺脫"
+    },
+    "思い": {
+      "meaning": "想法；念頭"
+    },
+    "加える": {
+      "meaning": "加上"
+    },
+    "子育て": {
+      "meaning": "育兒"
+    },
+    "環境": {
+      "meaning": "環境"
+    },
+    "自然": {
+      "meaning": "自然"
+    },
+    "触れ合い": {
+      "meaning": "親近接觸"
+    },
+    "重視": {
+      "meaning": "重視"
+    },
+    "価値": {
+      "meaning": "價值"
+    },
+    "変化": {
+      "meaning": "變化"
+    },
+    "ある": {
+      "meaning": "有；存在"
+    },
+    "考える": {
+      "meaning": "認為；思考"
+    },
+    "もっとも": {
+      "meaning": "不過；話雖如此"
+    },
+    "人間": {
+      "meaning": "人；人類"
+    },
+    "関係": {
+      "meaning": "關係"
+    },
+    "濃い": {
+      "meaning": "濃厚的；密切的"
+    },
+    "インフラ": {
+      "meaning": "基礎建設"
+    },
+    "不便": {
+      "meaning": "不便"
+    },
+    "課題": {
+      "meaning": "課題；問題"
+    },
+    "存在": {
+      "meaning": "存在"
+    },
+    "成功": {
+      "meaning": "成功"
+    },
+    "ため": {
+      "meaning": "為了"
+    },
+    "理想": {
+      "meaning": "理想"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "現実": {
+      "meaning": "現實"
+    },
+    "情報": {
+      "meaning": "資訊"
+    },
+    "収集": {
+      "meaning": "蒐集"
+    },
+    "準備": {
+      "meaning": "準備"
+    },
+    "欠かす": {
+      "meaning": "缺少"
+    }
+  },
+  "particles": {
+    "を": "標示動作的對象",
+    "に": "表示變化的結果、對象，或動作發生的場所",
+    "が": "標示句子的主語",
+    "て": "連接兩個動作，表示先後或原因",
+    "から": "表示起點，「從〜」",
+    "へ": "表示移動的方向",
+    "の": "表示所屬或修飾關係",
+    "は": "提示句子的主題",
+    "ば": "表示假設條件，「如果〜的話」",
+    "で": "表示所處範圍、場所或方法",
+    "と": "表示引用的內容，或連接名詞表示「和」",
+    "や": "列舉其中幾個例子，「〜和〜等」",
+    "も": "「也」",
+    "だ": "斷定助動詞",
+    "な": "な形容詞修飾名詞時插入的連體形",
+    "だけ": "表示限定範圍，「只〜」"
+  },
+  "translations": [
+    [
+      {
+        "text": "自新冠疫情為契機、遠距工作普及以來，從都市移居到地方的人數穩定增加。",
+        "word": "きっかけ"
+      }
+    ],
+    [
+      {
+        "text": "根據總務省的調查，有關地方移居的諮詢件數這幾年大幅增加，尤其二十到四十歲世代的關注升高十分顯著。",
+        "word": "関心"
+      }
+    ],
+    [
+      {
+        "text": "背景原因除了想擺脫客滿電車、高額住宅費等都市生活特有壓力的想法之外，也可能是重視育兒環境與親近自然等價值觀的轉變。",
+        "word": "解放"
+      }
+    ],
+    [
+      {
+        "text": "不過，地方也有地方特有的人際關係緊密度，以及基礎建設不便等課題存在。",
+        "word": "もっとも"
+      }
+    ],
+    [
+      {
+        "text": "要讓移居成功，除了理想之外，也不可缺少務實的資訊蒐集與準備。",
+        "word": "欠かす"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜をきっかけに",
+      "note": "「以〜為契機」"
+    }
+  ]
+}
