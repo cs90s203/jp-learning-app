@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "level": "n5_lite",
+  "title": "わたしの眼鏡",
+  "text": "わたしは眼鏡があります。黒くて軽い眼鏡です。でも、少し古いです。新しい眼鏡がほしいです。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "眼鏡", "basic_form": "眼鏡", "reading": "めがね", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "黒くて", "basic_form": "黒い", "reading": "くろくて", "pos": "形容詞" },
+    { "surface_form": "軽い", "basic_form": "軽い", "reading": "かるい", "pos": "形容詞" },
+    { "surface_form": "眼鏡", "basic_form": "眼鏡", "reading": "めがね", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "でも", "basic_form": "でも", "reading": "でも", "pos": "接続詞" },
+    { "surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号" },
+    { "surface_form": "少し", "basic_form": "少し", "reading": "すこし", "pos": "副詞" },
+    { "surface_form": "古い", "basic_form": "古い", "reading": "ふるい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "新しい", "basic_form": "新しい", "reading": "あたらしい", "pos": "形容詞" },
+    { "surface_form": "眼鏡", "basic_form": "眼鏡", "reading": "めがね", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "ほしい", "basic_form": "ほしい", "reading": "ほしい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "眼鏡": { "meaning": "眼鏡" },
+    "ある": { "meaning": "有、在" },
+    "黒い": { "meaning": "黑色的" },
+    "軽い": { "meaning": "輕的" },
+    "でも": { "meaning": "不過、但是" },
+    "少し": { "meaning": "一點、稍微" },
+    "古い": { "meaning": "舊的、老舊的" },
+    "新しい": { "meaning": "新的" },
+    "ほしい": { "meaning": "想要的" }
+  },
+  "particles": {
+    "は": "主題標記，標示句子的主題",
+    "が": "主語標記，標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+  },
+  "translations": [
+    [ { "text": "我", "word": "わたし" }, { "text": "有眼鏡。", "word": "ある" } ],
+    [ { "text": "是黑色又", "word": "黒い" }, { "text": "輕的眼鏡。", "word": "軽い" } ],
+    [ { "text": "不過，", "word": "でも" }, { "text": "有點舊。", "word": "古い" } ],
+    [ { "text": "想要", "word": "ほしい" }, { "text": "新的眼鏡。", "word": "新しい" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜が（主語標記）", "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）" },
+    { "sentence": 1, "pattern": "〜くて／〜で（形容詞て形）", "note": "連接兩個形容詞子句，表示並列或原因" },
+    { "sentence": 2, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった" }
+  ]
+}
