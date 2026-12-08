@@ -1,0 +1,838 @@
+{
+  "date": "2026-12-09",
+  "level": "n2_lite",
+  "title": "キャッシュレス決済の普及",
+  "text": "近年、スマートフォンアプリやICカードを使ったキャッシュレス決済が、急速に広がりを見せている。現金を持ち歩かなくても買い物ができる便利さから、若い世代を中心に支持を集めている。一方で、高齢者の中には操作に不慣れな人も多く、対応が追いついていない店舗も見られる。また、停電や通信障害が起きた際には決済ができなくなるという課題も指摘されている。こうした課題を解決しながら、社会全体でどのように普及を進めていくかが、今後の重要なテーマとなっている。",
+  "tokens": [
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "スマートフォンアプリ",
+      "basic_form": "スマートフォンアプリ",
+      "reading": "すまーとふぉんあぷり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ICカード",
+      "basic_form": "ICカード",
+      "reading": "あいしーかーど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使った",
+      "basic_form": "使う",
+      "reading": "つかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "キャッシュレス決済",
+      "basic_form": "キャッシュレス決済",
+      "reading": "きゃっしゅれすけっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "急速",
+      "basic_form": "急速",
+      "reading": "きゅうそく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がり",
+      "basic_form": "広がり",
+      "reading": "ひろがり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見せている",
+      "basic_form": "見せる",
+      "reading": "みせている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "現金",
+      "basic_form": "現金",
+      "reading": "げんきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持ち歩かなくても",
+      "basic_form": "持ち歩く",
+      "reading": "もちあるかなくても",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "買い物",
+      "basic_form": "買い物",
+      "reading": "かいもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できる",
+      "basic_form": "できる",
+      "reading": "できる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "便利さ",
+      "basic_form": "便利さ",
+      "reading": "べんりさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "若い",
+      "basic_form": "若い",
+      "reading": "わかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "世代",
+      "basic_form": "世代",
+      "reading": "せだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中心",
+      "basic_form": "中心",
+      "reading": "ちゅうしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "支持",
+      "basic_form": "支持",
+      "reading": "しじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "集めている",
+      "basic_form": "集める",
+      "reading": "あつめている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方",
+      "basic_form": "一方",
+      "reading": "いっぽう",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "高齢者",
+      "basic_form": "高齢者",
+      "reading": "こうれいしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "中",
+      "basic_form": "中",
+      "reading": "なか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "操作",
+      "basic_form": "操作",
+      "reading": "そうさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不慣れ",
+      "basic_form": "不慣れ",
+      "reading": "ふなれ",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多く",
+      "basic_form": "多い",
+      "reading": "おおく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "対応",
+      "basic_form": "対応",
+      "reading": "たいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "追いついていない",
+      "basic_form": "追いつく",
+      "reading": "おいついていない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "店舗",
+      "basic_form": "店舗",
+      "reading": "てんぽ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見られる",
+      "basic_form": "見る",
+      "reading": "みられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "また",
+      "basic_form": "また",
+      "reading": "また",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "停電",
+      "basic_form": "停電",
+      "reading": "ていでん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "通信障害",
+      "basic_form": "通信障害",
+      "reading": "つうしんしょうがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "起きた",
+      "basic_form": "起きる",
+      "reading": "おきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "際",
+      "basic_form": "際",
+      "reading": "さい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "決済",
+      "basic_form": "決済",
+      "reading": "けっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できなく",
+      "basic_form": "できる",
+      "reading": "できなく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "なる",
+      "basic_form": "なる",
+      "reading": "なる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘されている",
+      "basic_form": "指摘する",
+      "reading": "してきされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "こうした",
+      "basic_form": "こうした",
+      "reading": "こうした",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "解決し",
+      "basic_form": "解決する",
+      "reading": "かいけつし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "社会全体",
+      "basic_form": "社会全体",
+      "reading": "しゃかいぜんたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "どのように",
+      "basic_form": "どのように",
+      "reading": "どのように",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "普及",
+      "basic_form": "普及",
+      "reading": "ふきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進めて",
+      "basic_form": "進める",
+      "reading": "すすめて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いく",
+      "basic_form": "いく",
+      "reading": "いく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "重要",
+      "basic_form": "重要",
+      "reading": "じゅうよう",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "テーマ",
+      "basic_form": "テーマ",
+      "reading": "てーま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっている",
+      "basic_form": "なる",
+      "reading": "なっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "近年": {
+      "meaning": "近年來"
+    },
+    "スマートフォンアプリ": {
+      "meaning": "智慧型手機應用程式"
+    },
+    "ICカード": {
+      "meaning": "IC卡（感應卡）"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "キャッシュレス決済": {
+      "meaning": "無現金支付"
+    },
+    "急速": {
+      "meaning": "迅速的"
+    },
+    "広がり": {
+      "meaning": "擴大、普及"
+    },
+    "見せる": {
+      "meaning": "顯示、呈現"
+    },
+    "現金": {
+      "meaning": "現金"
+    },
+    "持ち歩く": {
+      "meaning": "隨身攜帶"
+    },
+    "買い物": {
+      "meaning": "購物"
+    },
+    "できる": {
+      "meaning": "能夠、可以"
+    },
+    "便利さ": {
+      "meaning": "便利性"
+    },
+    "若い": {
+      "meaning": "年輕的"
+    },
+    "世代": {
+      "meaning": "世代"
+    },
+    "中心": {
+      "meaning": "中心（を中心に：以〜為中心）"
+    },
+    "支持": {
+      "meaning": "支持"
+    },
+    "集める": {
+      "meaning": "收集、聚集"
+    },
+    "一方": {
+      "meaning": "另一方面"
+    },
+    "高齢者": {
+      "meaning": "高齡者"
+    },
+    "中": {
+      "meaning": "之中、當中"
+    },
+    "操作": {
+      "meaning": "操作"
+    },
+    "不慣れ": {
+      "meaning": "不熟悉的"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "多い": {
+      "meaning": "多的"
+    },
+    "対応": {
+      "meaning": "應對、因應"
+    },
+    "追いつく": {
+      "meaning": "趕上、跟上"
+    },
+    "店舗": {
+      "meaning": "店鋪"
+    },
+    "見る": {
+      "meaning": "看、被看見"
+    },
+    "また": {
+      "meaning": "此外、又"
+    },
+    "停電": {
+      "meaning": "停電"
+    },
+    "通信障害": {
+      "meaning": "通訊障礙"
+    },
+    "起きる": {
+      "meaning": "發生"
+    },
+    "際": {
+      "meaning": "…的時候、場合"
+    },
+    "決済": {
+      "meaning": "付款、結算"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "課題": {
+      "meaning": "課題、問題"
+    },
+    "指摘する": {
+      "meaning": "指出"
+    },
+    "こうした": {
+      "meaning": "這樣的"
+    },
+    "解決する": {
+      "meaning": "解決"
+    },
+    "社会全体": {
+      "meaning": "整個社會"
+    },
+    "どのように": {
+      "meaning": "如何地"
+    },
+    "普及": {
+      "meaning": "普及"
+    },
+    "進める": {
+      "meaning": "推進"
+    },
+    "いく": {
+      "meaning": "去（〜ていく：表示持續朝某方向發展）"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "重要": {
+      "meaning": "重要的"
+    },
+    "テーマ": {
+      "meaning": "主題"
+    }
+  },
+  "particles": {
+    "や": "列舉，「和」（不完全列舉，暗示還有其他）",
+    "を": "受詞標記，標示動作的對象",
+    "が": "主語標記，標示句子的主語",
+    "に": "表示對象、到達點、或轉變結果",
+    "から": "表示原因理由，「因為」",
+    "で": "表示場所，或逆接前的連接",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題標記，標示句子的主題",
+    "も": "「也」，會取代が/を，但と、で等助詞保留",
+    "という": "「叫做〜」，用於引用名稱或說法",
+    "ながら": "表示兩個動作同時進行，「一邊〜一邊〜」",
+    "か": "疑問、不確定語氣",
+    "と": "引用內容前的助詞，或表示結果狀態（〜となる）"
+  },
+  "translations": [
+    [
+      {
+        "text": "近年，",
+        "word": "近年"
+      },
+      {
+        "text": "使用智慧型手機應用程式或IC卡的無現金支付正迅速普及。",
+        "word": "キャッシュレス決済"
+      }
+    ],
+    [
+      {
+        "text": "由於不用帶現金也能購物的便利性，",
+        "word": "便利さ"
+      },
+      {
+        "text": "特別受到年輕世代的支持。",
+        "word": "支持"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，高齡者中有不少人不擅長操作，",
+        "word": "不慣れ"
+      },
+      {
+        "text": "也有一些店鋪尚未跟上這個趨勢。",
+        "word": "追いつく"
+      }
+    ],
+    [
+      {
+        "text": "此外，也有人指出，",
+        "word": "指摘する"
+      },
+      {
+        "text": "一旦發生停電或通訊障礙，就會無法付款的課題。",
+        "word": "決済"
+      }
+    ],
+    [
+      {
+        "text": "一邊解決這些課題，",
+        "word": "解決する"
+      },
+      {
+        "text": "整個社會該如何推進普及，已成為今後的重要課題。",
+        "word": "普及"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜一方で",
+      "note": "「另一方面」，對比"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜という",
+      "note": "「叫做〜」，用於引用名稱或說法"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜ながら（一邊〜一邊）",
+      "note": "表示兩個動作同時進行"
+    }
+  ]
+}

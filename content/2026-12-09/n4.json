@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-09",
+  "level": "n4",
+  "title": "友達とのホタル観賞",
+  "text": "先月の夜、友達と近くの川へホタルを見に行った。暗い道を歩いていたら、急に光がふわっと飛んできて驚いた。写真を撮ったり、じっと眺めたりしているうちに、時間を忘れてしまうほどきれいだった。友達は「来年もまた来ようね」と言った。都会では見ることができない景色なので、とても貴重な夜になった。",
+  "tokens": [
+    {
+      "surface_form": "先月",
+      "basic_form": "先月",
+      "reading": "せんげつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "夜",
+      "basic_form": "夜",
+      "reading": "よる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "近く",
+      "basic_form": "近く",
+      "reading": "ちかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "川",
+      "basic_form": "川",
+      "reading": "かわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ホタル",
+      "basic_form": "ホタル",
+      "reading": "ほたる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見",
+      "basic_form": "見る",
+      "reading": "み",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行った",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "暗い",
+      "basic_form": "暗い",
+      "reading": "くらい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "道",
+      "basic_form": "道",
+      "reading": "みち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "歩いていたら",
+      "basic_form": "歩く",
+      "reading": "あるいていたら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "急",
+      "basic_form": "急",
+      "reading": "きゅう",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "光",
+      "basic_form": "光",
+      "reading": "ひかり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ふわっと",
+      "basic_form": "ふわっと",
+      "reading": "ふわっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "飛んで",
+      "basic_form": "飛ぶ",
+      "reading": "とんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "きて",
+      "basic_form": "くる",
+      "reading": "きて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "驚いた",
+      "basic_form": "驚く",
+      "reading": "おどろいた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "写真",
+      "basic_form": "写真",
+      "reading": "しゃしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "撮ったり",
+      "basic_form": "撮る",
+      "reading": "とったり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "じっと",
+      "basic_form": "じっと",
+      "reading": "じっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "眺めたり",
+      "basic_form": "眺める",
+      "reading": "ながめたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "している",
+      "basic_form": "する",
+      "reading": "している",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "時間",
+      "basic_form": "時間",
+      "reading": "じかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "忘れて",
+      "basic_form": "忘れる",
+      "reading": "わすれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "しまう",
+      "basic_form": "しまう",
+      "reading": "しまう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ほど",
+      "basic_form": "ほど",
+      "reading": "ほど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きれい",
+      "basic_form": "きれい",
+      "reading": "きれい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来年",
+      "basic_form": "来年",
+      "reading": "らいねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "また",
+      "basic_form": "また",
+      "reading": "また",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "来よう",
+      "basic_form": "来る",
+      "reading": "こよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ね",
+      "basic_form": "ね",
+      "reading": "ね",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言った",
+      "basic_form": "言う",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都会",
+      "basic_form": "都会",
+      "reading": "とかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見る",
+      "basic_form": "見る",
+      "reading": "みる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できない",
+      "basic_form": "できる",
+      "reading": "できない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "景色",
+      "basic_form": "景色",
+      "reading": "けしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "だ",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "貴重",
+      "basic_form": "貴重",
+      "reading": "きちょう",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "だ",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "夜",
+      "basic_form": "夜",
+      "reading": "よる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先月": {
+      "meaning": "上個月"
+    },
+    "夜": {
+      "meaning": "晚上"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "近く": {
+      "meaning": "附近"
+    },
+    "川": {
+      "meaning": "河川"
+    },
+    "ホタル": {
+      "meaning": "螢火蟲"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "暗い": {
+      "meaning": "暗的、黑暗的"
+    },
+    "道": {
+      "meaning": "道路"
+    },
+    "歩く": {
+      "meaning": "走路"
+    },
+    "急": {
+      "meaning": "突然的"
+    },
+    "光": {
+      "meaning": "光、光亮"
+    },
+    "ふわっと": {
+      "meaning": "輕飄飄地、忽然地"
+    },
+    "飛ぶ": {
+      "meaning": "飛"
+    },
+    "くる": {
+      "meaning": "來（動作朝說話者方向進行）"
+    },
+    "驚く": {
+      "meaning": "驚訝、嚇一跳"
+    },
+    "写真": {
+      "meaning": "照片"
+    },
+    "撮る": {
+      "meaning": "拍攝"
+    },
+    "じっと": {
+      "meaning": "一動不動地、靜靜地"
+    },
+    "眺める": {
+      "meaning": "眺望、凝視"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "うち": {
+      "meaning": "之內、期間"
+    },
+    "時間": {
+      "meaning": "時間"
+    },
+    "忘れる": {
+      "meaning": "忘記"
+    },
+    "しまう": {
+      "meaning": "（動作完成，帶遺憾/徹底語氣）"
+    },
+    "ほど": {
+      "meaning": "到…的程度"
+    },
+    "きれい": {
+      "meaning": "美麗的、漂亮的"
+    },
+    "来年": {
+      "meaning": "明年"
+    },
+    "また": {
+      "meaning": "再、又"
+    },
+    "来る": {
+      "meaning": "來"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "都会": {
+      "meaning": "都市、城市"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞，構成「ことができる」）"
+    },
+    "できる": {
+      "meaning": "能夠、可以"
+    },
+    "景色": {
+      "meaning": "景色、風景"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "貴重": {
+      "meaning": "珍貴的"
+    },
+    "なる": {
+      "meaning": "變成"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "と": "連接名詞表示「和」，或表示「跟誰一起」",
+    "へ": "表示移動的方向",
+    "を": "受詞標記，標示動作的對象",
+    "に": "表示時間點、動作對象、或到達的地點",
+    "が": "主語標記，標示句子的主語",
+    "ほど": "「到〜的程度」，表示程度",
+    "も": "「也」，會取代が/を，但と、で等助詞保留",
+    "ね": "「對吧、呢」，尋求同意或輕微強調的語氣助詞",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "は": "主題標記，標示句子的主題",
+    "ので": "「因為」，表示客觀原因，較から委婉/書面"
+  },
+  "translations": [
+    [
+      {
+        "text": "上個月的晚上，",
+        "word": "先月"
+      },
+      {
+        "text": "和朋友一起去附近的河邊看螢火蟲。",
+        "word": "ホタル"
+      }
+    ],
+    [
+      {
+        "text": "走在昏暗的路上時，",
+        "word": "暗い"
+      },
+      {
+        "text": "忽然有光飄飄地飛過來，嚇了一跳。",
+        "word": "驚く"
+      }
+    ],
+    [
+      {
+        "text": "一下拍照，一下又靜靜地眺望著，",
+        "word": "眺める"
+      },
+      {
+        "text": "美得讓人忘了時間。",
+        "word": "忘れる"
+      }
+    ],
+    [
+      {
+        "text": "朋友說：",
+        "word": "友達"
+      },
+      {
+        "text": "「明年還要再來喔。」",
+        "word": "来る"
+      }
+    ],
+    [
+      {
+        "text": "因為是在城市裡看不到的景色，",
+        "word": "景色"
+      },
+      {
+        "text": "那成了非常珍貴的一晚。",
+        "word": "貴重"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜たら（條件）",
+      "note": "「如果〜的話」，一次性條件或發現用法"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜てしまう",
+      "note": "動作完成（遺憾/徹底語氣）"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜ので（因為）",
+      "note": "客觀原因，比から更委婉/書面"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜ことができる（可能）",
+      "note": "表示能力或可能性"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-09",
+  "level": "n5",
+  "title": "図書館で本を借りた",
+  "text": "きょう、学校の帰りに図書館へ行った。好きな作家の新しい本を借りた。受付のおばさんが笑顔で「どうぞ、ゆっくり読んでください」と言った。家に帰って、すぐに読み始めた。話はとてもおもしろかった。あっという間に半分も読んだ。",
+  "tokens": [
+    {
+      "surface_form": "きょう",
+      "basic_form": "きょう",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "学校",
+      "basic_form": "学校",
+      "reading": "がっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰り",
+      "basic_form": "帰り",
+      "reading": "かえり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "図書館",
+      "basic_form": "図書館",
+      "reading": "としょかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行った",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "好き",
+      "basic_form": "好き",
+      "reading": "すき",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "作家",
+      "basic_form": "作家",
+      "reading": "さっか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "新しい",
+      "basic_form": "新しい",
+      "reading": "あたらしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "借りた",
+      "basic_form": "借りる",
+      "reading": "かりた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "受付",
+      "basic_form": "受付",
+      "reading": "うけつけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "おばさん",
+      "basic_form": "おばさん",
+      "reading": "おばさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "笑顔",
+      "basic_form": "笑顔",
+      "reading": "えがお",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "どうぞ",
+      "basic_form": "どうぞ",
+      "reading": "どうぞ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ゆっくり",
+      "basic_form": "ゆっくり",
+      "reading": "ゆっくり",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "読んで",
+      "basic_form": "読む",
+      "reading": "よんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ください",
+      "basic_form": "ください",
+      "reading": "ください",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言った",
+      "basic_form": "言う",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家",
+      "basic_form": "家",
+      "reading": "いえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰って",
+      "basic_form": "帰る",
+      "reading": "かえって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すぐに",
+      "basic_form": "すぐに",
+      "reading": "すぐに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "読み始めた",
+      "basic_form": "読み始める",
+      "reading": "よみはじめた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "話",
+      "basic_form": "話",
+      "reading": "はなし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "おもしろかった",
+      "basic_form": "おもしろい",
+      "reading": "おもしろかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "あっという間に",
+      "basic_form": "あっという間に",
+      "reading": "あっというまに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "半分",
+      "basic_form": "半分",
+      "reading": "はんぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "読んだ",
+      "basic_form": "読む",
+      "reading": "よんだ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "きょう": {
+      "meaning": "今天"
+    },
+    "学校": {
+      "meaning": "學校"
+    },
+    "帰り": {
+      "meaning": "回去的路上、歸途"
+    },
+    "図書館": {
+      "meaning": "圖書館"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "好き": {
+      "meaning": "喜歡的"
+    },
+    "作家": {
+      "meaning": "作家"
+    },
+    "新しい": {
+      "meaning": "新的"
+    },
+    "本": {
+      "meaning": "書"
+    },
+    "借りる": {
+      "meaning": "借"
+    },
+    "受付": {
+      "meaning": "櫃檯、服務台"
+    },
+    "おばさん": {
+      "meaning": "阿姨、大嬸"
+    },
+    "笑顔": {
+      "meaning": "笑容"
+    },
+    "どうぞ": {
+      "meaning": "請"
+    },
+    "ゆっくり": {
+      "meaning": "慢慢地"
+    },
+    "読む": {
+      "meaning": "讀"
+    },
+    "ください": {
+      "meaning": "請…（請求、命令）"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "家": {
+      "meaning": "家"
+    },
+    "帰る": {
+      "meaning": "回去、回家"
+    },
+    "すぐに": {
+      "meaning": "馬上、立刻"
+    },
+    "読み始める": {
+      "meaning": "開始讀"
+    },
+    "話": {
+      "meaning": "內容、故事"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "おもしろい": {
+      "meaning": "有趣的"
+    },
+    "あっという間に": {
+      "meaning": "一轉眼之間"
+    },
+    "半分": {
+      "meaning": "一半"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "に": "表示時間點、動作對象、或到達的地點",
+    "へ": "表示移動的方向（口語常與に互換）",
+    "を": "受詞標記，標示動作的對象",
+    "が": "主語標記，標示句子的主語",
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "と": "引用內容前的助詞，或並列",
+    "は": "主題標記，標示句子的主題",
+    "も": "「也」，會取代が/を，但と、で等助詞保留"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天放學回家的路上，",
+        "word": "帰り"
+      },
+      {
+        "text": "去了圖書館。",
+        "word": "図書館"
+      }
+    ],
+    [
+      {
+        "text": "借了",
+        "word": "借りる"
+      },
+      {
+        "text": "喜歡的作家的新書。",
+        "word": "好き"
+      }
+    ],
+    [
+      {
+        "text": "櫃檯的阿姨笑著說：",
+        "word": "笑顔"
+      },
+      {
+        "text": "「請慢慢看。」",
+        "word": "ください"
+      }
+    ],
+    [
+      {
+        "text": "回到家後，",
+        "word": "帰る"
+      },
+      {
+        "text": "馬上開始讀了起來。",
+        "word": "読み始める"
+      }
+    ],
+    [
+      {
+        "text": "故事",
+        "word": "話"
+      },
+      {
+        "text": "非常有趣。",
+        "word": "おもしろい"
+      }
+    ],
+    [
+      {
+        "text": "一轉眼",
+        "word": "あっという間に"
+      },
+      {
+        "text": "就讀了一半。",
+        "word": "半分"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜てください",
+      "note": "請求、指示"
+    },
+    {
+      "sentence": 3,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜も（也）",
+      "note": "「也」，會取代が/を，但と、で等助詞保留"
+    }
+  ]
+}

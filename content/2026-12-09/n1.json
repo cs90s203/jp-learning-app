@@ -1,0 +1,1389 @@
+{
+  "date": "2026-12-09",
+  "level": "n1",
+  "title": "相続税の見直しをめぐる議論",
+  "text": "資産の世代間移転のあり方をめぐり、相続税制度の見直しが政策課題として取り沙汰されている。現行制度は、相続財産の評価額に応じて累進的に課税する仕組みを採っているが、近年の不動産価格の高騰に伴い、必ずしも資産家とは言えない世帯にまで重い税負担が及びかねないとの指摘がある。こうした実情を踏まえ、基礎控除額の引き上げや、評価方法の見直しを求める声が強まっている。これに対し、相続税は富の過度な集中を防ぐための再分配機能を担っているのであり、安易な減税はかえって格差を助長しかねないという反論も根強い。さらに、生前贈与との一体課税をめぐっても、資産移転の時期による不公平をなくすべきだという意見と、制度の複雑化を懸念する意見とが対立している。いずれの立場にも相応の理が認められる以上、単純な増減税の議論に終始せず、資産課税全体のあり方を俯瞰した制度設計が求められよう。",
+  "tokens": [
+    {
+      "surface_form": "資産",
+      "basic_form": "資産",
+      "reading": "しさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "世代間移転",
+      "basic_form": "世代間移転",
+      "reading": "せだいかんいてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり方",
+      "basic_form": "あり方",
+      "reading": "ありかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐり",
+      "basic_form": "めぐる",
+      "reading": "めぐり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "相続税制度",
+      "basic_form": "相続税制度",
+      "reading": "そうぞくぜいせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見直し",
+      "basic_form": "見直し",
+      "reading": "みなおし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "政策課題",
+      "basic_form": "政策課題",
+      "reading": "せいさくかだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "として",
+      "basic_form": "として",
+      "reading": "として",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "取り沙汰されている",
+      "basic_form": "取り沙汰する",
+      "reading": "とりざたされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "現行制度",
+      "basic_form": "現行制度",
+      "reading": "げんこうせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "相続財産",
+      "basic_form": "相続財産",
+      "reading": "そうぞくざいさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "評価額",
+      "basic_form": "評価額",
+      "reading": "ひょうかがく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "応じて",
+      "basic_form": "応じる",
+      "reading": "おうじて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "累進的",
+      "basic_form": "累進的",
+      "reading": "るいしんてき",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課税する",
+      "basic_form": "課税する",
+      "reading": "かぜいする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "仕組み",
+      "basic_form": "仕組み",
+      "reading": "しくみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "採っている",
+      "basic_form": "採る",
+      "reading": "とっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不動産価格",
+      "basic_form": "不動産価格",
+      "reading": "ふどうさんかかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高騰",
+      "basic_form": "高騰",
+      "reading": "こうとう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伴い",
+      "basic_form": "伴う",
+      "reading": "ともない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "必ずしも",
+      "basic_form": "必ずしも",
+      "reading": "かならずしも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "資産家",
+      "basic_form": "資産家",
+      "reading": "しさんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言えない",
+      "basic_form": "言える",
+      "reading": "いえない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "世帯",
+      "basic_form": "世帯",
+      "reading": "せたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "まで",
+      "basic_form": "まで",
+      "reading": "まで",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "重い",
+      "basic_form": "重い",
+      "reading": "おもい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "税負担",
+      "basic_form": "税負担",
+      "reading": "ぜいふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "及び",
+      "basic_form": "及ぶ",
+      "reading": "および",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "かねない",
+      "basic_form": "かねる",
+      "reading": "かねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "こうした",
+      "basic_form": "こうした",
+      "reading": "こうした",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "実情",
+      "basic_form": "実情",
+      "reading": "じつじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "踏まえ",
+      "basic_form": "踏まえる",
+      "reading": "ふまえ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "基礎控除額",
+      "basic_form": "基礎控除額",
+      "reading": "きそこうじょがく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "引き上げ",
+      "basic_form": "引き上げ",
+      "reading": "ひきあげ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "評価方法",
+      "basic_form": "評価方法",
+      "reading": "ひょうかほうほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見直し",
+      "basic_form": "見直し",
+      "reading": "みなおし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求める",
+      "basic_form": "求める",
+      "reading": "もとめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強まっている",
+      "basic_form": "強まる",
+      "reading": "つよまっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これ",
+      "basic_form": "これ",
+      "reading": "これ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対し",
+      "basic_form": "対する",
+      "reading": "たいし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "相続税",
+      "basic_form": "相続税",
+      "reading": "そうぞくぜい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "富",
+      "basic_form": "富",
+      "reading": "とみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "過度",
+      "basic_form": "過度",
+      "reading": "かど",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "集中",
+      "basic_form": "集中",
+      "reading": "しゅうちゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "防ぐ",
+      "basic_form": "防ぐ",
+      "reading": "ふせぐ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ため",
+      "basic_form": "ため",
+      "reading": "ため",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "再分配機能",
+      "basic_form": "再分配機能",
+      "reading": "さいぶんぱいきのう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "担っている",
+      "basic_form": "担う",
+      "reading": "になっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "安易",
+      "basic_form": "安易",
+      "reading": "あんい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "減税",
+      "basic_form": "減税",
+      "reading": "げんぜい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かえって",
+      "basic_form": "かえって",
+      "reading": "かえって",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "格差",
+      "basic_form": "格差",
+      "reading": "かくさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "助長し",
+      "basic_form": "助長する",
+      "reading": "じょちょうし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "かねない",
+      "basic_form": "かねる",
+      "reading": "かねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "反論",
+      "basic_form": "反論",
+      "reading": "はんろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "根強い",
+      "basic_form": "根強い",
+      "reading": "ねづよい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "生前贈与",
+      "basic_form": "生前贈与",
+      "reading": "せいぜんぞうよ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一体課税",
+      "basic_form": "一体課税",
+      "reading": "いったいかぜい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐって",
+      "basic_form": "めぐる",
+      "reading": "めぐって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "資産移転",
+      "basic_form": "資産移転",
+      "reading": "しさんいてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "時期",
+      "basic_form": "時期",
+      "reading": "じき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "による",
+      "basic_form": "による",
+      "reading": "による",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不公平",
+      "basic_form": "不公平",
+      "reading": "ふこうへい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なくすべき",
+      "basic_form": "なくす",
+      "reading": "なくすべき",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "意見",
+      "basic_form": "意見",
+      "reading": "いけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度",
+      "basic_form": "制度",
+      "reading": "せいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "複雑化",
+      "basic_form": "複雑化",
+      "reading": "ふくざつか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "懸念する",
+      "basic_form": "懸念する",
+      "reading": "けねんする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "意見",
+      "basic_form": "意見",
+      "reading": "いけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対立している",
+      "basic_form": "対立する",
+      "reading": "たいりつしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いずれ",
+      "basic_form": "いずれ",
+      "reading": "いずれ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "立場",
+      "basic_form": "立場",
+      "reading": "たちば",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "相応",
+      "basic_form": "相応",
+      "reading": "そうおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "理",
+      "basic_form": "理",
+      "reading": "り",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "認められる",
+      "basic_form": "認める",
+      "reading": "みとめられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "以上",
+      "basic_form": "以上",
+      "reading": "いじょう",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "単純",
+      "basic_form": "単純",
+      "reading": "たんじゅん",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "増減税",
+      "basic_form": "増減税",
+      "reading": "ぞうげんぜい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "終始せず",
+      "basic_form": "終始する",
+      "reading": "しゅうしせず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "資産課税全体",
+      "basic_form": "資産課税全体",
+      "reading": "しさんかぜいぜんたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり方",
+      "basic_form": "あり方",
+      "reading": "ありかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "俯瞰した",
+      "basic_form": "俯瞰する",
+      "reading": "ふかんした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "制度設計",
+      "basic_form": "制度設計",
+      "reading": "せいどせっけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求められよう",
+      "basic_form": "求める",
+      "reading": "もとめられよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "資産": {
+      "meaning": "資產"
+    },
+    "世代間移転": {
+      "meaning": "世代間移轉"
+    },
+    "あり方": {
+      "meaning": "應有的樣貌、狀態"
+    },
+    "めぐる": {
+      "meaning": "圍繞、關於"
+    },
+    "相続税制度": {
+      "meaning": "遺產稅制度"
+    },
+    "見直し": {
+      "meaning": "重新檢討"
+    },
+    "政策課題": {
+      "meaning": "政策課題"
+    },
+    "取り沙汰する": {
+      "meaning": "議論紛紛、被提及討論"
+    },
+    "現行制度": {
+      "meaning": "現行制度"
+    },
+    "相続財産": {
+      "meaning": "遺產"
+    },
+    "評価額": {
+      "meaning": "評估價值"
+    },
+    "応じる": {
+      "meaning": "依據、對應"
+    },
+    "累進的": {
+      "meaning": "累進的"
+    },
+    "課税する": {
+      "meaning": "課稅"
+    },
+    "仕組み": {
+      "meaning": "機制、架構"
+    },
+    "採る": {
+      "meaning": "採用、採取"
+    },
+    "近年": {
+      "meaning": "近年來"
+    },
+    "不動産価格": {
+      "meaning": "不動產價格"
+    },
+    "高騰": {
+      "meaning": "高漲、飆升"
+    },
+    "伴う": {
+      "meaning": "伴隨"
+    },
+    "必ずしも": {
+      "meaning": "（後接否定）未必"
+    },
+    "資産家": {
+      "meaning": "資產家、有錢人"
+    },
+    "言える": {
+      "meaning": "可以說是（言う的可能形）"
+    },
+    "世帯": {
+      "meaning": "家庭、住戶"
+    },
+    "重い": {
+      "meaning": "重的、沉重的"
+    },
+    "税負担": {
+      "meaning": "稅賦負擔"
+    },
+    "及ぶ": {
+      "meaning": "波及、達到"
+    },
+    "かねる": {
+      "meaning": "難以〜、有可能〜（負面）"
+    },
+    "指摘": {
+      "meaning": "指出之事、指摘"
+    },
+    "ある": {
+      "meaning": "有、是（のであり：強調說明）"
+    },
+    "こうした": {
+      "meaning": "這樣的"
+    },
+    "実情": {
+      "meaning": "實際情況"
+    },
+    "踏まえる": {
+      "meaning": "根據、基於"
+    },
+    "基礎控除額": {
+      "meaning": "基本扣除額"
+    },
+    "引き上げ": {
+      "meaning": "調高、提高"
+    },
+    "評価方法": {
+      "meaning": "評估方法"
+    },
+    "求める": {
+      "meaning": "要求、尋求"
+    },
+    "声": {
+      "meaning": "聲音、意見"
+    },
+    "強まる": {
+      "meaning": "增強、變強"
+    },
+    "これ": {
+      "meaning": "這個"
+    },
+    "対する": {
+      "meaning": "針對、對於"
+    },
+    "相続税": {
+      "meaning": "遺產稅"
+    },
+    "富": {
+      "meaning": "財富"
+    },
+    "過度": {
+      "meaning": "過度的"
+    },
+    "集中": {
+      "meaning": "集中"
+    },
+    "防ぐ": {
+      "meaning": "防止"
+    },
+    "ため": {
+      "meaning": "為了（目的）"
+    },
+    "再分配機能": {
+      "meaning": "財富再分配功能"
+    },
+    "担う": {
+      "meaning": "擔負、承擔"
+    },
+    "安易": {
+      "meaning": "草率的、輕易的"
+    },
+    "減税": {
+      "meaning": "減稅"
+    },
+    "かえって": {
+      "meaning": "反而"
+    },
+    "格差": {
+      "meaning": "差距"
+    },
+    "助長する": {
+      "meaning": "助長"
+    },
+    "反論": {
+      "meaning": "反駁"
+    },
+    "根強い": {
+      "meaning": "根深蒂固的"
+    },
+    "さらに": {
+      "meaning": "此外、更進一步"
+    },
+    "生前贈与": {
+      "meaning": "生前贈與"
+    },
+    "一体課税": {
+      "meaning": "一體化課稅"
+    },
+    "資産移転": {
+      "meaning": "資產移轉"
+    },
+    "時期": {
+      "meaning": "時期"
+    },
+    "不公平": {
+      "meaning": "不公平"
+    },
+    "なくす": {
+      "meaning": "消除、使不存在"
+    },
+    "意見": {
+      "meaning": "意見"
+    },
+    "制度": {
+      "meaning": "制度"
+    },
+    "複雑化": {
+      "meaning": "複雜化"
+    },
+    "懸念する": {
+      "meaning": "擔憂、憂慮"
+    },
+    "対立する": {
+      "meaning": "對立"
+    },
+    "いずれ": {
+      "meaning": "任一、哪一個"
+    },
+    "立場": {
+      "meaning": "立場"
+    },
+    "相応": {
+      "meaning": "相應、相符"
+    },
+    "理": {
+      "meaning": "道理"
+    },
+    "認める": {
+      "meaning": "承認、認可"
+    },
+    "単純": {
+      "meaning": "單純的"
+    },
+    "増減税": {
+      "meaning": "增稅與減稅"
+    },
+    "議論": {
+      "meaning": "議論、討論"
+    },
+    "終始する": {
+      "meaning": "始終、自始至終"
+    },
+    "資産課税全体": {
+      "meaning": "整體資產課稅"
+    },
+    "俯瞰する": {
+      "meaning": "俯瞰、綜觀"
+    },
+    "制度設計": {
+      "meaning": "制度設計"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或形式名詞化",
+    "を": "受詞標記，標示動作的對象",
+    "が": "主語標記，標示句子的主語",
+    "として": "「作為〜」的身分/立場",
+    "は": "主題標記，標示句子的主題",
+    "に": "表示對象、到達點、或依據",
+    "と": "引用內容前的助詞，或並列",
+    "まで": "「到〜為止」，表示範圍終點",
+    "や": "列舉，「和」（不完全列舉）",
+    "で": "表示手段，或逆接前的連接（のであり）",
+    "も": "「也」，會取代が/を，但と、で等助詞保留",
+    "による": "「依據〜」／「因〜而異」",
+    "以上": "「既然〜」，表示前提條件下的結論"
+  },
+  "translations": [
+    [
+      {
+        "text": "圍繞著資產的世代間移轉應有的樣貌，",
+        "word": "世代間移転"
+      },
+      {
+        "text": "遺產稅制度的重新檢討正被當作政策課題而議論紛紛。",
+        "word": "取り沙汰する"
+      }
+    ],
+    [
+      {
+        "text": "現行制度採取依遺產評估價值累進課稅的機制，",
+        "word": "累進的"
+      },
+      {
+        "text": "但隨著近年不動產價格高漲，有人指出這恐怕會使未必稱得上是資產家的家庭也背負沉重稅負。",
+        "word": "高騰"
+      }
+    ],
+    [
+      {
+        "text": "基於這樣的實際情況，",
+        "word": "実情"
+      },
+      {
+        "text": "要求調高基本扣除額、重新檢討評估方法的聲音正在增強。",
+        "word": "評価方法"
+      }
+    ],
+    [
+      {
+        "text": "對此，也有根深蒂固的反駁意見認為，遺產稅承擔著防止財富過度集中的再分配功能，",
+        "word": "再分配機能"
+      },
+      {
+        "text": "草率的減稅反而可能助長差距。",
+        "word": "助長する"
+      }
+    ],
+    [
+      {
+        "text": "此外，圍繞著與生前贈與的一體化課稅，",
+        "word": "一体課税"
+      },
+      {
+        "text": "主張應消除因資產移轉時期不同而產生的不公平的意見，與擔憂制度趨於複雜化的意見也彼此對立。",
+        "word": "複雑化"
+      }
+    ],
+    [
+      {
+        "text": "既然任一立場都有其相應的道理，",
+        "word": "相応"
+      },
+      {
+        "text": "恐怕就不能只停留在單純的增減稅議論，而需要綜觀整體資產課稅應有樣貌的制度設計。",
+        "word": "俯瞰する"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜かねない",
+      "note": "「有可能會〜（負面）」"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜べきだ",
+      "note": "「應該〜」，義務/建議的較強語氣"
+    }
+  ]
+}

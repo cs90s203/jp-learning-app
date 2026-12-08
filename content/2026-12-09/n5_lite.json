@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-09",
+  "level": "n5_lite",
+  "title": "わたしの傘",
+  "text": "わたしは傘を持っています。赤くてかわいい傘です。でも、これはちょっと小さいです。大きい傘がほしいです。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "傘",
+      "basic_form": "傘",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持っています",
+      "basic_form": "持つ",
+      "reading": "もっています",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "赤くて",
+      "basic_form": "赤い",
+      "reading": "あかくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "かわいい",
+      "basic_form": "かわいい",
+      "reading": "かわいい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "傘",
+      "basic_form": "傘",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "でも",
+      "basic_form": "でも",
+      "reading": "でも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これ",
+      "basic_form": "これ",
+      "reading": "これ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ちょっと",
+      "basic_form": "ちょっと",
+      "reading": "ちょっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "大きい",
+      "basic_form": "大きい",
+      "reading": "おおきい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "傘",
+      "basic_form": "傘",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ほしい",
+      "basic_form": "ほしい",
+      "reading": "ほしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "傘": {
+      "meaning": "雨傘"
+    },
+    "持つ": {
+      "meaning": "擁有、拿"
+    },
+    "赤い": {
+      "meaning": "紅色的"
+    },
+    "かわいい": {
+      "meaning": "可愛的"
+    },
+    "でも": {
+      "meaning": "不過、但是"
+    },
+    "これ": {
+      "meaning": "這個"
+    },
+    "ちょっと": {
+      "meaning": "一點、稍微"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "ほしい": {
+      "meaning": "想要的"
+    }
+  },
+  "particles": {
+    "は": "主題標記，標示句子的主題",
+    "を": "受詞標記，標示動作的對象",
+    "が": "主語標記，標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+  },
+  "translations": [
+    [
+      {
+        "text": "我",
+        "word": "わたし"
+      },
+      {
+        "text": "有雨傘。",
+        "word": "持つ"
+      }
+    ],
+    [
+      {
+        "text": "是紅色又",
+        "word": "赤い"
+      },
+      {
+        "text": "可愛的雨傘。",
+        "word": "かわいい"
+      }
+    ],
+    [
+      {
+        "text": "不過，",
+        "word": "でも"
+      },
+      {
+        "text": "這個有點小。",
+        "word": "小さい"
+      }
+    ],
+    [
+      {
+        "text": "想要",
+        "word": "ほしい"
+      },
+      {
+        "text": "大的雨傘。",
+        "word": "大きい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜ている（進行/狀態）",
+      "note": "表示動作正在進行，或動作結果的持續狀態"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜くて／〜で（形容詞て形）",
+      "note": "連接兩個形容詞子句，表示並列或原因"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜が（主語標記）",
+      "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+    }
+  ]
+}

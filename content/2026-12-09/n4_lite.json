@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-09",
+  "level": "n4_lite",
+  "title": "はじめての苔テラリウム体験",
+  "text": "先週、友達と苔テラリウムの体験教室に行った。小さいガラスの瓶に、苔や石を並べる作業だった。先生が作り方をやさしく説明した。初めてだったけど、簡単にできた。自分だけの小さな庭ができて、とても嬉しかった。毎日、水をあげて育てたい。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "苔",
+      "basic_form": "苔",
+      "reading": "こけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "テラリウム",
+      "basic_form": "テラリウム",
+      "reading": "てらりうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体験教室",
+      "basic_form": "体験教室",
+      "reading": "たいけんきょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行った",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "ガラス",
+      "basic_form": "ガラス",
+      "reading": "がらす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "瓶",
+      "basic_form": "瓶",
+      "reading": "びん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "苔",
+      "basic_form": "苔",
+      "reading": "こけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "石",
+      "basic_form": "石",
+      "reading": "いし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "並べる",
+      "basic_form": "並べる",
+      "reading": "ならべる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "作業",
+      "basic_form": "作業",
+      "reading": "さぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作り方",
+      "basic_form": "作り方",
+      "reading": "つくりかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "やさしく",
+      "basic_form": "優しい",
+      "reading": "やさしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "説明した",
+      "basic_form": "説明する",
+      "reading": "せつめいした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "初めて",
+      "basic_form": "初めて",
+      "reading": "はじめて",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "けど",
+      "basic_form": "けど",
+      "reading": "けど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "簡単",
+      "basic_form": "簡単",
+      "reading": "かんたん",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "小さな",
+      "basic_form": "小さな",
+      "reading": "ちいさな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "庭",
+      "basic_form": "庭",
+      "reading": "にわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できて",
+      "basic_form": "できる",
+      "reading": "できて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "嬉しかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "毎日",
+      "basic_form": "毎日",
+      "reading": "まいにち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "水",
+      "basic_form": "水",
+      "reading": "みず",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あげて",
+      "basic_form": "あげる",
+      "reading": "あげて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "育てたい",
+      "basic_form": "育てる",
+      "reading": "そだてたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上週"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "苔": {
+      "meaning": "苔蘚"
+    },
+    "テラリウム": {
+      "meaning": "玻璃生態瓶、玻璃花園"
+    },
+    "体験教室": {
+      "meaning": "體驗課程、體驗教室"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "ガラス": {
+      "meaning": "玻璃"
+    },
+    "瓶": {
+      "meaning": "瓶子"
+    },
+    "石": {
+      "meaning": "石頭"
+    },
+    "並べる": {
+      "meaning": "排列、擺放"
+    },
+    "作業": {
+      "meaning": "作業、工作"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "作り方": {
+      "meaning": "做法"
+    },
+    "優しい": {
+      "meaning": "溫柔的、親切的"
+    },
+    "説明する": {
+      "meaning": "說明"
+    },
+    "初めて": {
+      "meaning": "第一次"
+    },
+    "簡単": {
+      "meaning": "簡單的"
+    },
+    "できる": {
+      "meaning": "能夠、做得到"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "小さな": {
+      "meaning": "小小的"
+    },
+    "庭": {
+      "meaning": "庭院"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "嬉しい": {
+      "meaning": "開心的、高興的"
+    },
+    "毎日": {
+      "meaning": "每天"
+    },
+    "水": {
+      "meaning": "水"
+    },
+    "あげる": {
+      "meaning": "給（澆水等）"
+    },
+    "育てる": {
+      "meaning": "養育、栽培"
+    }
+  },
+  "particles": {
+    "と": "連接名詞表示「和」，或表示「跟誰一起」",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "に": "表示時間點、動作對象、或到達的地點",
+    "や": "列舉，「和」（不完全列舉，暗示還有其他）",
+    "を": "受詞標記，標示動作的對象",
+    "だけ": "「只」，表示限定",
+    "が": "主語標記，標示句子的主語",
+    "けど": "「雖然～但是」，逆接語氣（口語）"
+  },
+  "translations": [
+    [
+      {
+        "text": "上週，",
+        "word": "先週"
+      },
+      {
+        "text": "和朋友一起去了苔蘚玻璃生態瓶的體驗課程。",
+        "word": "テラリウム"
+      }
+    ],
+    [
+      {
+        "text": "是在小玻璃瓶裡，",
+        "word": "ガラス"
+      },
+      {
+        "text": "把苔蘚和石頭排列進去的作業。",
+        "word": "並べる"
+      }
+    ],
+    [
+      {
+        "text": "老師",
+        "word": "先生"
+      },
+      {
+        "text": "親切地說明了做法。",
+        "word": "説明する"
+      }
+    ],
+    [
+      {
+        "text": "雖然是第一次，",
+        "word": "初めて"
+      },
+      {
+        "text": "但做起來很簡單。",
+        "word": "簡単"
+      }
+    ],
+    [
+      {
+        "text": "有了屬於自己的小庭院，",
+        "word": "自分"
+      },
+      {
+        "text": "非常開心。",
+        "word": "嬉しい"
+      }
+    ],
+    [
+      {
+        "text": "希望每天",
+        "word": "毎日"
+      },
+      {
+        "text": "澆水把它養大。",
+        "word": "育てる"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 4,
+      "pattern": "〜が（主語標記）",
+      "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+    },
+    {
+      "sentence": 4,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜たい（想要）",
+      "note": "動詞ます形去ます加たい，表示說話者的願望"
+    }
+  ]
+}
