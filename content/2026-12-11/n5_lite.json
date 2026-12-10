@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "level": "n5_lite",
+  "title": "わたしの帽子",
+  "text": "わたしは帽子を持っています。黒くてシンプルな帽子です。これは父のプレゼントです。とても気に入っています。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "帽子", "basic_form": "帽子", "reading": "ぼうし", "pos": "名詞" },
+    { "surface_form": "を", "basic_form": "を", "reading": "を", "pos": "助詞" },
+    { "surface_form": "持っています", "basic_form": "持つ", "reading": "もっています", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "黒くて", "basic_form": "黒い", "reading": "くろくて", "pos": "形容詞" },
+    { "surface_form": "シンプル", "basic_form": "シンプル", "reading": "シンプル", "pos": "形容詞" },
+    { "surface_form": "な", "basic_form": "だ", "reading": "な", "pos": "助動詞" },
+    { "surface_form": "帽子", "basic_form": "帽子", "reading": "ぼうし", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "これ", "basic_form": "これ", "reading": "これ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "父", "basic_form": "父", "reading": "ちち", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "プレゼント", "basic_form": "プレゼント", "reading": "プレゼント", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "気に入っています", "basic_form": "気に入る", "reading": "きにいっています", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "これ": { "meaning": "這個" },
+    "帽子": { "meaning": "帽子" },
+    "持つ": { "meaning": "擁有、拿" },
+    "黒い": { "meaning": "黑色的" },
+    "シンプル": { "meaning": "簡單的、簡約的" },
+    "父": { "meaning": "父親" },
+    "プレゼント": { "meaning": "禮物" },
+    "とても": { "meaning": "非常" },
+    "気に入る": { "meaning": "中意、喜歡" }
+  },
+  "particles": {
+    "は": "主題標記，標示句子的主題",
+    "を": "受詞標記，標示動作的對象",
+    "の": "表示所屬關係，或名詞修飾名詞"
+  },
+  "translations": [
+    [ { "text": "我有一頂帽子。", "word": "持つ" } ],
+    [ { "text": "是黑色、簡約的帽子。", "word": "シンプル" } ],
+    [ { "text": "這是爸爸送的禮物。", "word": "プレゼント" } ],
+    [ { "text": "我非常喜歡它。", "word": "気に入る" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜ている（進行/狀態）", "note": "表示動作正在進行，或動作結果的持續狀態" },
+    { "sentence": 1, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" },
+    { "sentence": 2, "pattern": "〜の（所屬/修飾）", "note": "表示所屬關係，或名詞修飾名詞" }
+  ]
+}
