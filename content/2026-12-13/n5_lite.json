@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-13",
+  "level": "n5_lite",
+  "title": "わたしのかばん",
+  "text": "わたしのかばんは黒いです。大きいです。中に本とペンがあります。花の模様があります。お気に入りです。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "私", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "かばん", "basic_form": "かばん", "reading": "かばん", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "黒い", "basic_form": "黒い", "reading": "くろい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "大きい", "basic_form": "大きい", "reading": "おおきい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "中", "basic_form": "中", "reading": "なか", "pos": "名詞" },
+    { "surface_form": "に", "basic_form": "に", "reading": "に", "pos": "助詞" },
+    { "surface_form": "本", "basic_form": "本", "reading": "ほん", "pos": "名詞" },
+    { "surface_form": "と", "basic_form": "と", "reading": "と", "pos": "助詞" },
+    { "surface_form": "ペン", "basic_form": "ペン", "reading": "ペン", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "花", "basic_form": "花", "reading": "はな", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "模様", "basic_form": "模様", "reading": "もよう", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "あります", "basic_form": "ある", "reading": "あります", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "お気に入り", "basic_form": "お気に入り", "reading": "おきにいり", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "私": { "meaning": "我" },
+    "かばん": { "meaning": "包包" },
+    "黒い": { "meaning": "黑色的" },
+    "大きい": { "meaning": "大的" },
+    "中": { "meaning": "裡面" },
+    "本": { "meaning": "書" },
+    "ペン": { "meaning": "筆" },
+    "ある": { "meaning": "有（存在）" },
+    "花": { "meaning": "花" },
+    "模様": { "meaning": "圖案、花紋" },
+    "お気に入り": { "meaning": "喜愛的東西" }
+  },
+  "particles": {
+    "は": "主題標記，標示句子的主題",
+    "の": "所有／修飾，表示「的」或名詞修飾名詞",
+    "に": "表示存在的場所",
+    "と": "連接名詞，表示「和」",
+    "が": "標示存在句的主語"
+  },
+  "translations": [
+    [ { "text": "我的包包是黑色的。", "word": "黒い" } ],
+    [ { "text": "很大。", "word": "大きい" } ],
+    [ { "text": "裡面有書和筆。", "word": "ある" } ],
+    [ { "text": "有花的圖案。", "word": "模様" } ],
+    [ { "text": "是我喜歡的東西。", "word": "お気に入り" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 2, "pattern": "〜が（主語標記）", "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）" },
+    { "sentence": 2, "pattern": "〜と（並列/一起）", "note": "連接名詞表示「和」，或表示「跟誰一起」" },
+    { "sentence": 3, "pattern": "〜の（所屬/修飾）", "note": "表示所屬關係，或名詞修飾名詞" }
+  ]
+}
