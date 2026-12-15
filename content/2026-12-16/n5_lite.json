@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "level": "n5_lite",
+  "title": "わたしのマフラー",
+  "text": "これはわたしのマフラーです。色は赤です。冬は寒いです。マフラーはあたたかいです。とても大切です。",
+  "tokens": [
+    { "surface_form": "これ", "basic_form": "これ", "reading": "これ", "pos": "代名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "マフラー", "basic_form": "マフラー", "reading": "マフラー", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "色", "basic_form": "色", "reading": "いろ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "赤", "basic_form": "赤", "reading": "あか", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "冬", "basic_form": "冬", "reading": "ふゆ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "寒い", "basic_form": "寒い", "reading": "さむい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "マフラー", "basic_form": "マフラー", "reading": "マフラー", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "あたたかい", "basic_form": "あたたかい", "reading": "あたたかい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "大切", "basic_form": "大切", "reading": "たいせつ", "pos": "形容動詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "これ": { "meaning": "這個" },
+    "わたし": { "meaning": "我" },
+    "マフラー": { "meaning": "圍巾" },
+    "色": { "meaning": "顏色" },
+    "赤": { "meaning": "紅色" },
+    "冬": { "meaning": "冬天" },
+    "寒い": { "meaning": "寒冷的" },
+    "あたたかい": { "meaning": "溫暖的" },
+    "とても": { "meaning": "非常" },
+    "大切": { "meaning": "重要、珍貴" }
+  },
+  "particles": {
+    "は": "主題標記，標示句子要談論的對象",
+    "の": "表示所屬關係，「的」"
+  },
+  "translations": [
+    [ { "text": "這是我的圍巾。", "word": "マフラー" } ],
+    [ { "text": "顏色是紅色。", "word": "赤" } ],
+    [ { "text": "冬天很冷。", "word": "寒い" } ],
+    [ { "text": "圍巾很溫暖。", "word": "あたたかい" } ],
+    [ { "text": "對我來說非常重要。", "word": "大切" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 2, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった" },
+    { "sentence": 4, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" }
+  ]
+}
