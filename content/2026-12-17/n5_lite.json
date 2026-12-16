@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "level": "n5_lite",
+  "title": "わたしの手袋",
+  "text": "わたしの手袋は茶色です。母がくれました。とても暖かいです。毎日使います。デザインも気に入っています。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "手袋", "basic_form": "手袋", "reading": "てぶくろ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "茶色", "basic_form": "茶色", "reading": "ちゃいろ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "母", "basic_form": "母", "reading": "はは", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "くれました", "basic_form": "くれる", "reading": "くれました", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "暖かい", "basic_form": "暖かい", "reading": "あたたかい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "毎日", "basic_form": "毎日", "reading": "まいにち", "pos": "名詞" },
+    { "surface_form": "使います", "basic_form": "使う", "reading": "つかいます", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "デザイン", "basic_form": "デザイン", "reading": "でざいん", "pos": "名詞" },
+    { "surface_form": "も", "basic_form": "も", "reading": "も", "pos": "助詞" },
+    { "surface_form": "気に入っています", "basic_form": "気に入る", "reading": "きにいっています", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "手袋": { "meaning": "手套" },
+    "茶色": { "meaning": "咖啡色、棕色" },
+    "母": { "meaning": "媽媽" },
+    "くれる": { "meaning": "（對方）給我" },
+    "とても": { "meaning": "非常" },
+    "暖かい": { "meaning": "溫暖的" },
+    "毎日": { "meaning": "每天" },
+    "使う": { "meaning": "使用" },
+    "デザイン": { "meaning": "設計、款式" },
+    "気に入る": { "meaning": "喜歡、中意" }
+  },
+  "particles": {
+    "の": "所屬或修飾關係，「的」",
+    "は": "標示句子的主題",
+    "が": "標示句子的主語",
+    "も": "「也」，取代が/を"
+  },
+  "translations": [
+    [ { "text": "我的手套是咖啡色的。", "word": "手袋" } ],
+    [ { "text": "是媽媽給我的。", "word": "くれる" } ],
+    [ { "text": "非常溫暖。", "word": "暖かい" } ],
+    [ { "text": "我每天都用。", "word": "使う" } ],
+    [ { "text": "設計我也很喜歡。", "word": "気に入る" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 1, "pattern": "〜が（主語標記）", "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）" },
+    { "sentence": 4, "pattern": "〜も（也）", "note": "「也」，會取代が/を，但と、で等助詞保留" },
+    { "sentence": 4, "pattern": "〜ている（進行/狀態）", "note": "表示動作正在進行，或動作結果的持續狀態" }
+  ]
+}
