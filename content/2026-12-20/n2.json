@@ -1,0 +1,1076 @@
+{
+  "date": "2026-12-20",
+  "level": "n2",
+  "title": "ノーコード開発の広がり",
+  "text": "プログラミングの知識がなくてもアプリやウェブサービスを作れる「ノーコード開発」が、近年急速に広がりを見せている。従来であれば専門のエンジニアに依頼するしかなかった業務が、画面上の部品を組み合わせるだけで形にできるようになったことは、多くの企業にとって大きな変化だと言える。特に人手不足に悩む中小企業にとっては、開発コストを抑えつつ新しいサービスを素早く試せる点が魅力となっている。もっとも、複雑な機能を求められる場合には限界があり、結局は専門家の手を借りざるを得ない場面も少なくない。今後は、ノーコードと従来の開発手法をどのように使い分けるかが、企業の競争力を左右する鍵になるだろう。",
+  "tokens": [
+    {
+      "surface_form": "プログラミング",
+      "basic_form": "プログラミング",
+      "reading": "ぷろぐらみんぐ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "知識",
+      "basic_form": "知識",
+      "reading": "ちしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なくて",
+      "basic_form": "ない",
+      "reading": "なくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "アプリ",
+      "basic_form": "アプリ",
+      "reading": "アプリ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ウェブサービス",
+      "basic_form": "ウェブサービス",
+      "reading": "ウェブサービス",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作れる",
+      "basic_form": "作れる",
+      "reading": "つくれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ノーコード開発",
+      "basic_form": "ノーコード開発",
+      "reading": "のーこーどかいはつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "急速に",
+      "basic_form": "急速",
+      "reading": "きゅうそくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "広がり",
+      "basic_form": "広がり",
+      "reading": "ひろがり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見せている",
+      "basic_form": "見せる",
+      "reading": "みせている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "従来",
+      "basic_form": "従来",
+      "reading": "じゅうらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "であれ",
+      "basic_form": "であれ",
+      "reading": "であれ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "ば",
+      "basic_form": "ば",
+      "reading": "ば",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "専門",
+      "basic_form": "専門",
+      "reading": "せんもん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "エンジニア",
+      "basic_form": "エンジニア",
+      "reading": "えんじにあ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "依頼する",
+      "basic_form": "依頼する",
+      "reading": "いらいする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "しか",
+      "basic_form": "しか",
+      "reading": "しか",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なかった",
+      "basic_form": "ない",
+      "reading": "なかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "業務",
+      "basic_form": "業務",
+      "reading": "ぎょうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "画面上",
+      "basic_form": "画面上",
+      "reading": "がめんじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "部品",
+      "basic_form": "部品",
+      "reading": "ぶひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "組み合わせる",
+      "basic_form": "組み合わせる",
+      "reading": "くみあわせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "形",
+      "basic_form": "形",
+      "reading": "かたち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できる",
+      "basic_form": "できる",
+      "reading": "できる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "多く",
+      "basic_form": "多く",
+      "reading": "おおく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きな",
+      "basic_form": "大きな",
+      "reading": "おおきな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "変化",
+      "basic_form": "変化",
+      "reading": "へんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言える",
+      "basic_form": "言える",
+      "reading": "いえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "人手不足",
+      "basic_form": "人手不足",
+      "reading": "ひとでふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "悩む",
+      "basic_form": "悩む",
+      "reading": "なやむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "中小企業",
+      "basic_form": "中小企業",
+      "reading": "ちゅうしょうきぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "開発コスト",
+      "basic_form": "開発コスト",
+      "reading": "かいはつこすと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "抑え",
+      "basic_form": "抑える",
+      "reading": "おさえ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "つつ",
+      "basic_form": "つつ",
+      "reading": "つつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "新しい",
+      "basic_form": "新しい",
+      "reading": "あたらしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "サービス",
+      "basic_form": "サービス",
+      "reading": "さーびす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "素早く",
+      "basic_form": "素早い",
+      "reading": "すばやく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "試せる",
+      "basic_form": "試せる",
+      "reading": "ためせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "点",
+      "basic_form": "点",
+      "reading": "てん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "魅力",
+      "basic_form": "魅力",
+      "reading": "みりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっている",
+      "basic_form": "なる",
+      "reading": "なっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もっとも",
+      "basic_form": "もっとも",
+      "reading": "もっとも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "複雑",
+      "basic_form": "複雑",
+      "reading": "ふくざつ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "機能",
+      "basic_form": "機能",
+      "reading": "きのう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求められる",
+      "basic_form": "求める",
+      "reading": "もとめられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "場合",
+      "basic_form": "場合",
+      "reading": "ばあい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "限界",
+      "basic_form": "限界",
+      "reading": "げんかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "結局",
+      "basic_form": "結局",
+      "reading": "けっきょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "専門家",
+      "basic_form": "専門家",
+      "reading": "せんもんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "手",
+      "basic_form": "手",
+      "reading": "て",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "借りざる",
+      "basic_form": "借りる",
+      "reading": "かりざる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "得ない",
+      "basic_form": "得る",
+      "reading": "えない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "場面",
+      "basic_form": "場面",
+      "reading": "ばめん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくない",
+      "basic_form": "少ない",
+      "reading": "すくなくない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ノーコード",
+      "basic_form": "ノーコード",
+      "reading": "のーこーど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "従来",
+      "basic_form": "従来",
+      "reading": "じゅうらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "開発手法",
+      "basic_form": "開発手法",
+      "reading": "かいはつしゅほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "どの",
+      "basic_form": "どの",
+      "reading": "どの",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使い分ける",
+      "basic_form": "使い分ける",
+      "reading": "つかいわける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "か",
+      "basic_form": "か",
+      "reading": "か",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "競争力",
+      "basic_form": "競争力",
+      "reading": "きょうそうりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "左右する",
+      "basic_form": "左右する",
+      "reading": "さゆうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "鍵",
+      "basic_form": "鍵",
+      "reading": "かぎ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なるだろう",
+      "basic_form": "なる",
+      "reading": "なるだろう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "プログラミング": {
+      "meaning": "程式設計"
+    },
+    "知識": {
+      "meaning": "知識"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "アプリ": {
+      "meaning": "應用程式"
+    },
+    "ウェブサービス": {
+      "meaning": "網路服務"
+    },
+    "作れる": {
+      "meaning": "能製作"
+    },
+    "ノーコード開発": {
+      "meaning": "無程式碼開發"
+    },
+    "近年": {
+      "meaning": "近年"
+    },
+    "急速": {
+      "meaning": "快速、急速"
+    },
+    "広がり": {
+      "meaning": "擴展、普及"
+    },
+    "見せる": {
+      "meaning": "展現"
+    },
+    "従来": {
+      "meaning": "以往、過去"
+    },
+    "専門": {
+      "meaning": "專門"
+    },
+    "エンジニア": {
+      "meaning": "工程師"
+    },
+    "依頼する": {
+      "meaning": "委託"
+    },
+    "業務": {
+      "meaning": "業務"
+    },
+    "画面上": {
+      "meaning": "畫面上"
+    },
+    "部品": {
+      "meaning": "零件、元件"
+    },
+    "組み合わせる": {
+      "meaning": "組合"
+    },
+    "形": {
+      "meaning": "形狀"
+    },
+    "できる": {
+      "meaning": "完成、做出來"
+    },
+    "よう": {
+      "meaning": "樣子、彷彿"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "多く": {
+      "meaning": "許多"
+    },
+    "企業": {
+      "meaning": "企業"
+    },
+    "大きな": {
+      "meaning": "大的"
+    },
+    "変化": {
+      "meaning": "變化"
+    },
+    "言える": {
+      "meaning": "可以說"
+    },
+    "特に": {
+      "meaning": "特別、尤其"
+    },
+    "人手不足": {
+      "meaning": "人手不足"
+    },
+    "悩む": {
+      "meaning": "煩惱"
+    },
+    "中小企業": {
+      "meaning": "中小企業"
+    },
+    "開発コスト": {
+      "meaning": "開發成本"
+    },
+    "抑える": {
+      "meaning": "抑制、壓低"
+    },
+    "新しい": {
+      "meaning": "新的"
+    },
+    "サービス": {
+      "meaning": "服務"
+    },
+    "素早い": {
+      "meaning": "迅速的"
+    },
+    "試せる": {
+      "meaning": "能嘗試"
+    },
+    "点": {
+      "meaning": "點、方面"
+    },
+    "魅力": {
+      "meaning": "魅力"
+    },
+    "もっとも": {
+      "meaning": "不過、話雖如此"
+    },
+    "複雑": {
+      "meaning": "複雜"
+    },
+    "機能": {
+      "meaning": "功能"
+    },
+    "求める": {
+      "meaning": "要求、尋求"
+    },
+    "場合": {
+      "meaning": "情況"
+    },
+    "限界": {
+      "meaning": "極限"
+    },
+    "ある": {
+      "meaning": "有"
+    },
+    "結局": {
+      "meaning": "結果、最終"
+    },
+    "専門家": {
+      "meaning": "專家"
+    },
+    "手": {
+      "meaning": "手"
+    },
+    "借りる": {
+      "meaning": "借"
+    },
+    "得る": {
+      "meaning": "得到"
+    },
+    "場面": {
+      "meaning": "場面"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "ノーコード": {
+      "meaning": "無程式碼"
+    },
+    "開発手法": {
+      "meaning": "開發方法"
+    },
+    "どの": {
+      "meaning": "哪個"
+    },
+    "使い分ける": {
+      "meaning": "區分使用"
+    },
+    "競争力": {
+      "meaning": "競爭力"
+    },
+    "左右する": {
+      "meaning": "左右、影響"
+    },
+    "鍵": {
+      "meaning": "關鍵"
+    }
+  },
+  "particles": {
+    "の": "所屬或修飾關係，「的」",
+    "が": "標示句子的主語",
+    "も": "「也」",
+    "や": "列舉並暗示還有其他",
+    "を": "標示動作的對象",
+    "ば": "假設條件，「如果〜的話」",
+    "に": "表示對象、時間或到達點",
+    "しか": "「只〜」，後接否定",
+    "だけ": "「只」，限定範圍",
+    "で": "表示場所、方法或狀態",
+    "は": "標示句子的主題",
+    "にとって": "「對〜來說」",
+    "と": "「和」，或表示引用內容",
+    "つつ": "「一邊〜一邊」的書面語，或「儘管〜」",
+    "か": "表示疑問或選擇"
+  },
+  "translations": [
+    [
+      {
+        "text": "即使沒有程式設計知識，也能製作應用程式或網路服務的「無程式碼開發」，近年正快速普及。",
+        "word": "ノーコード開発"
+      }
+    ],
+    [
+      {
+        "text": "過去只能委託專業工程師處理的業務，如今只靠組合畫面上的元件就能實現，這對許多企業而言可說是一項重大變化。",
+        "word": "組み合わせる"
+      }
+    ],
+    [
+      {
+        "text": "特別是對苦於人手不足的中小企業來說，能夠在壓低開發成本的同時迅速嘗試新服務，這一點具有很大的吸引力。",
+        "word": "つつ"
+      }
+    ],
+    [
+      {
+        "text": "不過，當需要複雜功能時仍有其極限，不少情況下最終還是不得不借助專家之手。",
+        "word": "借りる"
+      }
+    ],
+    [
+      {
+        "text": "今後，如何區分使用無程式碼開發與傳統開發方法，恐怕將成為左右企業競爭力的關鍵。",
+        "word": "使い分ける"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜つつ",
+      "note": "「一邊〜一邊」的書面語，或「儘管〜」"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜ざるを得ない",
+      "note": "「不得不〜」"
+    }
+  ]
+}

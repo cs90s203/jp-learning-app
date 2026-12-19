@@ -1,0 +1,1041 @@
+{
+  "date": "2026-12-20",
+  "level": "n1_lite",
+  "title": "介護士不足をめぐる課題",
+  "text": "少子高齢化が急速に進む日本社会において、介護士の不足は年々深刻さを増している。体力的にも精神的にも負担の大きい仕事でありながら、賃金水準が他業種に比べて低く抑えられていることが、人材が集まらない大きな要因とされている。加えて、夜勤を含む不規則な勤務形態が敬遠されがちな点も見逃せない。政府は賃金の引き上げや外国人材の受け入れ拡大といった対策を打ち出しているものの、現場の人手不足を根本的に解消するには至っていないのが実情である。専門性の高さに見合うだけの待遇が整えられてしかるべきだという指摘も根強い。このまま改善が進まなければ、必要な介護サービスを受けられない高齢者が増えかねないとの懸念も強まっている。",
+  "tokens": [
+    {
+      "surface_form": "少子高齢化",
+      "basic_form": "少子高齢化",
+      "reading": "しょうしこうれいか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急速に",
+      "basic_form": "急速",
+      "reading": "きゅうそくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "進む",
+      "basic_form": "進む",
+      "reading": "すすむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "日本社会",
+      "basic_form": "日本社会",
+      "reading": "にっぽんしゃかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "において",
+      "basic_form": "において",
+      "reading": "において",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "介護士",
+      "basic_form": "介護士",
+      "reading": "かいごし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不足",
+      "basic_form": "不足",
+      "reading": "ふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "年々",
+      "basic_form": "年々",
+      "reading": "ねんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "深刻さ",
+      "basic_form": "深刻さ",
+      "reading": "しんこくさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増している",
+      "basic_form": "増す",
+      "reading": "ましている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "体力的",
+      "basic_form": "体力的",
+      "reading": "たいりょくてき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "精神的",
+      "basic_form": "精神的",
+      "reading": "せいしんてき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "負担",
+      "basic_form": "負担",
+      "reading": "ふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きい",
+      "basic_form": "大きい",
+      "reading": "おおきい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "仕事",
+      "basic_form": "仕事",
+      "reading": "しごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "であり",
+      "basic_form": "であり",
+      "reading": "であり",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "賃金水準",
+      "basic_form": "賃金水準",
+      "reading": "ちんぎんすいじゅん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "他業種",
+      "basic_form": "他業種",
+      "reading": "たぎょうしゅ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "比べて",
+      "basic_form": "比べる",
+      "reading": "くらべて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "低く",
+      "basic_form": "低い",
+      "reading": "ひくく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "抑えられている",
+      "basic_form": "抑える",
+      "reading": "おさえられている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人材",
+      "basic_form": "人材",
+      "reading": "じんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "集まらない",
+      "basic_form": "集まる",
+      "reading": "あつまらない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "大きな",
+      "basic_form": "大きな",
+      "reading": "おおきな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "要因",
+      "basic_form": "要因",
+      "reading": "よういん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "されている",
+      "basic_form": "する",
+      "reading": "されている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "加えて",
+      "basic_form": "加える",
+      "reading": "くわえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "夜勤",
+      "basic_form": "夜勤",
+      "reading": "やきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "含む",
+      "basic_form": "含む",
+      "reading": "ふくむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "不規則",
+      "basic_form": "不規則",
+      "reading": "ふきそく",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "勤務形態",
+      "basic_form": "勤務形態",
+      "reading": "きんむけいたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "敬遠され",
+      "basic_form": "敬遠する",
+      "reading": "けいえんされ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "がち",
+      "basic_form": "がち",
+      "reading": "がち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "点",
+      "basic_form": "点",
+      "reading": "てん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見逃せない",
+      "basic_form": "見逃せる",
+      "reading": "みのがせない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "政府",
+      "basic_form": "政府",
+      "reading": "せいふ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "賃金",
+      "basic_form": "賃金",
+      "reading": "ちんぎん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "引き上げ",
+      "basic_form": "引き上げ",
+      "reading": "ひきあげ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "外国人材",
+      "basic_form": "外国人材",
+      "reading": "がいこくじんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受け入れ拡大",
+      "basic_form": "受け入れ拡大",
+      "reading": "うけいれかくだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "といった",
+      "basic_form": "といった",
+      "reading": "といった",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対策",
+      "basic_form": "対策",
+      "reading": "たいさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "打ち出している",
+      "basic_form": "打ち出す",
+      "reading": "うちだしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ものの",
+      "basic_form": "ものの",
+      "reading": "ものの",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "現場",
+      "basic_form": "現場",
+      "reading": "げんば",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人手不足",
+      "basic_form": "人手不足",
+      "reading": "ひとでふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "根本的に",
+      "basic_form": "根本的",
+      "reading": "こんぽんてきに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "解消する",
+      "basic_form": "解消する",
+      "reading": "かいしょうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "至っていない",
+      "basic_form": "至る",
+      "reading": "いたっていない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実情",
+      "basic_form": "実情",
+      "reading": "じつじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "専門性",
+      "basic_form": "専門性",
+      "reading": "せんもんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高さ",
+      "basic_form": "高さ",
+      "reading": "たかさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見合う",
+      "basic_form": "見合う",
+      "reading": "みあう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "待遇",
+      "basic_form": "待遇",
+      "reading": "たいぐう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整えられて",
+      "basic_form": "整える",
+      "reading": "ととのえられて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "しかるべきだ",
+      "basic_form": "しかるべきだ",
+      "reading": "しかるべきだ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "根強い",
+      "basic_form": "根強い",
+      "reading": "ねづよい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "この",
+      "basic_form": "この",
+      "reading": "この",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "まま",
+      "basic_form": "まま",
+      "reading": "まま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "改善",
+      "basic_form": "改善",
+      "reading": "かいぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進まなけれ",
+      "basic_form": "進む",
+      "reading": "すすまなけれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ば",
+      "basic_form": "ば",
+      "reading": "ば",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "必要",
+      "basic_form": "必要",
+      "reading": "ひつよう",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "介護サービス",
+      "basic_form": "介護サービス",
+      "reading": "かいごさーびす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受けられない",
+      "basic_form": "受ける",
+      "reading": "うけられない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "高齢者",
+      "basic_form": "高齢者",
+      "reading": "こうれいしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増えかねない",
+      "basic_form": "増える",
+      "reading": "ふえかねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "懸念",
+      "basic_form": "懸念",
+      "reading": "けねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強まっている",
+      "basic_form": "強まる",
+      "reading": "つよまっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "少子高齢化": {
+      "meaning": "少子高齡化"
+    },
+    "急速": {
+      "meaning": "快速、急速"
+    },
+    "進む": {
+      "meaning": "進展、推進"
+    },
+    "日本社会": {
+      "meaning": "日本社會"
+    },
+    "介護士": {
+      "meaning": "照護員"
+    },
+    "不足": {
+      "meaning": "不足"
+    },
+    "年々": {
+      "meaning": "年年、逐年"
+    },
+    "深刻さ": {
+      "meaning": "嚴重程度"
+    },
+    "増す": {
+      "meaning": "增加"
+    },
+    "体力的": {
+      "meaning": "體力上"
+    },
+    "精神的": {
+      "meaning": "精神上"
+    },
+    "負担": {
+      "meaning": "負擔"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "仕事": {
+      "meaning": "工作"
+    },
+    "賃金水準": {
+      "meaning": "薪資水準"
+    },
+    "他業種": {
+      "meaning": "其他行業"
+    },
+    "比べる": {
+      "meaning": "比較"
+    },
+    "低い": {
+      "meaning": "低的"
+    },
+    "抑える": {
+      "meaning": "抑制、壓低"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "人材": {
+      "meaning": "人才"
+    },
+    "集まる": {
+      "meaning": "聚集"
+    },
+    "大きな": {
+      "meaning": "大的"
+    },
+    "要因": {
+      "meaning": "原因、因素"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "加える": {
+      "meaning": "加上"
+    },
+    "夜勤": {
+      "meaning": "夜班"
+    },
+    "含む": {
+      "meaning": "包含"
+    },
+    "不規則": {
+      "meaning": "不規律"
+    },
+    "勤務形態": {
+      "meaning": "勤務形態"
+    },
+    "敬遠する": {
+      "meaning": "迴避"
+    },
+    "がち": {
+      "meaning": "容易…、動不動就…"
+    },
+    "点": {
+      "meaning": "點、方面"
+    },
+    "見逃せる": {
+      "meaning": "能忽視（常用於「見逃せない」不可忽視）"
+    },
+    "政府": {
+      "meaning": "政府"
+    },
+    "賃金": {
+      "meaning": "薪資"
+    },
+    "引き上げ": {
+      "meaning": "提高"
+    },
+    "外国人材": {
+      "meaning": "外籍人才"
+    },
+    "受け入れ拡大": {
+      "meaning": "擴大接納"
+    },
+    "対策": {
+      "meaning": "對策"
+    },
+    "打ち出す": {
+      "meaning": "提出、推出"
+    },
+    "現場": {
+      "meaning": "現場"
+    },
+    "人手不足": {
+      "meaning": "人手不足"
+    },
+    "根本的": {
+      "meaning": "根本上的"
+    },
+    "解消する": {
+      "meaning": "解決、消除"
+    },
+    "至る": {
+      "meaning": "達到"
+    },
+    "実情": {
+      "meaning": "實際情況"
+    },
+    "専門性": {
+      "meaning": "專業性"
+    },
+    "高さ": {
+      "meaning": "高度"
+    },
+    "見合う": {
+      "meaning": "相稱、相符"
+    },
+    "待遇": {
+      "meaning": "待遇"
+    },
+    "整える": {
+      "meaning": "整頓、安排"
+    },
+    "しかるべきだ": {
+      "meaning": "理應如此"
+    },
+    "指摘": {
+      "meaning": "指出"
+    },
+    "根強い": {
+      "meaning": "根深蒂固的"
+    },
+    "この": {
+      "meaning": "這個"
+    },
+    "まま": {
+      "meaning": "…的狀態、依舊"
+    },
+    "改善": {
+      "meaning": "改善"
+    },
+    "必要": {
+      "meaning": "必要"
+    },
+    "介護サービス": {
+      "meaning": "照護服務"
+    },
+    "受ける": {
+      "meaning": "接受"
+    },
+    "高齢者": {
+      "meaning": "高齡者"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "懸念": {
+      "meaning": "擔憂"
+    },
+    "強まる": {
+      "meaning": "增強"
+    }
+  },
+  "particles": {
+    "が": "標示句子的主語",
+    "において": "「在〜（方面/場合）」，書面語",
+    "の": "所屬或修飾關係，「的」",
+    "は": "標示句子的主題",
+    "を": "標示動作的對象",
+    "に": "表示對象、時間或到達點",
+    "も": "「也」",
+    "ながら": "「一邊〜一邊」",
+    "と": "「和」，或表示引用內容",
+    "や": "列舉並暗示還有其他",
+    "といった": "「〜之類的」",
+    "ものの": "「雖然〜」，書面逆接",
+    "だけ": "「只」，限定範圍",
+    "という": "「叫做〜、所謂的〜」",
+    "ば": "假設條件，「如果〜的話」"
+  },
+  "translations": [
+    [
+      {
+        "text": "在少子高齡化快速發展的日本社會中，照護員的不足正逐年加劇。",
+        "word": "介護士"
+      }
+    ],
+    [
+      {
+        "text": "儘管是體力與精神上負擔都很大的工作，薪資水準卻被壓得比其他行業低，這被認為是人才無法聚集的主要原因。",
+        "word": "賃金水準"
+      }
+    ],
+    [
+      {
+        "text": "此外，包含夜班在內的不規律勤務型態容易讓人卻步，這一點也不容忽視。",
+        "word": "勤務形態"
+      }
+    ],
+    [
+      {
+        "text": "政府雖然提出了調漲薪資、擴大接納外籍人才等對策，但現場人手不足的情況仍未能從根本上解決，這就是現實狀況。",
+        "word": "対策"
+      }
+    ],
+    [
+      {
+        "text": "也有不少人強烈指出，若不建立起與專業程度相稱的待遇，理應獲得的改善就無法落實。",
+        "word": "しかるべきだ"
+      }
+    ],
+    [
+      {
+        "text": "若這種狀況持續得不到改善，恐怕無法獲得所需照護服務的高齡者將會增加，這樣的擔憂也日益強烈。",
+        "word": "増える"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 4,
+      "pattern": "〜てしかるべきだ",
+      "note": "「理應〜」"
+    }
+  ]
+}
