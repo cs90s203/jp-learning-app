@@ -1,0 +1,928 @@
+{
+  "date": "2026-12-22",
+  "level": "n2_lite",
+  "title": "ドローン配送の普及",
+  "text": "近年、物流業界においてドローンを使った配送サービスが徐々に普及しつつある。従来のトラック配送に比べて、山間部や離島など、人手が届きにくい地域への配達時間を大幅に短縮できる点が大きな利点とされている。実際に、実証実験の結果に基づいて、一部の自治体では日常的な配送への導入が進められている。一方で、悪天候時には運航できないことや、落下による事故のリスクといった課題も残されている。こうした制約があるにもかかわらず、今後は法整備や安全基準の確立が進むにつれて、都市部でも導入が広がっていくことが期待されている。",
+  "tokens": [
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "物流業界",
+      "basic_form": "物流業界",
+      "reading": "ぶつりゅうぎょうかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "において",
+      "basic_form": "において",
+      "reading": "において",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ドローン",
+      "basic_form": "ドローン",
+      "reading": "どろーん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使った",
+      "basic_form": "使う",
+      "reading": "つかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "配送サービス",
+      "basic_form": "配送サービス",
+      "reading": "はいそうさーびす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "徐々",
+      "basic_form": "徐々",
+      "reading": "じょじょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "普及し",
+      "basic_form": "普及する",
+      "reading": "ふきゅうし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "つつ",
+      "basic_form": "つつ",
+      "reading": "つつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "従来",
+      "basic_form": "従来",
+      "reading": "じゅうらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "トラック配送",
+      "basic_form": "トラック配送",
+      "reading": "とらっくはいそう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "比べて",
+      "basic_form": "比べる",
+      "reading": "くらべて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "山間部",
+      "basic_form": "山間部",
+      "reading": "さんかんぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "離島",
+      "basic_form": "離島",
+      "reading": "りとう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人手",
+      "basic_form": "人手",
+      "reading": "ひとで",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "届きにくい",
+      "basic_form": "届く",
+      "reading": "とどきにくい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "地域",
+      "basic_form": "地域",
+      "reading": "ちいき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "配達時間",
+      "basic_form": "配達時間",
+      "reading": "はいたつじかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大幅に",
+      "basic_form": "大幅",
+      "reading": "おおはばに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "短縮できる",
+      "basic_form": "短縮できる",
+      "reading": "たんしゅくできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "点",
+      "basic_form": "点",
+      "reading": "てん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きな",
+      "basic_form": "大きな",
+      "reading": "おおきな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "利点",
+      "basic_form": "利点",
+      "reading": "りてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "されている",
+      "basic_form": "する",
+      "reading": "されている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実証実験",
+      "basic_form": "実証実験",
+      "reading": "じっしょうじっけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "結果",
+      "basic_form": "結果",
+      "reading": "けっか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "基づいて",
+      "basic_form": "基づく",
+      "reading": "もとづいて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一部",
+      "basic_form": "一部",
+      "reading": "いちぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自治体",
+      "basic_form": "自治体",
+      "reading": "じちたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "日常的",
+      "basic_form": "日常的",
+      "reading": "にちじょうてき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "配送",
+      "basic_form": "配送",
+      "reading": "はいそう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "導入",
+      "basic_form": "導入",
+      "reading": "どうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進められている",
+      "basic_form": "進める",
+      "reading": "すすめられている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方で",
+      "basic_form": "一方で",
+      "reading": "いっぽうで",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "悪天候時",
+      "basic_form": "悪天候時",
+      "reading": "あくてんこうじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運航",
+      "basic_form": "運航",
+      "reading": "うんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "できない",
+      "basic_form": "できる",
+      "reading": "できない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "落下",
+      "basic_form": "落下",
+      "reading": "らっか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "による",
+      "basic_form": "による",
+      "reading": "による",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "事故",
+      "basic_form": "事故",
+      "reading": "じこ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "リスク",
+      "basic_form": "リスク",
+      "reading": "りすく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "といった",
+      "basic_form": "という",
+      "reading": "といった",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "残されている",
+      "basic_form": "残す",
+      "reading": "のこされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "こうした",
+      "basic_form": "こうした",
+      "reading": "こうした",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "制約",
+      "basic_form": "制約",
+      "reading": "せいやく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "にもかかわらず",
+      "basic_form": "にもかかわらず",
+      "reading": "にもかかわらず",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "法整備",
+      "basic_form": "法整備",
+      "reading": "ほうせいび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "安全基準",
+      "basic_form": "安全基準",
+      "reading": "あんぜんきじゅん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "確立",
+      "basic_form": "確立",
+      "reading": "かくりつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進む",
+      "basic_form": "進む",
+      "reading": "すすむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "つれて",
+      "basic_form": "連れる",
+      "reading": "つれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "導入",
+      "basic_form": "導入",
+      "reading": "どうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がっていく",
+      "basic_form": "広がる",
+      "reading": "ひろがっていく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "期待されている",
+      "basic_form": "期待する",
+      "reading": "きたいされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "近年": {
+      "meaning": "近年"
+    },
+    "物流業界": {
+      "meaning": "物流業界"
+    },
+    "ドローン": {
+      "meaning": "無人機"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "配送サービス": {
+      "meaning": "配送服務"
+    },
+    "徐々": {
+      "meaning": "逐漸"
+    },
+    "普及する": {
+      "meaning": "普及"
+    },
+    "ある": {
+      "meaning": "有；存在"
+    },
+    "従来": {
+      "meaning": "以往；過去"
+    },
+    "トラック配送": {
+      "meaning": "卡車配送"
+    },
+    "比べる": {
+      "meaning": "比較"
+    },
+    "山間部": {
+      "meaning": "山區"
+    },
+    "離島": {
+      "meaning": "離島"
+    },
+    "人手": {
+      "meaning": "人力"
+    },
+    "届く": {
+      "meaning": "送達；到達"
+    },
+    "地域": {
+      "meaning": "地區"
+    },
+    "配達時間": {
+      "meaning": "配送時間"
+    },
+    "大幅": {
+      "meaning": "大幅度"
+    },
+    "短縮できる": {
+      "meaning": "能夠縮短"
+    },
+    "点": {
+      "meaning": "點；方面"
+    },
+    "大きな": {
+      "meaning": "大的"
+    },
+    "利点": {
+      "meaning": "優點"
+    },
+    "する": {
+      "meaning": "做（とされている＝被視為）"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "実証実験": {
+      "meaning": "實證實驗"
+    },
+    "結果": {
+      "meaning": "結果"
+    },
+    "基づく": {
+      "meaning": "根據；基於"
+    },
+    "一部": {
+      "meaning": "一部分"
+    },
+    "自治体": {
+      "meaning": "地方政府；自治體"
+    },
+    "日常的": {
+      "meaning": "日常性的"
+    },
+    "配送": {
+      "meaning": "配送"
+    },
+    "導入": {
+      "meaning": "導入；引進"
+    },
+    "進める": {
+      "meaning": "推進"
+    },
+    "一方で": {
+      "meaning": "另一方面"
+    },
+    "悪天候時": {
+      "meaning": "惡劣天候時"
+    },
+    "運航": {
+      "meaning": "運行；航行"
+    },
+    "できる": {
+      "meaning": "能夠；可以"
+    },
+    "こと": {
+      "meaning": "事情（此處名詞化）"
+    },
+    "落下": {
+      "meaning": "墜落"
+    },
+    "による": {
+      "meaning": "由於…；因…造成的"
+    },
+    "事故": {
+      "meaning": "事故"
+    },
+    "リスク": {
+      "meaning": "風險"
+    },
+    "という": {
+      "meaning": "所謂的…；像…這樣的"
+    },
+    "課題": {
+      "meaning": "課題；待解決的問題"
+    },
+    "残す": {
+      "meaning": "留下"
+    },
+    "こうした": {
+      "meaning": "這樣的"
+    },
+    "制約": {
+      "meaning": "限制；制約"
+    },
+    "にもかかわらず": {
+      "meaning": "儘管…"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "法整備": {
+      "meaning": "法規整備"
+    },
+    "安全基準": {
+      "meaning": "安全標準"
+    },
+    "確立": {
+      "meaning": "確立"
+    },
+    "進む": {
+      "meaning": "推進；進展"
+    },
+    "連れる": {
+      "meaning": "伴隨（につれて＝隨著…）"
+    },
+    "都市部": {
+      "meaning": "都市地區"
+    },
+    "広がる": {
+      "meaning": "擴大；普及"
+    },
+    "期待する": {
+      "meaning": "期待"
+    }
+  },
+  "particles": {
+    "において": "「在〜方面」，書面語，表示動作發生的場所、領域或範圍。",
+    "を": "受格助詞，標示動作的對象。",
+    "に": "格助詞，表示時間、對象或變化的結果。",
+    "が": "格助詞，標示句子的主語。",
+    "つつ": "「一邊〜一邊」或表示動作正在進行中，書面語。",
+    "の": "所有格助詞，表示所屬關係，相當於「的」。",
+    "や": "並列助詞，列舉部分例子，「…和…等」。",
+    "など": "「等等」，列舉時表示還有其他同類事物。",
+    "へ": "方向助詞，表示移動或作用的方向。",
+    "と": "這裡用於「〜とされている」，表示「被認為是〜」。",
+    "で": "格助詞，表示場所或範圍。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "な": "形容動詞（な形容詞）接名詞時的連體形，用來修飾後面的名詞。",
+    "も": "「也」，用於列舉或強調相同的事物。",
+    "による": "「由於〜；因〜而」，表示原因，也用於被動句的動作者。",
+    "といった": "「像…這樣的」，舉例時使用。",
+    "にもかかわらず": "「儘管〜」，表示強烈的逆接，比「のに」更書面、正式。"
+  },
+  "translations": [
+    [
+      {
+        "text": "近年，物流業界中使用無人機的配送服務正逐漸普及。",
+        "word": "ドローン"
+      }
+    ],
+    [
+      {
+        "text": "和傳統的卡車配送相比，能大幅縮短送達山區、離島等人力難以到達地區的配送時間，被視為一大優點。",
+        "word": "利点"
+      }
+    ],
+    [
+      {
+        "text": "實際上，根據實證實驗的結果，部分地方政府正在推動日常配送的導入。",
+        "word": "基づく"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，惡劣天候時無法飛行，以及墜落導致事故的風險等課題依然存在。",
+        "word": "リスク"
+      }
+    ],
+    [
+      {
+        "text": "儘管存在這樣的限制，隨著法規整備與安全標準的確立，預期今後在都市地區導入也會逐漸擴大。",
+        "word": "にもかかわらず"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜に基づいて",
+      "note": "「基於〜」"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜にもかかわらず",
+      "note": "「儘管〜」，強逆接，較のに更書面"
+    }
+  ]
+}

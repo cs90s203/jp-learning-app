@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-22",
+  "level": "n4_lite",
+  "title": "はじめての革細工体験",
+  "text": "先週、革細工の体験教室に行ってみた。初めてだったから、ちょっと緊張した。先生が優しく教えてくれて、簡単な小さいコインケースを作った。思ったより難しかったけど、楽しかった。完成した時はすごくうれしかった。今度は財布も作ってみたい。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "革細工",
+      "basic_form": "革細工",
+      "reading": "かわざいく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体験教室",
+      "basic_form": "体験教室",
+      "reading": "たいけんきょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行ってみた",
+      "basic_form": "行く",
+      "reading": "いってみた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "初めて",
+      "basic_form": "初めて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ちょっと",
+      "basic_form": "ちょっと",
+      "reading": "ちょっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "緊張した",
+      "basic_form": "緊張する",
+      "reading": "きんちょうした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "優しく",
+      "basic_form": "優しい",
+      "reading": "やさしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "教えてくれて",
+      "basic_form": "教える",
+      "reading": "おしえてくれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "簡単",
+      "basic_form": "簡単",
+      "reading": "かんたん",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "コインケース",
+      "basic_form": "コインケース",
+      "reading": "こいんけーす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作った",
+      "basic_form": "作る",
+      "reading": "つくった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "思った",
+      "basic_form": "思う",
+      "reading": "おもった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "難しかった",
+      "basic_form": "難しい",
+      "reading": "むずかしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "けど",
+      "basic_form": "けど",
+      "reading": "けど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "楽しかった",
+      "basic_form": "楽しい",
+      "reading": "たのしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "完成した",
+      "basic_form": "完成する",
+      "reading": "かんせいした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "時",
+      "basic_form": "時",
+      "reading": "とき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すごく",
+      "basic_form": "すごい",
+      "reading": "すごく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "うれしかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "今度",
+      "basic_form": "今度",
+      "reading": "こんど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "財布",
+      "basic_form": "財布",
+      "reading": "さいふ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作ってみたい",
+      "basic_form": "作る",
+      "reading": "つくってみたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上星期"
+    },
+    "革細工": {
+      "meaning": "皮革工藝"
+    },
+    "体験教室": {
+      "meaning": "體驗教室"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "初めて": {
+      "meaning": "第一次"
+    },
+    "緊張する": {
+      "meaning": "緊張"
+    },
+    "ちょっと": {
+      "meaning": "有點；稍微"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "優しい": {
+      "meaning": "溫柔的；親切的"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "コインケース": {
+      "meaning": "零錢包"
+    },
+    "作る": {
+      "meaning": "製作；做"
+    },
+    "思う": {
+      "meaning": "覺得；認為"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "楽しい": {
+      "meaning": "開心的；快樂的"
+    },
+    "完成する": {
+      "meaning": "完成"
+    },
+    "時": {
+      "meaning": "…的時候"
+    },
+    "すごい": {
+      "meaning": "非常；厲害"
+    },
+    "嬉しい": {
+      "meaning": "開心的；高興的"
+    },
+    "今度": {
+      "meaning": "下次"
+    },
+    "財布": {
+      "meaning": "錢包"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "に": "格助詞，表示動作的到達點或對象。",
+    "が": "格助詞，標示句子的主語。",
+    "を": "受格助詞，標示動作的對象。",
+    "から": "原因理由助詞，「因為…」。",
+    "けど": "逆接助詞，口語中「雖然…但…」，比「けれども」更隨意。",
+    "より": "比較助詞，「比…」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "も": "「也」，用於列舉或強調相同的事物。",
+    "な": "形容動詞（な形容詞）接名詞時的連體形，用來修飾後面的名詞。",
+    "だ": "普通體斷定助動詞，過去式為「だった」。"
+  },
+  "translations": [
+    [
+      {
+        "text": "上星期去體驗了皮革工藝教室。",
+        "word": "革細工"
+      }
+    ],
+    [
+      {
+        "text": "因為是第一次，所以有點緊張。",
+        "word": "緊張する"
+      }
+    ],
+    [
+      {
+        "text": "老師很親切地教我，我做了一個簡單的小零錢包。",
+        "word": "教える"
+      }
+    ],
+    [
+      {
+        "text": "雖然比想像中難，但很開心。",
+        "word": "難しい"
+      }
+    ],
+    [
+      {
+        "text": "完成的時候非常開心。",
+        "word": "完成する"
+      }
+    ],
+    [
+      {
+        "text": "下次也想試著做錢包。",
+        "word": "財布"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "普通形（辞書形/ない形/た形/なかった形）",
+      "note": "常體，用於複句、思考/傳聞句型前接"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜てあげる／〜てくれる／〜てもらう",
+      "note": "授受表現（幫忙的方向性）"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜てみる",
+      "note": "嘗試做某事"
+    }
+  ]
+}

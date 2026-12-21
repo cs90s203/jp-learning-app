@@ -1,0 +1,1549 @@
+{
+  "date": "2026-12-22",
+  "level": "n1",
+  "title": "ライドシェア解禁をめぐる議論",
+  "text": "一般のドライバーが自家用車で乗客を運ぶ、いわゆるライドシェアの解禁をめぐり、国内では賛否両論が渦巻いている。推進派は、タクシー不足が深刻な地方や観光地において、移動手段の選択肢を増やすことができる点を強調し、人口減少が進む日本にとって不可避の制度改革であると位置づける。高齢化による運転手不足と相まって、都市部でも導入を求める声が強まりつつある。一方で、既存のタクシー業界からは、十分な安全管理体制が整わないまま参入が進めば、事故発生時の責任の所在が曖昧になりかねないとの懸念が示されている。また、運転手の労働条件や収入の不安定さといった、海外の先行事例で指摘されてきた問題への対応も不可欠であるとの指摘もある。実際、一部の地域ではすでに限定的な解禁が始まっているが、安全性を判断するに足るだけのデータはまだ十分に蓄積されていない。政府は段階的な規制緩和を進める方針を示しているものの、関係者の合意形成には依然として曲折が予想され、制度設計の行方が注目されている。",
+  "tokens": [
+    {
+      "surface_form": "一般",
+      "basic_form": "一般",
+      "reading": "いっぱん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ドライバー",
+      "basic_form": "ドライバー",
+      "reading": "どらいばー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自家用車",
+      "basic_form": "自家用車",
+      "reading": "じかようしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "乗客",
+      "basic_form": "乗客",
+      "reading": "じょうきゃく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運ぶ",
+      "basic_form": "運ぶ",
+      "reading": "はこぶ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いわゆる",
+      "basic_form": "いわゆる",
+      "reading": "いわゆる",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "ライドシェア",
+      "basic_form": "ライドシェア",
+      "reading": "らいどしぇあ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "解禁",
+      "basic_form": "解禁",
+      "reading": "かいきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐり",
+      "basic_form": "めぐる",
+      "reading": "めぐり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "国内",
+      "basic_form": "国内",
+      "reading": "こくない",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "賛否両論",
+      "basic_form": "賛否両論",
+      "reading": "さんぴりょうろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "渦巻いている",
+      "basic_form": "渦巻く",
+      "reading": "うずまいている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "推進派",
+      "basic_form": "推進派",
+      "reading": "すいしんは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "タクシー不足",
+      "basic_form": "タクシー不足",
+      "reading": "たくしーふそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "深刻",
+      "basic_form": "深刻",
+      "reading": "しんこく",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "観光地",
+      "basic_form": "観光地",
+      "reading": "かんこうち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "において",
+      "basic_form": "において",
+      "reading": "において",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "移動手段",
+      "basic_form": "移動手段",
+      "reading": "いどうしゅだん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "選択肢",
+      "basic_form": "選択肢",
+      "reading": "せんたくし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増やす",
+      "basic_form": "増やす",
+      "reading": "ふやす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できる",
+      "basic_form": "できる",
+      "reading": "できる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "点",
+      "basic_form": "点",
+      "reading": "てん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強調し",
+      "basic_form": "強調する",
+      "reading": "きょうちょうし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人口減少",
+      "basic_form": "人口減少",
+      "reading": "じんこうげんしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進む",
+      "basic_form": "進む",
+      "reading": "すすむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "日本",
+      "basic_form": "日本",
+      "reading": "にほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とって",
+      "basic_form": "とる",
+      "reading": "とって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "不可避",
+      "basic_form": "不可避",
+      "reading": "ふかひ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "制度改革",
+      "basic_form": "制度改革",
+      "reading": "せいどかいかく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "位置づける",
+      "basic_form": "位置づける",
+      "reading": "いちづける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "高齢化",
+      "basic_form": "高齢化",
+      "reading": "こうれいか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "による",
+      "basic_form": "による",
+      "reading": "による",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運転手不足",
+      "basic_form": "運転手不足",
+      "reading": "うんてんしゅぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "相まって",
+      "basic_form": "相まって",
+      "reading": "あいまって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "導入",
+      "basic_form": "導入",
+      "reading": "どうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求める",
+      "basic_form": "求める",
+      "reading": "もとめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強まり",
+      "basic_form": "強まる",
+      "reading": "つよまり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "つつ",
+      "basic_form": "つつ",
+      "reading": "つつ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方で",
+      "basic_form": "一方で",
+      "reading": "いっぽうで",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "既存",
+      "basic_form": "既存",
+      "reading": "きそん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "タクシー業界",
+      "basic_form": "タクシー業界",
+      "reading": "たくしーぎょうかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "十分",
+      "basic_form": "十分",
+      "reading": "じゅうぶん",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "安全管理体制",
+      "basic_form": "安全管理体制",
+      "reading": "あんぜんかんりたいせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整わない",
+      "basic_form": "整う",
+      "reading": "ととのわない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "まま",
+      "basic_form": "まま",
+      "reading": "まま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "参入",
+      "basic_form": "参入",
+      "reading": "さんにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進めば",
+      "basic_form": "進む",
+      "reading": "すすめば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "事故発生時",
+      "basic_form": "事故発生時",
+      "reading": "じこはっせいじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "責任",
+      "basic_form": "責任",
+      "reading": "せきにん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "所在",
+      "basic_form": "所在",
+      "reading": "しょざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "曖昧に",
+      "basic_form": "曖昧",
+      "reading": "あいまいに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "なりかねない",
+      "basic_form": "なる",
+      "reading": "なりかねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "懸念",
+      "basic_form": "懸念",
+      "reading": "けねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "示されている",
+      "basic_form": "示す",
+      "reading": "しめされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "また",
+      "basic_form": "また",
+      "reading": "また",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "運転手",
+      "basic_form": "運転手",
+      "reading": "うんてんしゅ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "労働条件",
+      "basic_form": "労働条件",
+      "reading": "ろうどうじょうけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "収入",
+      "basic_form": "収入",
+      "reading": "しゅうにゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不安定さ",
+      "basic_form": "不安定さ",
+      "reading": "ふあんていさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "といった",
+      "basic_form": "という",
+      "reading": "といった",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "海外",
+      "basic_form": "海外",
+      "reading": "かいがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "先行事例",
+      "basic_form": "先行事例",
+      "reading": "せんこうじれい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘されてきた",
+      "basic_form": "指摘する",
+      "reading": "してきされてきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "問題",
+      "basic_form": "問題",
+      "reading": "もんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対応",
+      "basic_form": "対応",
+      "reading": "たいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不可欠",
+      "basic_form": "不可欠",
+      "reading": "ふかけつ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一部",
+      "basic_form": "一部",
+      "reading": "いちぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "地域",
+      "basic_form": "地域",
+      "reading": "ちいき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すでに",
+      "basic_form": "すでに",
+      "reading": "すでに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "限定的",
+      "basic_form": "限定的",
+      "reading": "げんていてき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "解禁",
+      "basic_form": "解禁",
+      "reading": "かいきん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "始まっている",
+      "basic_form": "始まる",
+      "reading": "はじまっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "安全性",
+      "basic_form": "安全性",
+      "reading": "あんぜんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "判断する",
+      "basic_form": "判断する",
+      "reading": "はんだんする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "足る",
+      "basic_form": "足る",
+      "reading": "たる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "データ",
+      "basic_form": "データ",
+      "reading": "でーた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "まだ",
+      "basic_form": "まだ",
+      "reading": "まだ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "十分に",
+      "basic_form": "十分",
+      "reading": "じゅうぶんに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "蓄積されていない",
+      "basic_form": "蓄積する",
+      "reading": "ちくせきされていない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "政府",
+      "basic_form": "政府",
+      "reading": "せいふ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "段階的",
+      "basic_form": "段階的",
+      "reading": "だんかいてき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "規制緩和",
+      "basic_form": "規制緩和",
+      "reading": "きせいかんわ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "進める",
+      "basic_form": "進める",
+      "reading": "すすめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "方針",
+      "basic_form": "方針",
+      "reading": "ほうしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "示している",
+      "basic_form": "示す",
+      "reading": "しめしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ものの",
+      "basic_form": "ものの",
+      "reading": "ものの",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "関係者",
+      "basic_form": "関係者",
+      "reading": "かんけいしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "合意形成",
+      "basic_form": "合意形成",
+      "reading": "ごういけいせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "依然として",
+      "basic_form": "依然として",
+      "reading": "いぜんとして",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "曲折",
+      "basic_form": "曲折",
+      "reading": "きょくせつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "予想され",
+      "basic_form": "予想する",
+      "reading": "よそうされ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度設計",
+      "basic_form": "制度設計",
+      "reading": "せいどせっけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行方",
+      "basic_form": "行方",
+      "reading": "ゆくえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "注目されている",
+      "basic_form": "注目する",
+      "reading": "ちゅうもくされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "一般": {
+      "meaning": "一般"
+    },
+    "ドライバー": {
+      "meaning": "駕駛人"
+    },
+    "自家用車": {
+      "meaning": "自用車"
+    },
+    "乗客": {
+      "meaning": "乘客"
+    },
+    "運ぶ": {
+      "meaning": "載運"
+    },
+    "いわゆる": {
+      "meaning": "所謂的"
+    },
+    "ライドシェア": {
+      "meaning": "共乘服務"
+    },
+    "解禁": {
+      "meaning": "解禁；解除禁令"
+    },
+    "めぐる": {
+      "meaning": "圍繞；關於"
+    },
+    "国内": {
+      "meaning": "國內"
+    },
+    "賛否両論": {
+      "meaning": "贊成與反對兩種意見"
+    },
+    "渦巻く": {
+      "meaning": "激盪；交織"
+    },
+    "推進派": {
+      "meaning": "推動派；支持派"
+    },
+    "タクシー不足": {
+      "meaning": "計程車不足"
+    },
+    "深刻": {
+      "meaning": "嚴重"
+    },
+    "地方": {
+      "meaning": "地方"
+    },
+    "観光地": {
+      "meaning": "觀光地"
+    },
+    "移動手段": {
+      "meaning": "交通方式"
+    },
+    "選択肢": {
+      "meaning": "選項"
+    },
+    "増やす": {
+      "meaning": "增加"
+    },
+    "こと": {
+      "meaning": "事情（此處名詞化）"
+    },
+    "できる": {
+      "meaning": "能夠；可以"
+    },
+    "点": {
+      "meaning": "點；方面"
+    },
+    "強調する": {
+      "meaning": "強調"
+    },
+    "人口減少": {
+      "meaning": "人口減少"
+    },
+    "進む": {
+      "meaning": "推進；進展"
+    },
+    "日本": {
+      "meaning": "日本"
+    },
+    "とる": {
+      "meaning": "取（にとって＝對…而言）"
+    },
+    "不可避": {
+      "meaning": "無法避免的"
+    },
+    "制度改革": {
+      "meaning": "制度改革"
+    },
+    "である": {
+      "meaning": "是（書面語的斷定表現）"
+    },
+    "位置づける": {
+      "meaning": "定位為；視為"
+    },
+    "高齢化": {
+      "meaning": "高齡化"
+    },
+    "による": {
+      "meaning": "由於…；因…造成的"
+    },
+    "運転手不足": {
+      "meaning": "司機不足"
+    },
+    "相まって": {
+      "meaning": "與…相結合；加上…的因素"
+    },
+    "都市部": {
+      "meaning": "都市地區"
+    },
+    "導入": {
+      "meaning": "導入；引進"
+    },
+    "求める": {
+      "meaning": "要求；尋求"
+    },
+    "声": {
+      "meaning": "聲音；意見（此處指輿論的呼聲）"
+    },
+    "強まる": {
+      "meaning": "增強"
+    },
+    "ある": {
+      "meaning": "有；存在"
+    },
+    "一方で": {
+      "meaning": "另一方面"
+    },
+    "既存": {
+      "meaning": "既有；現存"
+    },
+    "タクシー業界": {
+      "meaning": "計程車業界"
+    },
+    "十分": {
+      "meaning": "充分"
+    },
+    "安全管理体制": {
+      "meaning": "安全管理體制"
+    },
+    "整う": {
+      "meaning": "完備；齊全"
+    },
+    "まま": {
+      "meaning": "照…的樣子；…的狀態下"
+    },
+    "参入": {
+      "meaning": "加入；進入市場"
+    },
+    "事故発生時": {
+      "meaning": "事故發生時"
+    },
+    "責任": {
+      "meaning": "責任"
+    },
+    "所在": {
+      "meaning": "所在（之處）"
+    },
+    "曖昧": {
+      "meaning": "曖昧；模糊"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "懸念": {
+      "meaning": "擔憂；疑慮"
+    },
+    "示す": {
+      "meaning": "顯示；表明"
+    },
+    "また": {
+      "meaning": "此外；又"
+    },
+    "運転手": {
+      "meaning": "司機"
+    },
+    "労働条件": {
+      "meaning": "勞動條件"
+    },
+    "収入": {
+      "meaning": "收入"
+    },
+    "不安定さ": {
+      "meaning": "不穩定（性）"
+    },
+    "という": {
+      "meaning": "所謂的…；像…這樣的"
+    },
+    "海外": {
+      "meaning": "海外"
+    },
+    "先行事例": {
+      "meaning": "先行案例"
+    },
+    "指摘する": {
+      "meaning": "指出"
+    },
+    "問題": {
+      "meaning": "問題"
+    },
+    "指摘": {
+      "meaning": "指出的意見"
+    },
+    "対応": {
+      "meaning": "因應；對策"
+    },
+    "不可欠": {
+      "meaning": "不可或缺"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "一部": {
+      "meaning": "一部分"
+    },
+    "地域": {
+      "meaning": "地區"
+    },
+    "すでに": {
+      "meaning": "已經"
+    },
+    "限定的": {
+      "meaning": "限定性的"
+    },
+    "始まる": {
+      "meaning": "開始"
+    },
+    "安全性": {
+      "meaning": "安全性"
+    },
+    "判断する": {
+      "meaning": "判斷"
+    },
+    "足る": {
+      "meaning": "足以；值得"
+    },
+    "データ": {
+      "meaning": "資料；數據"
+    },
+    "まだ": {
+      "meaning": "尚未；還"
+    },
+    "蓄積する": {
+      "meaning": "累積"
+    },
+    "政府": {
+      "meaning": "政府"
+    },
+    "段階的": {
+      "meaning": "階段性的"
+    },
+    "規制緩和": {
+      "meaning": "法規鬆綁"
+    },
+    "進める": {
+      "meaning": "推進"
+    },
+    "方針": {
+      "meaning": "方針"
+    },
+    "ものの": {
+      "meaning": "雖然…（但是…）"
+    },
+    "関係者": {
+      "meaning": "相關人士"
+    },
+    "合意形成": {
+      "meaning": "達成共識"
+    },
+    "依然として": {
+      "meaning": "依然；仍然"
+    },
+    "曲折": {
+      "meaning": "波折；曲折"
+    },
+    "予想する": {
+      "meaning": "預料；預想"
+    },
+    "制度設計": {
+      "meaning": "制度設計"
+    },
+    "行方": {
+      "meaning": "走向；去向"
+    },
+    "注目する": {
+      "meaning": "關注；矚目"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於「的」。",
+    "が": "格助詞，標示句子的主語。",
+    "で": "格助詞，表示方法、手段或場所。",
+    "を": "受格助詞，標示動作的對象。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "な": "形容動詞（な形容詞）接名詞時的連體形，用來修飾後面的名詞。",
+    "において": "「在〜方面」，書面語，表示動作發生的場所、領域或範圍。",
+    "と": "引用助詞，或接續「の」形成「との〜」＝…的〜。",
+    "による": "「由於〜；因〜而」，也用於被動句的動作者。",
+    "も": "「也」，用於列舉或強調相同的事物。",
+    "から": "起點助詞，「從…」，這裡指「從計程車業界的角度」。",
+    "へ": "方向助詞，表示作用或影響的方向。",
+    "や": "並列助詞，列舉部分例子，「…和…等」。",
+    "といった": "「像…這樣的」，舉例時使用。",
+    "だけ": "限定助詞，「只是…」。",
+    "ものの": "「雖然〜（但是〜）」，書面逆接，語氣比「が」正式。",
+    "に": "格助詞，表示時間、對象、變化的結果或目的。"
+  },
+  "translations": [
+    [
+      {
+        "text": "圍繞著讓一般駕駛用自用車載客的所謂「共乘服務」是否解禁，國內正激盪著贊成與反對兩種意見。",
+        "word": "ライドシェア"
+      }
+    ],
+    [
+      {
+        "text": "推動派強調，在計程車嚴重不足的地方與觀光地，共乘能增加交通方式的選項，並將其定位為人口減少的日本無法避免的制度改革。",
+        "word": "選択肢"
+      }
+    ],
+    [
+      {
+        "text": "再加上高齡化導致的司機不足，都市地區要求導入共乘的呼聲也逐漸增強。",
+        "word": "相まって"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，既有的計程車業界則表示擔憂：若在安全管理體制尚未完備的情況下就貿然開放加入，事故發生時的責任歸屬恐將變得模糊。",
+        "word": "懸念"
+      }
+    ],
+    [
+      {
+        "text": "此外，也有意見指出，像司機的勞動條件與收入不穩定等，海外先行案例中已被指出的問題，因應對策同樣不可或缺。",
+        "word": "労働条件"
+      }
+    ],
+    [
+      {
+        "text": "實際上，部分地區已經開始有限度的解禁，但足以判斷安全性的資料尚未充分累積。",
+        "word": "足る"
+      }
+    ],
+    [
+      {
+        "text": "政府雖然已表明將推動階段性法規鬆綁的方針，但相關人士間的共識形成預計依然會經歷一番波折，制度設計的走向備受關注。",
+        "word": "合意形成"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜と相まって",
+      "note": "「與〜相結合」，書面因果"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜に足る",
+      "note": "「足以〜」"
+    }
+  ]
+}
