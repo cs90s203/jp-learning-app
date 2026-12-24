@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-25",
+  "level": "n5_lite",
+  "title": "わたしのマフラー",
+  "text": "わたしのマフラーは白です。とても長くて、暖かいです。冬はいつもこれを使います。お気に入りの一つです。",
+  "tokens": [
+    {"surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞"},
+    {"surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞"},
+    {"surface_form": "マフラー", "basic_form": "マフラー", "reading": "まふらー", "pos": "名詞"},
+    {"surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞"},
+    {"surface_form": "白", "basic_form": "白", "reading": "しろ", "pos": "名詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞"},
+    {"surface_form": "長くて", "basic_form": "長い", "reading": "ながくて", "pos": "形容詞"},
+    {"surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号"},
+    {"surface_form": "暖かい", "basic_form": "暖かい", "reading": "あたたかい", "pos": "形容詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "冬", "basic_form": "冬", "reading": "ふゆ", "pos": "名詞"},
+    {"surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞"},
+    {"surface_form": "いつも", "basic_form": "いつも", "reading": "いつも", "pos": "副詞"},
+    {"surface_form": "これ", "basic_form": "これ", "reading": "これ", "pos": "代名詞"},
+    {"surface_form": "を", "basic_form": "を", "reading": "を", "pos": "助詞"},
+    {"surface_form": "使います", "basic_form": "使う", "reading": "つかいます", "pos": "動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "お気に入り", "basic_form": "お気に入り", "reading": "おきにいり", "pos": "名詞"},
+    {"surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞"},
+    {"surface_form": "一つ", "basic_form": "一つ", "reading": "ひとつ", "pos": "名詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"}
+  ],
+  "vocab": {
+    "わたし": {"meaning": "我"},
+    "とても": {"meaning": "非常"},
+    "マフラー": {"meaning": "圍巾"},
+    "白": {"meaning": "白色"},
+    "長い": {"meaning": "長的"},
+    "暖かい": {"meaning": "溫暖的"},
+    "冬": {"meaning": "冬天"},
+    "いつも": {"meaning": "總是"},
+    "これ": {"meaning": "這個"},
+    "使う": {"meaning": "使用"},
+    "お気に入り": {"meaning": "喜愛的東西；心頭好"},
+    "一つ": {"meaning": "一個"}
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "を": "受格助詞，標示動作的對象。",
+    "です": "禮貌斷定助動詞，接在名詞或形容詞後面表示「是」。"
+  },
+  "translations": [
+    [{"text": "我的圍巾是白色的。", "word": "マフラー"}],
+    [{"text": "非常長，而且很溫暖。", "word": "暖かい"}],
+    [{"text": "冬天我總是用這條圍巾。", "word": "使う"}],
+    [{"text": "是我很喜歡的東西之一。", "word": "お気に入り"}]
+  ],
+  "grammar_notes": [
+    {"sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句"},
+    {"sentence": 1, "pattern": "〜くて／〜で（形容詞て形）", "note": "連接兩個形容詞子句，表示並列或原因"},
+    {"sentence": 2, "pattern": "動詞ます形", "note": "禮貌體現在式，肯定/否定/過去/過去否定四段變化"}
+  ]
+}
