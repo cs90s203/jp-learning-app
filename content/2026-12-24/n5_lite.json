@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "level": "n5_lite",
+  "title": "わたしの財布",
+  "text": "わたしの財布は黒です。小さいですが、お金がたくさん入ります。カードも入ります。とても便利です。",
+  "tokens": [
+    {"surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞"},
+    {"surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞"},
+    {"surface_form": "財布", "basic_form": "財布", "reading": "さいふ", "pos": "名詞"},
+    {"surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞"},
+    {"surface_form": "黒", "basic_form": "黒", "reading": "くろ", "pos": "名詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "小さい", "basic_form": "小さい", "reading": "ちいさい", "pos": "形容詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞"},
+    {"surface_form": "、", "basic_form": "、", "reading": "、", "pos": "記号"},
+    {"surface_form": "お金", "basic_form": "お金", "reading": "おかね", "pos": "名詞"},
+    {"surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞"},
+    {"surface_form": "たくさん", "basic_form": "たくさん", "reading": "たくさん", "pos": "副詞"},
+    {"surface_form": "入ります", "basic_form": "入る", "reading": "はいります", "pos": "動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "カード", "basic_form": "カード", "reading": "かーど", "pos": "名詞"},
+    {"surface_form": "も", "basic_form": "も", "reading": "も", "pos": "助詞"},
+    {"surface_form": "入ります", "basic_form": "入る", "reading": "はいります", "pos": "動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"},
+    {"surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞"},
+    {"surface_form": "便利", "basic_form": "便利", "reading": "べんり", "pos": "形容動詞"},
+    {"surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞"},
+    {"surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号"}
+  ],
+  "vocab": {
+    "わたし": {"meaning": "我"},
+    "財布": {"meaning": "錢包"},
+    "黒": {"meaning": "黑色"},
+    "小さい": {"meaning": "小的"},
+    "お金": {"meaning": "錢"},
+    "たくさん": {"meaning": "很多"},
+    "入る": {"meaning": "放入；裝得下"},
+    "カード": {"meaning": "卡片"},
+    "とても": {"meaning": "非常"},
+    "便利": {"meaning": "方便"}
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "が": "這裡作為逆接助詞，表示「雖然…但…」的轉折語氣；也作主語標記（お金が）。",
+    "です": "禮貌斷定助動詞，接在名詞或形容詞後面表示「是」。",
+    "も": "「也」，表示同類追加，取代が/を，但と、で等助詞會保留。"
+  },
+  "translations": [
+    [{"text": "我的錢包是黑色的。", "word": "財布"}],
+    [{"text": "雖然有點小，但可以放很多錢。", "word": "小さい"}],
+    [{"text": "卡片也放得進去。", "word": "カード"}],
+    [{"text": "非常方便。", "word": "便利"}]
+  ],
+  "grammar_notes": [
+    {"sentence": 0, "pattern": "〜は〜です／〜ではありません", "note": "「是」的肯定/否定敘述句"},
+    {"sentence": 1, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"},
+    {"sentence": 1, "pattern": "〜が（主語標記）", "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"},
+    {"sentence": 2, "pattern": "〜も（也）", "note": "「也」，會取代が/を，但と、で等助詞保留"}
+  ]
+}

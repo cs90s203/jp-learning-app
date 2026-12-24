@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-22",
+  "level": "n5_lite",
+  "title": "わたしの時計",
+  "text": "わたしの時計は青いです。古いですが、大切です。数字が大きいです。とても便利です。色も好きです。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "時計",
+      "basic_form": "時計",
+      "reading": "とけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "青い",
+      "basic_form": "青い",
+      "reading": "あおい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "古い",
+      "basic_form": "古い",
+      "reading": "ふるい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "大切",
+      "basic_form": "大切",
+      "reading": "たいせつ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "数字",
+      "basic_form": "数字",
+      "reading": "すうじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きい",
+      "basic_form": "大きい",
+      "reading": "おおきい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "便利",
+      "basic_form": "便利",
+      "reading": "べんり",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "色",
+      "basic_form": "色",
+      "reading": "いろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "好き",
+      "basic_form": "好き",
+      "reading": "すき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "時計": {
+      "meaning": "手錶；鐘錶"
+    },
+    "青い": {
+      "meaning": "藍色的"
+    },
+    "古い": {
+      "meaning": "舊的；老舊的"
+    },
+    "大切": {
+      "meaning": "重要的；珍惜"
+    },
+    "数字": {
+      "meaning": "數字"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "便利": {
+      "meaning": "方便"
+    },
+    "色": {
+      "meaning": "顏色"
+    },
+    "好き": {
+      "meaning": "喜歡"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "が": "這裡作為逆接助詞，表示「雖然…但…」的轉折語氣。",
+    "も": "「也」，用於列舉或強調相同的事物。",
+    "です": "禮貌斷定助動詞，接在名詞或形容詞後面表示「是」。"
+  },
+  "translations": [
+    [
+      {
+        "text": "我的手錶是藍色的。",
+        "word": "時計"
+      }
+    ],
+    [
+      {
+        "text": "雖然很舊，但很重要。",
+        "word": "大切"
+      }
+    ],
+    [
+      {
+        "text": "數字很大。",
+        "word": "数字"
+      }
+    ],
+    [
+      {
+        "text": "非常方便。",
+        "word": "便利"
+      }
+    ],
+    [
+      {
+        "text": "我也喜歡這個顏色。",
+        "word": "色"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜は〜です／〜ではありません",
+      "note": "「是」的肯定/否定敘述句"
+    },
+    {
+      "sentence": 0,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    },
+    {
+      "sentence": 1,
+      "pattern": "な形容詞（現在/否定/過去/過去否定）",
+      "note": "な形容詞加です的四段變化"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜も（也）",
+      "note": "「也」，會取代が/を，但と、で等助詞保留"
+    }
+  ]
+}

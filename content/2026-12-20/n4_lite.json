@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-20",
+  "level": "n4_lite",
+  "title": "はじめての木工体験",
+  "text": "先月、はじめて木工の体験教室に行ってきた。先生が木を切る道具の使い方を丁寧に教えてくれて、思ったより簡単だった。自分で小さい椅子を作ってみたけど、角を丸くするのがちょっと難しくて、何度もやり直した。最後に自分だけの椅子ができて、すごく嬉しかった。",
+  "tokens": [
+    {
+      "surface_form": "先月",
+      "basic_form": "先月",
+      "reading": "せんげつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "はじめて",
+      "basic_form": "はじめて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "木工",
+      "basic_form": "木工",
+      "reading": "もっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "体験教室",
+      "basic_form": "体験教室",
+      "reading": "たいけんきょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行ってきた",
+      "basic_form": "行く",
+      "reading": "いってきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "木",
+      "basic_form": "木",
+      "reading": "き",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "切る",
+      "basic_form": "切る",
+      "reading": "きる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "道具",
+      "basic_form": "道具",
+      "reading": "どうぐ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使い方",
+      "basic_form": "使い方",
+      "reading": "つかいかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "丁寧に",
+      "basic_form": "丁寧",
+      "reading": "ていねいに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "教えてくれて",
+      "basic_form": "教える",
+      "reading": "おしえてくれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "思った",
+      "basic_form": "思う",
+      "reading": "おもった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "簡単",
+      "basic_form": "簡単",
+      "reading": "かんたん",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だった",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "椅子",
+      "basic_form": "椅子",
+      "reading": "いす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作ってみた",
+      "basic_form": "作る",
+      "reading": "つくってみた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "けど",
+      "basic_form": "けど",
+      "reading": "けど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "角",
+      "basic_form": "角",
+      "reading": "かど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "丸く",
+      "basic_form": "丸い",
+      "reading": "まるく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ちょっと",
+      "basic_form": "ちょっと",
+      "reading": "ちょっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "難しくて",
+      "basic_form": "難しい",
+      "reading": "むずかしくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "何度",
+      "basic_form": "何度",
+      "reading": "なんど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "やり直した",
+      "basic_form": "やり直す",
+      "reading": "やりなおした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最後",
+      "basic_form": "最後",
+      "reading": "さいご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "椅子",
+      "basic_form": "椅子",
+      "reading": "いす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できて",
+      "basic_form": "できる",
+      "reading": "できて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すごく",
+      "basic_form": "すごい",
+      "reading": "すごく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "嬉しかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先月": {
+      "meaning": "上個月"
+    },
+    "はじめて": {
+      "meaning": "第一次"
+    },
+    "木工": {
+      "meaning": "木工"
+    },
+    "体験教室": {
+      "meaning": "體驗教室"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "木": {
+      "meaning": "樹、木頭"
+    },
+    "切る": {
+      "meaning": "切、鋸"
+    },
+    "道具": {
+      "meaning": "工具"
+    },
+    "使い方": {
+      "meaning": "使用方法"
+    },
+    "丁寧": {
+      "meaning": "細心、仔細"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "椅子": {
+      "meaning": "椅子"
+    },
+    "作る": {
+      "meaning": "製作"
+    },
+    "角": {
+      "meaning": "角、稜角"
+    },
+    "丸い": {
+      "meaning": "圓的"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "ちょっと": {
+      "meaning": "有點、稍微"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "何度": {
+      "meaning": "好幾次"
+    },
+    "やり直す": {
+      "meaning": "重新做"
+    },
+    "最後": {
+      "meaning": "最後"
+    },
+    "できる": {
+      "meaning": "完成、做出來"
+    },
+    "すごい": {
+      "meaning": "厲害、非常"
+    },
+    "嬉しい": {
+      "meaning": "開心的"
+    }
+  },
+  "particles": {
+    "の": "所屬或修飾關係，「的」",
+    "に": "表示對象、時間或到達點",
+    "が": "標示句子的主語",
+    "を": "標示動作的對象",
+    "より": "比較基準，「比〜」",
+    "で": "表示場所、方法或狀態",
+    "けど": "口語的轉折語氣，「但是」",
+    "も": "「也」",
+    "だけ": "「只」，限定範圍"
+  },
+  "translations": [
+    [
+      {
+        "text": "上個月，我第一次去了木工體驗教室。",
+        "word": "木工"
+      }
+    ],
+    [
+      {
+        "text": "老師仔細教我怎麼使用鋸木頭的工具，比我想像中簡單。",
+        "word": "教える"
+      }
+    ],
+    [
+      {
+        "text": "我自己也試著做了張小椅子，但把稜角磨圓有點困難，重做了好幾次。",
+        "word": "難しい"
+      }
+    ],
+    [
+      {
+        "text": "最後完成了專屬於自己的椅子，真的很開心。",
+        "word": "できる"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜てあげる／〜てくれる／〜てもらう",
+      "note": "授受表現（幫忙的方向性）"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜てみる",
+      "note": "嘗試做某事"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-20",
+  "level": "n5_lite",
+  "title": "わたしのかさ",
+  "text": "わたしのかさは青です。先月、父と買いました。すこし大きいです。雨の日はいつも使います。色がとても好きです。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かさ",
+      "basic_form": "かさ",
+      "reading": "かさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "青",
+      "basic_form": "青",
+      "reading": "あお",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先月",
+      "basic_form": "先月",
+      "reading": "せんげつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "父",
+      "basic_form": "父",
+      "reading": "ちち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買いました",
+      "basic_form": "買う",
+      "reading": "かいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "すこし",
+      "basic_form": "すこし",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "大きい",
+      "basic_form": "大きい",
+      "reading": "おおきい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "雨",
+      "basic_form": "雨",
+      "reading": "あめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "日",
+      "basic_form": "日",
+      "reading": "ひ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いつも",
+      "basic_form": "いつも",
+      "reading": "いつも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "使います",
+      "basic_form": "使う",
+      "reading": "つかいます",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "色",
+      "basic_form": "色",
+      "reading": "いろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "好き",
+      "basic_form": "好き",
+      "reading": "すき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "かさ": {
+      "meaning": "傘"
+    },
+    "青": {
+      "meaning": "藍色"
+    },
+    "先月": {
+      "meaning": "上個月"
+    },
+    "父": {
+      "meaning": "爸爸"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "すこし": {
+      "meaning": "稍微、一點"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "雨": {
+      "meaning": "雨"
+    },
+    "日": {
+      "meaning": "天、日子"
+    },
+    "いつも": {
+      "meaning": "總是"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "色": {
+      "meaning": "顏色"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "好き": {
+      "meaning": "喜歡"
+    }
+  },
+  "particles": {
+    "の": "所屬或修飾關係，「的」",
+    "は": "標示句子的主題",
+    "と": "「和」，或表示引用內容",
+    "が": "標示句子的主語"
+  },
+  "translations": [
+    [
+      {
+        "text": "我的傘是藍色的。",
+        "word": "かさ"
+      }
+    ],
+    [
+      {
+        "text": "上個月和爸爸一起買的。",
+        "word": "父"
+      }
+    ],
+    [
+      {
+        "text": "有點大。",
+        "word": "大きい"
+      }
+    ],
+    [
+      {
+        "text": "下雨天總是用它。",
+        "word": "使う"
+      }
+    ],
+    [
+      {
+        "text": "我非常喜歡這個顏色。",
+        "word": "好き"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜は〜です／〜ではありません",
+      "note": "「是」的肯定/否定敘述句"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜と（並列/一起）",
+      "note": "連接名詞表示「和」，或表示「跟誰一起」"
+    },
+    {
+      "sentence": 2,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜が（主語標記）",
+      "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+    }
+  ]
+}

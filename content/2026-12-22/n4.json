@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-22",
+  "level": "n4",
+  "title": "母とのクリスマスツリー飾り",
+  "text": "きのうの夜、母と一緒にクリスマスツリーを飾った。オーナメントをかけたり、ライトを巻いたりして、二人で盛り上がった。小さい星の飾りが多かったので、全部つけるのに一時間もかかった。てっぺんの星は高くて手が届かなかったけど、椅子を使ってやっと飾ることができた。できあがったツリーを見て、母はとても満足そうだった。",
+  "tokens": [
+    {
+      "surface_form": "きのう",
+      "basic_form": "昨日",
+      "reading": "きのう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "夜",
+      "basic_form": "夜",
+      "reading": "よる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "母",
+      "basic_form": "母",
+      "reading": "はは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一緒",
+      "basic_form": "一緒",
+      "reading": "いっしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "クリスマスツリー",
+      "basic_form": "クリスマスツリー",
+      "reading": "くりすますつりー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "飾った",
+      "basic_form": "飾る",
+      "reading": "かざった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "オーナメント",
+      "basic_form": "オーナメント",
+      "reading": "おーなめんと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かけたり",
+      "basic_form": "掛ける",
+      "reading": "かけたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ライト",
+      "basic_form": "ライト",
+      "reading": "らいと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "巻いたり",
+      "basic_form": "巻く",
+      "reading": "まいたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "して",
+      "basic_form": "する",
+      "reading": "して",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "二人",
+      "basic_form": "二人",
+      "reading": "ふたり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "盛り上がった",
+      "basic_form": "盛り上がる",
+      "reading": "もりあがった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小さい",
+      "basic_form": "小さい",
+      "reading": "ちいさい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "星",
+      "basic_form": "星",
+      "reading": "ほし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "飾り",
+      "basic_form": "飾り",
+      "reading": "かざり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多かった",
+      "basic_form": "多い",
+      "reading": "おおかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "全部",
+      "basic_form": "全部",
+      "reading": "ぜんぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "つける",
+      "basic_form": "付ける",
+      "reading": "つける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一時間",
+      "basic_form": "一時間",
+      "reading": "いちじかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かかった",
+      "basic_form": "かかる",
+      "reading": "かかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "てっぺん",
+      "basic_form": "てっぺん",
+      "reading": "てっぺん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "星",
+      "basic_form": "星",
+      "reading": "ほし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "高くて",
+      "basic_form": "高い",
+      "reading": "たかくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "手",
+      "basic_form": "手",
+      "reading": "て",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "届かなかった",
+      "basic_form": "届く",
+      "reading": "とどかなかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "けど",
+      "basic_form": "けど",
+      "reading": "けど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "椅子",
+      "basic_form": "椅子",
+      "reading": "いす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "使って",
+      "basic_form": "使う",
+      "reading": "つかって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "やっと",
+      "basic_form": "やっと",
+      "reading": "やっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "飾る",
+      "basic_form": "飾る",
+      "reading": "かざる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "できあがった",
+      "basic_form": "できあがる",
+      "reading": "できあがった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ツリー",
+      "basic_form": "ツリー",
+      "reading": "つりー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見て",
+      "basic_form": "見る",
+      "reading": "みて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "母",
+      "basic_form": "母",
+      "reading": "はは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "満足そう",
+      "basic_form": "満足",
+      "reading": "まんぞくそう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "昨日": {
+      "meaning": "昨天（此處指「昨晚」）"
+    },
+    "夜": {
+      "meaning": "晚上"
+    },
+    "母": {
+      "meaning": "媽媽"
+    },
+    "一緒": {
+      "meaning": "一起"
+    },
+    "クリスマスツリー": {
+      "meaning": "聖誕樹"
+    },
+    "飾る": {
+      "meaning": "裝飾"
+    },
+    "オーナメント": {
+      "meaning": "裝飾品；吊飾"
+    },
+    "ライト": {
+      "meaning": "燈；燈飾"
+    },
+    "掛ける": {
+      "meaning": "掛上"
+    },
+    "巻く": {
+      "meaning": "纏繞；捲"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "二人": {
+      "meaning": "兩個人"
+    },
+    "盛り上がる": {
+      "meaning": "氣氛熱絡；興致高昂"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "星": {
+      "meaning": "星星"
+    },
+    "飾り": {
+      "meaning": "裝飾品"
+    },
+    "多い": {
+      "meaning": "多的"
+    },
+    "全部": {
+      "meaning": "全部"
+    },
+    "付ける": {
+      "meaning": "裝上；安裝"
+    },
+    "一時間": {
+      "meaning": "一小時"
+    },
+    "かかる": {
+      "meaning": "花費（時間）"
+    },
+    "てっぺん": {
+      "meaning": "頂端"
+    },
+    "高い": {
+      "meaning": "高的"
+    },
+    "手": {
+      "meaning": "手"
+    },
+    "届く": {
+      "meaning": "搆到；到達"
+    },
+    "椅子": {
+      "meaning": "椅子"
+    },
+    "使う": {
+      "meaning": "使用"
+    },
+    "やっと": {
+      "meaning": "終於"
+    },
+    "こと": {
+      "meaning": "事情（此處為形式名詞，把動詞變成名詞用法）"
+    },
+    "できる": {
+      "meaning": "能夠；可以"
+    },
+    "できあがる": {
+      "meaning": "完成"
+    },
+    "ツリー": {
+      "meaning": "樹（此處指聖誕樹）"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "満足": {
+      "meaning": "滿足"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "と": "並列助詞，「和、跟」，表示一起動作的對象。",
+    "に": "格助詞，表示時間、對象或目的。",
+    "を": "受格助詞，標示動作的對象。",
+    "で": "格助詞，這裡表示「以…身份/方式」。",
+    "が": "格助詞，標示句子的主語。",
+    "ので": "原因理由助詞，「因為…」，比から更委婉、書面。",
+    "けど": "逆接助詞，口語「雖然…但…」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "も": "「也、甚至」，這裡強調程度之高（花了「一小時之多」）。",
+    "だ": "普通體斷定助動詞，過去式為「だった」。"
+  },
+  "translations": [
+    [
+      {
+        "text": "昨晚和媽媽一起裝飾了聖誕樹。",
+        "word": "クリスマスツリー"
+      }
+    ],
+    [
+      {
+        "text": "掛吊飾、纏彩燈，兩個人玩得很盡興。",
+        "word": "オーナメント"
+      }
+    ],
+    [
+      {
+        "text": "因為小星星裝飾很多，全部裝上花了一個小時。",
+        "word": "多い"
+      }
+    ],
+    [
+      {
+        "text": "頂端的星星太高手搆不到，但用椅子終於掛上去了。",
+        "word": "届く"
+      }
+    ],
+    [
+      {
+        "text": "看到完成的聖誕樹，媽媽看起來非常滿足。",
+        "word": "満足"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "普通形（辞書形/ない形/た形/なかった形）",
+      "note": "常體，用於複句、思考/傳聞句型前接"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜たり〜たりする",
+      "note": "列舉動作，「或做〜或做〜」"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜ので（因為）",
+      "note": "客觀原因，比から更委婉/書面"
+    }
+  ]
+}
