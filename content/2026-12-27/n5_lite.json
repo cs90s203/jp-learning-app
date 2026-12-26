@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "level": "n5_lite",
+  "title": "わたしの手袋",
+  "text": "わたしの手袋です。茶色い手袋です。祖母がくれました。とても暖かいです。いつも大切に使います。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "手袋", "basic_form": "手袋", "reading": "てぶくろ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "茶色い", "basic_form": "茶色い", "reading": "ちゃいろい", "pos": "形容詞" },
+    { "surface_form": "手袋", "basic_form": "手袋", "reading": "てぶくろ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "祖母", "basic_form": "祖母", "reading": "そぼ", "pos": "名詞" },
+    { "surface_form": "が", "basic_form": "が", "reading": "が", "pos": "助詞" },
+    { "surface_form": "くれました", "basic_form": "くれる", "reading": "くれました", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "暖かい", "basic_form": "暖かい", "reading": "あたたかい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "いつも", "basic_form": "いつも", "reading": "いつも", "pos": "副詞" },
+    { "surface_form": "大切に", "basic_form": "大切", "reading": "たいせつに", "pos": "形容動詞" },
+    { "surface_form": "使います", "basic_form": "使う", "reading": "つかいます", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "手袋": { "meaning": "手套" },
+    "茶色い": { "meaning": "棕色的" },
+    "祖母": { "meaning": "祖母" },
+    "くれる": { "meaning": "（別人）給我" },
+    "とても": { "meaning": "非常" },
+    "暖かい": { "meaning": "溫暖的" },
+    "いつも": { "meaning": "總是" },
+    "大切": { "meaning": "珍惜、重要" },
+    "使う": { "meaning": "使用" }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "が": "標示句子的主語"
+  },
+  "translations": [
+    [ { "text": "這是我的手套。", "word": "手袋" } ],
+    [ { "text": "是茶色的手套。", "word": "茶色い" } ],
+    [ { "text": "是祖母給我的。", "word": "くれる" } ],
+    [ { "text": "非常溫暖。", "word": "暖かい" } ],
+    [ { "text": "我總是很珍惜地使用。", "word": "大切" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜の（所屬/修飾）", "note": "表示所屬關係，或名詞修飾名詞" },
+    { "sentence": 2, "pattern": "動詞ます形", "note": "禮貌體現在式，肯定/否定/過去/過去否定四段變化" },
+    { "sentence": 3, "pattern": "い形容詞（現在/否定/過去/過去否定）", "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった" }
+  ]
+}
