@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-29",
+  "level": "n5_lite",
+  "title": "わたしの傘",
+  "text": "わたしの傘は青いです。大きい傘です。とても丈夫です。傘の柄は木です。雨の日はこの傘を使います。",
+  "tokens": [
+    { "surface_form": "わたし", "basic_form": "わたし", "reading": "わたし", "pos": "代名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "傘", "basic_form": "傘", "reading": "かさ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "青い", "basic_form": "青い", "reading": "あおい", "pos": "形容詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "大きい", "basic_form": "大きい", "reading": "おおきい", "pos": "形容詞" },
+    { "surface_form": "傘", "basic_form": "傘", "reading": "かさ", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "とても", "basic_form": "とても", "reading": "とても", "pos": "副詞" },
+    { "surface_form": "丈夫", "basic_form": "丈夫", "reading": "じょうぶ", "pos": "形容動詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "傘", "basic_form": "傘", "reading": "かさ", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "柄", "basic_form": "柄", "reading": "え", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "木", "basic_form": "木", "reading": "き", "pos": "名詞" },
+    { "surface_form": "です", "basic_form": "です", "reading": "です", "pos": "助動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" },
+    { "surface_form": "雨", "basic_form": "雨", "reading": "あめ", "pos": "名詞" },
+    { "surface_form": "の", "basic_form": "の", "reading": "の", "pos": "助詞" },
+    { "surface_form": "日", "basic_form": "日", "reading": "ひ", "pos": "名詞" },
+    { "surface_form": "は", "basic_form": "は", "reading": "は", "pos": "助詞" },
+    { "surface_form": "この", "basic_form": "この", "reading": "この", "pos": "連体詞" },
+    { "surface_form": "傘", "basic_form": "傘", "reading": "かさ", "pos": "名詞" },
+    { "surface_form": "を", "basic_form": "を", "reading": "を", "pos": "助詞" },
+    { "surface_form": "使います", "basic_form": "使う", "reading": "つかいます", "pos": "動詞" },
+    { "surface_form": "。", "basic_form": "。", "reading": "。", "pos": "記号" }
+  ],
+  "vocab": {
+    "わたし": { "meaning": "我" },
+    "傘": { "meaning": "雨傘" },
+    "青い": { "meaning": "藍色的" },
+    "大きい": { "meaning": "大的" },
+    "とても": { "meaning": "非常" },
+    "丈夫": { "meaning": "堅固、耐用" },
+    "柄": { "meaning": "柄（傘柄）" },
+    "木": { "meaning": "木頭" },
+    "雨": { "meaning": "雨" },
+    "日": { "meaning": "日子、天" },
+    "この": { "meaning": "這個" },
+    "使う": { "meaning": "使用" }
+  },
+  "particles": {
+    "は": "主題助詞，標示句子的主題",
+    "の": "表示所屬關係，或名詞修飾名詞，「的」",
+    "を": "標示動作的對象",
+    "です": "禮貌斷定助動詞，「是」"
+  },
+  "translations": [
+    [ { "text": "我的傘是藍色的。", "word": "傘" } ],
+    [ { "text": "是一把大傘。", "word": "大きい" } ],
+    [ { "text": "非常堅固耐用。", "word": "丈夫" } ],
+    [ { "text": "傘的握柄是木頭做的。", "word": "柄" } ],
+    [ { "text": "下雨天我會用這把傘。", "word": "使う" } ]
+  ],
+  "grammar_notes": [
+    { "sentence": 0, "pattern": "〜は〜です", "note": "「是」的肯定/否定敘述句" },
+    { "sentence": 0, "pattern": "〜の（所屬/修飾）", "note": "表示所屬關係，或名詞修飾名詞" },
+    { "sentence": 2, "pattern": "な形容詞（現在/否定/過去/過去否定）", "note": "な形容詞加です的四段變化" },
+    { "sentence": 4, "pattern": "〜を（受詞標記）", "note": "標示動作的對象" }
+  ]
+}
