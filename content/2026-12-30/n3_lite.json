@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-30",
+  "level": "n3_lite",
+  "title": "スキーを始めてみた",
+  "text": "今年の冬、友人に誘われてスキーを始めてみた。最初はまったく滑れず、何度も転んでしまったが、インストラクターのおかげで少しずつコツをつかんでいった。三日目にはゆるやかな斜面なら自分の力で滑れるようになり、達成感を味わうことができた。寒さは厳しいが、雪山の景色は本当に美しく、また滑りに行きたいと思っている。来年はもっと上手になりたい。",
+  "tokens": [
+    {
+      "surface_form": "今年",
+      "basic_form": "今年",
+      "reading": "ことし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "冬",
+      "basic_form": "冬",
+      "reading": "ふゆ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友人",
+      "basic_form": "友人",
+      "reading": "ゆうじん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "誘われて",
+      "basic_form": "誘う",
+      "reading": "さそわれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "スキー",
+      "basic_form": "スキー",
+      "reading": "スキー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "始めて",
+      "basic_form": "始める",
+      "reading": "はじめて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みた",
+      "basic_form": "みる",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "まったく",
+      "basic_form": "まったく",
+      "reading": "まったく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "滑れず",
+      "basic_form": "滑る",
+      "reading": "すべれず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "何度も",
+      "basic_form": "何度も",
+      "reading": "なんども",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "転んで",
+      "basic_form": "転ぶ",
+      "reading": "ころんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "しまった",
+      "basic_form": "しまう",
+      "reading": "しまった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "インストラクター",
+      "basic_form": "インストラクター",
+      "reading": "インストラクター",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "おかげ",
+      "basic_form": "おかげ",
+      "reading": "おかげ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少しずつ",
+      "basic_form": "少しずつ",
+      "reading": "すこしずつ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "コツ",
+      "basic_form": "コツ",
+      "reading": "コツ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "つかんで",
+      "basic_form": "つかむ",
+      "reading": "つかんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いった",
+      "basic_form": "行く",
+      "reading": "いった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "三日目",
+      "basic_form": "三日目",
+      "reading": "みっかめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ゆるやかな",
+      "basic_form": "ゆるやか",
+      "reading": "ゆるやかな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "斜面",
+      "basic_form": "斜面",
+      "reading": "しゃめん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "なら",
+      "basic_form": "なら",
+      "reading": "なら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "力",
+      "basic_form": "力",
+      "reading": "ちから",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "滑れる",
+      "basic_form": "滑る",
+      "reading": "すべれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なり",
+      "basic_form": "なる",
+      "reading": "なり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "達成感",
+      "basic_form": "達成感",
+      "reading": "たっせいかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "味わう",
+      "basic_form": "味わう",
+      "reading": "あじわう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "寒さ",
+      "basic_form": "寒さ",
+      "reading": "さむさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "厳しい",
+      "basic_form": "厳しい",
+      "reading": "きびしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "雪山",
+      "basic_form": "雪山",
+      "reading": "ゆきやま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "景色",
+      "basic_form": "景色",
+      "reading": "けしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "本当に",
+      "basic_form": "本当に",
+      "reading": "ほんとうに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "美しく",
+      "basic_form": "美しい",
+      "reading": "うつくしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "また",
+      "basic_form": "また",
+      "reading": "また",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "滑り",
+      "basic_form": "滑り",
+      "reading": "すべり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行きたい",
+      "basic_form": "行く",
+      "reading": "いきたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思っている",
+      "basic_form": "思う",
+      "reading": "おもっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来年",
+      "basic_form": "来年",
+      "reading": "らいねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "もっと",
+      "basic_form": "もっと",
+      "reading": "もっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "上手",
+      "basic_form": "上手",
+      "reading": "じょうず",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "だ",
+      "reading": "に",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "なりたい",
+      "basic_form": "なる",
+      "reading": "なりたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今年": {
+      "meaning": "今年"
+    },
+    "冬": {
+      "meaning": "冬天"
+    },
+    "友人": {
+      "meaning": "朋友"
+    },
+    "誘う": {
+      "meaning": "邀請"
+    },
+    "スキー": {
+      "meaning": "滑雪"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "みる": {
+      "meaning": "嘗試（〜てみる）"
+    },
+    "最初": {
+      "meaning": "最初、一開始"
+    },
+    "まったく": {
+      "meaning": "完全（不）"
+    },
+    "滑る": {
+      "meaning": "滑"
+    },
+    "何度も": {
+      "meaning": "好幾次"
+    },
+    "転ぶ": {
+      "meaning": "跌倒"
+    },
+    "しまう": {
+      "meaning": "表示遺憾或徹底完成的語氣"
+    },
+    "インストラクター": {
+      "meaning": "教練"
+    },
+    "おかげ": {
+      "meaning": "託福、多虧"
+    },
+    "少しずつ": {
+      "meaning": "一點一點地"
+    },
+    "コツ": {
+      "meaning": "訣竅"
+    },
+    "つかむ": {
+      "meaning": "掌握、抓住"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "三日目": {
+      "meaning": "第三天"
+    },
+    "ゆるやか": {
+      "meaning": "平緩、緩和"
+    },
+    "斜面": {
+      "meaning": "斜坡"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "力": {
+      "meaning": "力量"
+    },
+    "よう": {
+      "meaning": "（形式名詞，用於〜ようになる）"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "達成感": {
+      "meaning": "成就感"
+    },
+    "味わう": {
+      "meaning": "品嚐、體會"
+    },
+    "こと": {
+      "meaning": "事情（用於句型）"
+    },
+    "できる": {
+      "meaning": "能夠、可以"
+    },
+    "寒さ": {
+      "meaning": "寒冷"
+    },
+    "厳しい": {
+      "meaning": "嚴酷、嚴峻"
+    },
+    "雪山": {
+      "meaning": "雪山"
+    },
+    "景色": {
+      "meaning": "景色"
+    },
+    "本当に": {
+      "meaning": "真的"
+    },
+    "美しい": {
+      "meaning": "美麗的"
+    },
+    "また": {
+      "meaning": "又、再"
+    },
+    "滑り": {
+      "meaning": "滑（名詞形）"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "来年": {
+      "meaning": "明年"
+    },
+    "もっと": {
+      "meaning": "更加"
+    },
+    "上手": {
+      "meaning": "擅長、厲害"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "に": "表示對象、到達點或時間",
+    "を": "標示動作的對象",
+    "は": "主題助詞，標示句子的主題",
+    "が": "標示主語，或逆接用法「〜が、〜」",
+    "で": "表示原因（〜のおかげで）、方法或場所",
+    "なら": "針對對方所說的話題提出假設條件",
+    "と": "表示引用內容",
+    "だ": "斷定助動詞「に」形，常見於な形容詞／名詞＋に＋なる的句型"
+  },
+  "translations": [
+    [
+      {
+        "text": "今年冬天，我被朋友邀約，嘗試開始學滑雪。",
+        "word": "スキー"
+      }
+    ],
+    [
+      {
+        "text": "一開始完全不會滑，摔倒了好幾次，不過多虧教練指導，我漸漸抓到了訣竅。",
+        "word": "おかげ"
+      }
+    ],
+    [
+      {
+        "text": "到了第三天，只要是平緩的斜坡，我就能憑自己的力量滑下去了，也體會到了成就感。",
+        "word": "達成感"
+      }
+    ],
+    [
+      {
+        "text": "雖然天氣很冷，但雪山的景色真的很美，我還想再去滑一次。",
+        "word": "美しい"
+      }
+    ],
+    [
+      {
+        "text": "明年我想變得更厲害。",
+        "word": "上手"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜おかげで／〜せいで",
+      "note": "「多虧〜」／「都怪〜」，正負面歸因"
+    }
+  ]
+}

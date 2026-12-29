@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-30",
+  "level": "n5",
+  "title": "本屋で本を買った",
+  "text": "きのう、仕事の帰りに本屋で本を買いました。小説の本です。表紙がきれいで、気に入りました。家でさっそく読みました。とても面白かったです。友達にも勧めたいと思います。来週も新しい本を買うつもりです。",
+  "tokens": [
+    {
+      "surface_form": "きのう",
+      "basic_form": "きのう",
+      "reading": "きのう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "仕事",
+      "basic_form": "仕事",
+      "reading": "しごと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰り",
+      "basic_form": "帰り",
+      "reading": "かえり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "本屋",
+      "basic_form": "本屋",
+      "reading": "ほんや",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買いました",
+      "basic_form": "買う",
+      "reading": "かいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小説",
+      "basic_form": "小説",
+      "reading": "しょうせつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "表紙",
+      "basic_form": "表紙",
+      "reading": "ひょうし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きれいで",
+      "basic_form": "きれい",
+      "reading": "きれいで",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "気に入りました",
+      "basic_form": "気に入る",
+      "reading": "きにいりました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家",
+      "basic_form": "家",
+      "reading": "いえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "さっそく",
+      "basic_form": "さっそく",
+      "reading": "さっそく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "読みました",
+      "basic_form": "読む",
+      "reading": "よみました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "面白かった",
+      "basic_form": "面白い",
+      "reading": "おもしろかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "勧めたい",
+      "basic_form": "勧める",
+      "reading": "すすめたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思います",
+      "basic_form": "思う",
+      "reading": "おもいます",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来週",
+      "basic_form": "来週",
+      "reading": "らいしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "新しい",
+      "basic_form": "新しい",
+      "reading": "あたらしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買う",
+      "basic_form": "買う",
+      "reading": "かう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "つもり",
+      "basic_form": "つもり",
+      "reading": "つもり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "きのう": {
+      "meaning": "昨天"
+    },
+    "仕事": {
+      "meaning": "工作"
+    },
+    "帰り": {
+      "meaning": "回家、回程"
+    },
+    "本屋": {
+      "meaning": "書店"
+    },
+    "本": {
+      "meaning": "書"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "小説": {
+      "meaning": "小說"
+    },
+    "表紙": {
+      "meaning": "封面"
+    },
+    "きれい": {
+      "meaning": "漂亮、乾淨"
+    },
+    "気に入る": {
+      "meaning": "中意、喜歡上"
+    },
+    "家": {
+      "meaning": "家"
+    },
+    "さっそく": {
+      "meaning": "立刻、馬上"
+    },
+    "読む": {
+      "meaning": "讀"
+    },
+    "面白い": {
+      "meaning": "有趣的"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "勧める": {
+      "meaning": "推薦"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "来週": {
+      "meaning": "下週"
+    },
+    "新しい": {
+      "meaning": "新的"
+    },
+    "つもり": {
+      "meaning": "打算"
+    }
+  },
+  "particles": {
+    "で": "表示動作發生的場所，或使用的方法/工具",
+    "を": "標示動作的對象",
+    "が": "標示句子的主語，或新資訊/焦點",
+    "の": "表示所屬關係，或名詞修飾名詞，「的」",
+    "に": "表示時間點、動作對象、或到達的地點",
+    "です": "禮貌斷定助動詞，「是」",
+    "も": "「也」，用於並列或追加",
+    "と": "表示引用的內容，相當於中文的「說」，或連接名詞表示「和」"
+  },
+  "translations": [
+    [
+      {
+        "text": "昨天，我下班回家路上在書店買了書。",
+        "word": "本屋"
+      }
+    ],
+    [
+      {
+        "text": "是一本小說。",
+        "word": "小説"
+      }
+    ],
+    [
+      {
+        "text": "封面很漂亮，我很喜歡。",
+        "word": "きれい"
+      }
+    ],
+    [
+      {
+        "text": "回家後馬上就讀了。",
+        "word": "さっそく"
+      }
+    ],
+    [
+      {
+        "text": "非常有趣。",
+        "word": "面白い"
+      }
+    ],
+    [
+      {
+        "text": "我也想推薦給朋友。",
+        "word": "勧める"
+      }
+    ],
+    [
+      {
+        "text": "下週我也打算買新書。",
+        "word": "つもり"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "動詞ます形",
+      "note": "禮貌體現在式，肯定/否定/過去/過去否定四段變化"
+    },
+    {
+      "sentence": 0,
+      "pattern": "〜を（受詞標記）",
+      "note": "標示動作的對象"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜くて／〜で（形容詞て形）",
+      "note": "連接兩個形容詞子句，表示並列或原因"
+    },
+    {
+      "sentence": 4,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    }
+  ]
+}

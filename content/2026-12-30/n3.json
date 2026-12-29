@@ -1,0 +1,899 @@
+{
+  "date": "2026-12-30",
+  "level": "n3",
+  "title": "着付けを習い始めた理由",
+  "text": "わたしが着付けを習い始めたのは、祖母の着物をいつか自分で着てみたいと思ったからだ。母に「せっかくの着物がたんすで眠ったままではもったいない」と言われたこともきっかけだった。最初は帯の結び方が複雑で覚えるのに苦労したが、通ううちに自然に身についてきた。着付けを通じて、日本の伝統文化への関心も深まったように思う。これからも練習を続けて、いつか着付けの先生として着物の魅力を伝えたいと考えている。着物を着るたびに、背筋が伸びるような気持ちになる。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着付け",
+      "basic_form": "着付け",
+      "reading": "きつけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "習い始めた",
+      "basic_form": "習い始める",
+      "reading": "ならいはじめた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "祖母",
+      "basic_form": "祖母",
+      "reading": "そぼ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着物",
+      "basic_form": "着物",
+      "reading": "きもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いつか",
+      "basic_form": "いつか",
+      "reading": "いつか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着て",
+      "basic_form": "着る",
+      "reading": "きて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みたい",
+      "basic_form": "みる",
+      "reading": "みたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思った",
+      "basic_form": "思う",
+      "reading": "おもった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "母",
+      "basic_form": "母",
+      "reading": "はは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "せっかく",
+      "basic_form": "せっかく",
+      "reading": "せっかく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着物",
+      "basic_form": "着物",
+      "reading": "きもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "たんす",
+      "basic_form": "たんす",
+      "reading": "たんす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "眠った",
+      "basic_form": "眠る",
+      "reading": "ねむった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "まま",
+      "basic_form": "まま",
+      "reading": "まま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "もったいない",
+      "basic_form": "もったいない",
+      "reading": "もったいない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言われた",
+      "basic_form": "言う",
+      "reading": "いわれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帯",
+      "basic_form": "帯",
+      "reading": "おび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "結び方",
+      "basic_form": "結び方",
+      "reading": "むすびかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "複雑で",
+      "basic_form": "複雑",
+      "reading": "ふくざつで",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "覚える",
+      "basic_form": "覚える",
+      "reading": "おぼえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "のに",
+      "basic_form": "のに",
+      "reading": "のに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "苦労した",
+      "basic_form": "苦労する",
+      "reading": "くろうした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "通う",
+      "basic_form": "通う",
+      "reading": "かよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自然に",
+      "basic_form": "自然に",
+      "reading": "しぜんに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "身について",
+      "basic_form": "身につく",
+      "reading": "みについて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "きた",
+      "basic_form": "来る",
+      "reading": "きた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "着付け",
+      "basic_form": "着付け",
+      "reading": "きつけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "通じて",
+      "basic_form": "通じる",
+      "reading": "つうじて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "日本",
+      "basic_form": "日本",
+      "reading": "にほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伝統文化",
+      "basic_form": "伝統文化",
+      "reading": "でんとうぶんか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "関心",
+      "basic_form": "関心",
+      "reading": "かんしん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "深まった",
+      "basic_form": "深まる",
+      "reading": "ふかまった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思う",
+      "basic_form": "思う",
+      "reading": "おもう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "これから",
+      "basic_form": "これから",
+      "reading": "これから",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "練習",
+      "basic_form": "練習",
+      "reading": "れんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "続けて",
+      "basic_form": "続ける",
+      "reading": "つづけて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いつか",
+      "basic_form": "いつか",
+      "reading": "いつか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "着付け",
+      "basic_form": "着付け",
+      "reading": "きつけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "として",
+      "basic_form": "として",
+      "reading": "として",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着物",
+      "basic_form": "着物",
+      "reading": "きもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "魅力",
+      "basic_form": "魅力",
+      "reading": "みりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伝えたい",
+      "basic_form": "伝える",
+      "reading": "つたえたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "考えている",
+      "basic_form": "考える",
+      "reading": "かんがえている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "着物",
+      "basic_form": "着物",
+      "reading": "きもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着る",
+      "basic_form": "着る",
+      "reading": "きる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "たび",
+      "basic_form": "たび",
+      "reading": "たび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背筋",
+      "basic_form": "背筋",
+      "reading": "せすじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伸びる",
+      "basic_form": "伸びる",
+      "reading": "のびる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "だ",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "気持ち",
+      "basic_form": "気持ち",
+      "reading": "きもち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なる",
+      "basic_form": "なる",
+      "reading": "なる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "着付け": {
+      "meaning": "和服著裝"
+    },
+    "習い始める": {
+      "meaning": "開始學習"
+    },
+    "祖母": {
+      "meaning": "祖母"
+    },
+    "着物": {
+      "meaning": "和服"
+    },
+    "いつか": {
+      "meaning": "總有一天"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "着る": {
+      "meaning": "穿"
+    },
+    "みる": {
+      "meaning": "嘗試（〜てみる）"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "母": {
+      "meaning": "母親"
+    },
+    "せっかく": {
+      "meaning": "難得"
+    },
+    "たんす": {
+      "meaning": "衣櫃"
+    },
+    "眠る": {
+      "meaning": "沉睡"
+    },
+    "まま": {
+      "meaning": "保持原樣（〜のまま）"
+    },
+    "もったいない": {
+      "meaning": "可惜、浪費"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "こと": {
+      "meaning": "事情（用於句型）"
+    },
+    "きっかけ": {
+      "meaning": "契機"
+    },
+    "だ": {
+      "meaning": "斷定助動詞「是」"
+    },
+    "最初": {
+      "meaning": "最初、一開始"
+    },
+    "帯": {
+      "meaning": "（和服的）腰帶"
+    },
+    "結び方": {
+      "meaning": "綁法"
+    },
+    "複雑": {
+      "meaning": "複雜"
+    },
+    "覚える": {
+      "meaning": "記住、學會"
+    },
+    "苦労する": {
+      "meaning": "辛苦、費心"
+    },
+    "通う": {
+      "meaning": "往返、固定前往"
+    },
+    "うち": {
+      "meaning": "之內（〜うちに）"
+    },
+    "自然に": {
+      "meaning": "自然地"
+    },
+    "身につく": {
+      "meaning": "掌握、學會"
+    },
+    "来る": {
+      "meaning": "來"
+    },
+    "通じる": {
+      "meaning": "透過"
+    },
+    "日本": {
+      "meaning": "日本"
+    },
+    "伝統文化": {
+      "meaning": "傳統文化"
+    },
+    "関心": {
+      "meaning": "關心、興趣"
+    },
+    "深まる": {
+      "meaning": "加深"
+    },
+    "よう": {
+      "meaning": "（形式名詞，用於〜ように思う）"
+    },
+    "これから": {
+      "meaning": "從今以後"
+    },
+    "練習": {
+      "meaning": "絼習"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "魅力": {
+      "meaning": "魅力"
+    },
+    "伝える": {
+      "meaning": "傳達"
+    },
+    "考える": {
+      "meaning": "考慮、思考"
+    },
+    "たび": {
+      "meaning": "每次（〜たびに）"
+    },
+    "背筋": {
+      "meaning": "背脊"
+    },
+    "伸びる": {
+      "meaning": "伸展、挺直"
+    },
+    "気持ち": {
+      "meaning": "心情、感覺"
+    },
+    "なる": {
+      "meaning": "變成、成為"
+    }
+  },
+  "particles": {
+    "が": "標示主語",
+    "を": "標示動作的對象",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題助詞，標示句子的主題",
+    "に": "表示對象、到達點",
+    "へ": "表示方向",
+    "で": "表示場所或狀態",
+    "と": "表示引用內容",
+    "から": "表示原因，「因為〜」",
+    "のに": "表示用途，「為了〜（而耗費）」",
+    "も": "「也」",
+    "として": "「作為〜」的身分/立場"
+  },
+  "translations": [
+    [
+      {
+        "text": "我會開始學習和服著裝，是因為想著總有一天要親手穿上祖母的和服。",
+        "word": "着付け"
+      }
+    ],
+    [
+      {
+        "text": "母親對我說「難得的和服一直沉睡在衣櫃裡太可惜了」，這也是一個契機。",
+        "word": "もったいない"
+      }
+    ],
+    [
+      {
+        "text": "一開始腰帶的綁法很複雜，學起來很辛苦，但通著通著自然而然就學會了。",
+        "word": "苦労する"
+      }
+    ],
+    [
+      {
+        "text": "透過學習和服著裝，我覺得自己對日本傳統文化的關心也加深了。",
+        "word": "関心"
+      }
+    ],
+    [
+      {
+        "text": "從今以後我也想繼續練習，希望有一天能以和服著裝老師的身分，把和服的魅力傳達給別人。",
+        "word": "として"
+      }
+    ],
+    [
+      {
+        "text": "每次穿上和服，就會有種挺直背脊的心情。",
+        "word": "たび"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 4,
+      "pattern": "〜として",
+      "note": "「作為〜」的身分/立場"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜たびに",
+      "note": "「每當〜就會…」，表示每次重複發生的狀況"
+    }
+  ]
+}
