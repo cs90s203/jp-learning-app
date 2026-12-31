@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-23",
+  "level": "n3_lite",
+  "title": "卓球を始めてみた",
+  "text": "先月から卓球を始めてみた。友人に誘われて体験に行ったら、思ったより楽しくて、そのまま教室に申し込んだ。最初はラケットの握り方さえ分からなかったが、コーチに教えてもらいながら少しずつ慣れてきた。試合形式の練習では、最初のうちはミスをしがちだったが、練習を続けたら反射神経が良くなった気がする。来月には初めての試合に出る予定だ。",
+  "tokens": [
+    {
+      "surface_form": "先月",
+      "basic_form": "先月",
+      "reading": "せんげつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "卓球",
+      "basic_form": "卓球",
+      "reading": "たっきゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "始めて",
+      "basic_form": "始める",
+      "reading": "はじめて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "みた",
+      "basic_form": "みる",
+      "reading": "みた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友人",
+      "basic_form": "友人",
+      "reading": "ゆうじん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "誘われて",
+      "basic_form": "誘う",
+      "reading": "さそわれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "体験",
+      "basic_form": "体験",
+      "reading": "たいけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行ったら",
+      "basic_form": "行く",
+      "reading": "いったら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "思った",
+      "basic_form": "思う",
+      "reading": "おもった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しくて",
+      "basic_form": "楽しい",
+      "reading": "たのしくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "そのまま",
+      "basic_form": "そのまま",
+      "reading": "そのまま",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "教室",
+      "basic_form": "教室",
+      "reading": "きょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "申し込んだ",
+      "basic_form": "申し込む",
+      "reading": "もうしこんだ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ラケット",
+      "basic_form": "ラケット",
+      "reading": "らけっと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "握り方",
+      "basic_form": "握り方",
+      "reading": "にぎりかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さえ",
+      "basic_form": "さえ",
+      "reading": "さえ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "分からなかった",
+      "basic_form": "分かる",
+      "reading": "わからなかった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "コーチ",
+      "basic_form": "コーチ",
+      "reading": "こーち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教えて",
+      "basic_form": "教える",
+      "reading": "おしえて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もらい",
+      "basic_form": "もらう",
+      "reading": "もらい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ながら",
+      "basic_form": "ながら",
+      "reading": "ながら",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少しずつ",
+      "basic_form": "少しずつ",
+      "reading": "すこしずつ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "慣れて",
+      "basic_form": "慣れる",
+      "reading": "なれて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "きた",
+      "basic_form": "くる",
+      "reading": "きた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "試合",
+      "basic_form": "試合",
+      "reading": "しあい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "形式",
+      "basic_form": "形式",
+      "reading": "けいしき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "練習",
+      "basic_form": "練習",
+      "reading": "れんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ミス",
+      "basic_form": "ミス",
+      "reading": "みす",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "し",
+      "basic_form": "する",
+      "reading": "し",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "がち",
+      "basic_form": "がち",
+      "reading": "がち",
+      "pos": "接尾辞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "だ",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "練習",
+      "basic_form": "練習",
+      "reading": "れんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "続けたら",
+      "basic_form": "続ける",
+      "reading": "つづけたら",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "反射神経",
+      "basic_form": "反射神経",
+      "reading": "はんしゃしんけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "良く",
+      "basic_form": "良い",
+      "reading": "よく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "気",
+      "basic_form": "気",
+      "reading": "き",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来月",
+      "basic_form": "来月",
+      "reading": "らいげつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "初めて",
+      "basic_form": "初めて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "試合",
+      "basic_form": "試合",
+      "reading": "しあい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "出る",
+      "basic_form": "出る",
+      "reading": "でる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "予定",
+      "basic_form": "予定",
+      "reading": "よてい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先月": {
+      "meaning": "上個月"
+    },
+    "卓球": {
+      "meaning": "桌球"
+    },
+    "始める": {
+      "meaning": "開始"
+    },
+    "みる": {
+      "meaning": "試著做…看看（補助動詞）"
+    },
+    "友人": {
+      "meaning": "朋友"
+    },
+    "誘う": {
+      "meaning": "邀請"
+    },
+    "体験": {
+      "meaning": "體驗"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "思う": {
+      "meaning": "覺得；認為"
+    },
+    "楽しい": {
+      "meaning": "開心的；有趣的"
+    },
+    "そのまま": {
+      "meaning": "就這樣；照原樣"
+    },
+    "教室": {
+      "meaning": "教室；班（此處指球類教室）"
+    },
+    "申し込む": {
+      "meaning": "報名"
+    },
+    "最初": {
+      "meaning": "一開始"
+    },
+    "ラケット": {
+      "meaning": "球拍"
+    },
+    "握り方": {
+      "meaning": "握法"
+    },
+    "分かる": {
+      "meaning": "懂；知道"
+    },
+    "コーチ": {
+      "meaning": "教練"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "もらう": {
+      "meaning": "請對方為自己做；得到"
+    },
+    "慣れる": {
+      "meaning": "習慣"
+    },
+    "少しずつ": {
+      "meaning": "一點一點地"
+    },
+    "くる": {
+      "meaning": "漸漸…起來（補助動詞）"
+    },
+    "試合": {
+      "meaning": "比賽"
+    },
+    "形式": {
+      "meaning": "形式"
+    },
+    "練習": {
+      "meaning": "練習"
+    },
+    "うち": {
+      "meaning": "…之中；這段期間"
+    },
+    "ミス": {
+      "meaning": "失誤；錯誤"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "がち": {
+      "meaning": "容易…、動不動就…的傾向"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "反射神経": {
+      "meaning": "反射神經"
+    },
+    "良い": {
+      "meaning": "好的"
+    },
+    "なる": {
+      "meaning": "變得"
+    },
+    "気": {
+      "meaning": "感覺"
+    },
+    "来月": {
+      "meaning": "下個月"
+    },
+    "初めて": {
+      "meaning": "第一次"
+    },
+    "出る": {
+      "meaning": "出場；參加"
+    },
+    "予定": {
+      "meaning": "預定"
+    }
+  },
+  "particles": {
+    "から": "起點助詞，「從…」。",
+    "を": "受格助詞，標示動作的對象。",
+    "に": "格助詞，表示時間、對象或到達點。",
+    "より": "比較助詞，「比…」。",
+    "さえ": "「連…都」，表示極端的例子。",
+    "が": "格助詞，標示句子的主語。",
+    "ながら": "「一邊〜一邊〜」，表示兩個動作同時進行。",
+    "の": "所有格助詞，表示所屬關係，相當於「的」。",
+    "で": "格助詞，表示場所或狀況。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "だ": "普通體斷定助動詞，過去式為「だった」。"
+  },
+  "translations": [
+    [
+      {
+        "text": "從上個月開始試著打桌球。",
+        "word": "卓球"
+      }
+    ],
+    [
+      {
+        "text": "被朋友邀去體驗之後，發現比想像中有趣，就直接報名了教室。",
+        "word": "体験"
+      }
+    ],
+    [
+      {
+        "text": "一開始連球拍的握法都不懂，但在教練的指導下漸漸習慣了。",
+        "word": "コーチ"
+      }
+    ],
+    [
+      {
+        "text": "比賽形式的練習中，一開始常常失誤，但繼續練習後，感覺反射神經變好了。",
+        "word": "がち"
+      }
+    ],
+    [
+      {
+        "text": "下個月預定要參加第一次的比賽。",
+        "word": "予定"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 3,
+      "pattern": "〜がち",
+      "note": "「容易〜、動不動就〜」的傾向"
+    }
+  ]
+}

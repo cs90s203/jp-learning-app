@@ -1,0 +1,897 @@
+{
+  "date": "2026-12-23",
+  "level": "n3",
+  "title": "書道を習い始めた理由",
+  "text": "子どもの頃、祖母の家にあった掛け軸の文字がとても美しく、いつか自分でも書けるようになりたいとずっと思っていた。大人になってからは機会がなかったが、去年の春、近所に書道教室ができたので、思い切って通うことにした。最初は筆の持ち方さえ難しく、何度も書き直した末に、ようやく一枚の作品を仕上げることができた。先生は「上手さより楽しむことが大事だ」といつも言う。半年続けた今では、字を書く時間が心を落ち着かせてくれるものになった。",
+  "tokens": [
+    {
+      "surface_form": "子ども",
+      "basic_form": "子ども",
+      "reading": "こども",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "頃",
+      "basic_form": "頃",
+      "reading": "ころ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "祖母",
+      "basic_form": "祖母",
+      "reading": "そぼ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "家",
+      "basic_form": "家",
+      "reading": "いえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あった",
+      "basic_form": "ある",
+      "reading": "あった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "掛け軸",
+      "basic_form": "掛け軸",
+      "reading": "かけじく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "文字",
+      "basic_form": "文字",
+      "reading": "もじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "美しく",
+      "basic_form": "美しい",
+      "reading": "うつくしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いつか",
+      "basic_form": "いつか",
+      "reading": "いつか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "でも",
+      "basic_form": "でも",
+      "reading": "でも",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書ける",
+      "basic_form": "書く",
+      "reading": "かける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なりたい",
+      "basic_form": "なる",
+      "reading": "なりたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ずっと",
+      "basic_form": "ずっと",
+      "reading": "ずっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "思っていた",
+      "basic_form": "思う",
+      "reading": "おもっていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "大人",
+      "basic_form": "大人",
+      "reading": "おとな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なって",
+      "basic_form": "なる",
+      "reading": "なって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "機会",
+      "basic_form": "機会",
+      "reading": "きかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なかった",
+      "basic_form": "ない",
+      "reading": "なかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "去年",
+      "basic_form": "去年",
+      "reading": "きょねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "春",
+      "basic_form": "春",
+      "reading": "はる",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近所",
+      "basic_form": "近所",
+      "reading": "きんじょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書道教室",
+      "basic_form": "書道教室",
+      "reading": "しょどうきょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "思い切って",
+      "basic_form": "思い切る",
+      "reading": "おもいきって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "通う",
+      "basic_form": "通う",
+      "reading": "かよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "筆",
+      "basic_form": "筆",
+      "reading": "ふで",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持ち方",
+      "basic_form": "持ち方",
+      "reading": "もちかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さえ",
+      "basic_form": "さえ",
+      "reading": "さえ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "難しく",
+      "basic_form": "難しい",
+      "reading": "むずかしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "何度も",
+      "basic_form": "何度も",
+      "reading": "なんども",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "書き直した",
+      "basic_form": "書き直す",
+      "reading": "かきなおした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "末",
+      "basic_form": "末",
+      "reading": "すえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ようやく",
+      "basic_form": "ようやく",
+      "reading": "ようやく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "一枚",
+      "basic_form": "一枚",
+      "reading": "いちまい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作品",
+      "basic_form": "作品",
+      "reading": "さくひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "仕上げる",
+      "basic_form": "仕上げる",
+      "reading": "しあげる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できた",
+      "basic_form": "できる",
+      "reading": "できた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "上手さ",
+      "basic_form": "上手さ",
+      "reading": "じょうずさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しむ",
+      "basic_form": "楽しむ",
+      "reading": "たのしむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大事",
+      "basic_form": "大事",
+      "reading": "だいじ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いつも",
+      "basic_form": "いつも",
+      "reading": "いつも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "言う",
+      "basic_form": "言う",
+      "reading": "いう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "半年",
+      "basic_form": "半年",
+      "reading": "はんとし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "続けた",
+      "basic_form": "続ける",
+      "reading": "つづけた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "今",
+      "basic_form": "今",
+      "reading": "いま",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "字",
+      "basic_form": "字",
+      "reading": "じ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書く",
+      "basic_form": "書く",
+      "reading": "かく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "時間",
+      "basic_form": "時間",
+      "reading": "じかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "心",
+      "basic_form": "心",
+      "reading": "こころ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "落ち着かせて",
+      "basic_form": "落ち着かせる",
+      "reading": "おちつかせて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "くれる",
+      "basic_form": "くれる",
+      "reading": "くれる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "子ども": {
+      "meaning": "小孩；小時候"
+    },
+    "頃": {
+      "meaning": "時候"
+    },
+    "祖母": {
+      "meaning": "奶奶"
+    },
+    "家": {
+      "meaning": "家"
+    },
+    "ある": {
+      "meaning": "有；在"
+    },
+    "掛け軸": {
+      "meaning": "掛軸"
+    },
+    "文字": {
+      "meaning": "文字"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "美しい": {
+      "meaning": "美麗的"
+    },
+    "いつか": {
+      "meaning": "總有一天"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "書く": {
+      "meaning": "寫"
+    },
+    "よう": {
+      "meaning": "樣子（形式名詞，ようになる＝變得…）"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "ずっと": {
+      "meaning": "一直"
+    },
+    "思う": {
+      "meaning": "覺得；想"
+    },
+    "大人": {
+      "meaning": "大人"
+    },
+    "機会": {
+      "meaning": "機會"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "去年": {
+      "meaning": "去年"
+    },
+    "春": {
+      "meaning": "春天"
+    },
+    "近所": {
+      "meaning": "附近"
+    },
+    "書道教室": {
+      "meaning": "書法教室"
+    },
+    "できる": {
+      "meaning": "開設；能夠"
+    },
+    "思い切る": {
+      "meaning": "下定決心"
+    },
+    "通う": {
+      "meaning": "定期前往；通勤"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "最初": {
+      "meaning": "一開始"
+    },
+    "筆": {
+      "meaning": "毛筆"
+    },
+    "持ち方": {
+      "meaning": "拿法"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "何度も": {
+      "meaning": "好幾次"
+    },
+    "書き直す": {
+      "meaning": "重寫"
+    },
+    "末": {
+      "meaning": "之後；末尾"
+    },
+    "ようやく": {
+      "meaning": "終於"
+    },
+    "一枚": {
+      "meaning": "一張"
+    },
+    "作品": {
+      "meaning": "作品"
+    },
+    "仕上げる": {
+      "meaning": "完成"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "上手さ": {
+      "meaning": "厲害程度；技巧好壞"
+    },
+    "楽しむ": {
+      "meaning": "享受"
+    },
+    "大事": {
+      "meaning": "重要"
+    },
+    "いつも": {
+      "meaning": "總是"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "半年": {
+      "meaning": "半年"
+    },
+    "続ける": {
+      "meaning": "繼續"
+    },
+    "今": {
+      "meaning": "現在"
+    },
+    "字": {
+      "meaning": "字"
+    },
+    "時間": {
+      "meaning": "時間"
+    },
+    "心": {
+      "meaning": "心"
+    },
+    "落ち着かせる": {
+      "meaning": "使…平靜下來"
+    },
+    "くれる": {
+      "meaning": "為我（做某事）"
+    },
+    "もの": {
+      "meaning": "東西；事物（形式名詞）"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於「的」。",
+    "に": "格助詞，表示時間、對象或變化的結果。",
+    "が": "格助詞，標示句子的主語。",
+    "でも": "「即使…也」，這裡表示「連自己也（能寫）」。",
+    "と": "引用助詞，用於引述想法或話語內容。",
+    "から": "起點助詞，「從…」，這裡指「從成為大人之後」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "ので": "原因理由助詞，「因為…」，比から更委婉、書面。",
+    "を": "受格助詞，標示動作的對象。",
+    "より": "比較助詞，「比起…」。",
+    "で": "格助詞，這裡表示「在…的時間點/狀態下」。",
+    "さえ": "「連…都」，表示極端的例子。",
+    "だ": "普通體斷定助動詞。"
+  },
+  "translations": [
+    [
+      {
+        "text": "小時候，奶奶家裡掛軸上的文字非常漂亮，我一直想著總有一天自己也能寫出那樣的字。",
+        "word": "掛け軸"
+      }
+    ],
+    [
+      {
+        "text": "長大後一直沒有機會，去年春天附近開了一間書法教室，於是便下定決心去上課。",
+        "word": "書道教室"
+      }
+    ],
+    [
+      {
+        "text": "一開始連握筆的方式都很困難，重寫了好幾次，終於完成了一幅作品。",
+        "word": "書き直す"
+      }
+    ],
+    [
+      {
+        "text": "老師總是說「比起厲不厲害，享受過程更重要」。",
+        "word": "楽しむ"
+      }
+    ],
+    [
+      {
+        "text": "持續了半年的現在，寫字的時間已經成為能讓內心平靜下來的時光。",
+        "word": "落ち着かせる"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜ことにする／〜ことになる",
+      "note": "決定／自然而然演變成的結果"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜末に",
+      "note": "「〜之後終於」，經過一番過程"
+    }
+  ]
+}

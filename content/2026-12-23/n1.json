@@ -1,0 +1,1349 @@
+{
+  "date": "2026-12-23",
+  "level": "n1",
+  "title": "選択的夫婦別姓をめぐる議論",
+  "text": "夫婦が婚姻時にそれぞれ希望する姓を選べるようにする、いわゆる選択的夫婦別姓制度をめぐり、長年にわたり議論が続いている。推進派は、改姓によって仕事上の実績や信用が失われかねない現状を問題視し、個人のアイデンティティあっての結婚制度であるべきだと主張する。国際的に見ても、夫婦同姓を法律で義務づけている国は日本ならではの特殊な例だという指摘もあり、制度改正は急務であるとの声が強まりつつある。一方、慎重派は、家族の一体感が損なわれかねないとの懸念に加え、子どもの姓をめぐる新たな対立が生じかねないと訴える。両者の主張はいずれも一定の説得力を持つだけに、簡単に結論を出せる問題ではない。世論調査の結果と相まって、国会でも継続的な審議が行われているが、意見の隔たりは今なお依然として大きく、議論の行方からは当面まったく目が離せない。",
+  "tokens": [
+    {
+      "surface_form": "夫婦",
+      "basic_form": "夫婦",
+      "reading": "ふうふ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "婚姻時",
+      "basic_form": "婚姻時",
+      "reading": "こんいんじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "それぞれ",
+      "basic_form": "それぞれ",
+      "reading": "それぞれ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "希望する",
+      "basic_form": "希望する",
+      "reading": "きぼうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "姓",
+      "basic_form": "姓",
+      "reading": "せい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "選べる",
+      "basic_form": "選ぶ",
+      "reading": "えらべる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よう",
+      "basic_form": "よう",
+      "reading": "よう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "する",
+      "basic_form": "する",
+      "reading": "する",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いわゆる",
+      "basic_form": "いわゆる",
+      "reading": "いわゆる",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "選択的夫婦別姓制度",
+      "basic_form": "選択的夫婦別姓制度",
+      "reading": "せんたくてきふうふべっせいせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐり",
+      "basic_form": "めぐる",
+      "reading": "めぐり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "長年",
+      "basic_form": "長年",
+      "reading": "ながねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "わたり",
+      "basic_form": "わたる",
+      "reading": "わたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "続いている",
+      "basic_form": "続く",
+      "reading": "つづいている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "推進派",
+      "basic_form": "推進派",
+      "reading": "すいしんは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "改姓",
+      "basic_form": "改姓",
+      "reading": "かいせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "によって",
+      "basic_form": "によって",
+      "reading": "によって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "仕事上",
+      "basic_form": "仕事上",
+      "reading": "しごとじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "実績",
+      "basic_form": "実績",
+      "reading": "じっせき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "信用",
+      "basic_form": "信用",
+      "reading": "しんよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "失われ",
+      "basic_form": "失う",
+      "reading": "うしなわれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "かねない",
+      "basic_form": "かねない",
+      "reading": "かねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "現状",
+      "basic_form": "現状",
+      "reading": "げんじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "問題視し",
+      "basic_form": "問題視する",
+      "reading": "もんだいしし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "個人",
+      "basic_form": "個人",
+      "reading": "こじん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "アイデンティティ",
+      "basic_form": "アイデンティティ",
+      "reading": "あいでんてぃてぃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "あっての",
+      "basic_form": "あっての",
+      "reading": "あっての",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "結婚制度",
+      "basic_form": "結婚制度",
+      "reading": "けっこんせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "べきだ",
+      "basic_form": "べきだ",
+      "reading": "べきだ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "主張する",
+      "basic_form": "主張する",
+      "reading": "しゅちょうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "国際的に",
+      "basic_form": "国際的",
+      "reading": "こくさいてきに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "見ても",
+      "basic_form": "見る",
+      "reading": "みても",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "夫婦同姓",
+      "basic_form": "夫婦同姓",
+      "reading": "ふうふどうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "法律",
+      "basic_form": "法律",
+      "reading": "ほうりつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "義務づけている",
+      "basic_form": "義務づける",
+      "reading": "ぎむづけている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "国",
+      "basic_form": "国",
+      "reading": "くに",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "日本",
+      "basic_form": "日本",
+      "reading": "にほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ならでは",
+      "basic_form": "ならでは",
+      "reading": "ならでは",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "特殊",
+      "basic_form": "特殊",
+      "reading": "とくしゅ",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "例",
+      "basic_form": "例",
+      "reading": "れい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "だ",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度改正",
+      "basic_form": "制度改正",
+      "reading": "せいどかいせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急務",
+      "basic_form": "急務",
+      "reading": "きゅうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "との",
+      "basic_form": "との",
+      "reading": "との",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強まりつつある",
+      "basic_form": "強まる",
+      "reading": "つよまりつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方",
+      "basic_form": "一方",
+      "reading": "いっぽう",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "慎重派",
+      "basic_form": "慎重派",
+      "reading": "しんちょうは",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "家族",
+      "basic_form": "家族",
+      "reading": "かぞく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一体感",
+      "basic_form": "一体感",
+      "reading": "いったいかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "損なわれ",
+      "basic_form": "損なう",
+      "reading": "そこなわれ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "かねない",
+      "basic_form": "かねない",
+      "reading": "かねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "との",
+      "basic_form": "との",
+      "reading": "との",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "懸念",
+      "basic_form": "懸念",
+      "reading": "けねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "加え",
+      "basic_form": "加える",
+      "reading": "くわえ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "子ども",
+      "basic_form": "子ども",
+      "reading": "こども",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "姓",
+      "basic_form": "姓",
+      "reading": "せい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐる",
+      "basic_form": "めぐる",
+      "reading": "めぐる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "新た",
+      "basic_form": "新た",
+      "reading": "あらた",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "対立",
+      "basic_form": "対立",
+      "reading": "たいりつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "生じ",
+      "basic_form": "生じる",
+      "reading": "しょうじ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "かねない",
+      "basic_form": "かねない",
+      "reading": "かねない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "訴える",
+      "basic_form": "訴える",
+      "reading": "うったえる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "両者",
+      "basic_form": "両者",
+      "reading": "りょうしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "主張",
+      "basic_form": "主張",
+      "reading": "しゅちょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いずれも",
+      "basic_form": "いずれも",
+      "reading": "いずれも",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "一定",
+      "basic_form": "一定",
+      "reading": "いってい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "説得力",
+      "basic_form": "説得力",
+      "reading": "せっとくりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持つ",
+      "basic_form": "持つ",
+      "reading": "もつ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけに",
+      "basic_form": "だけに",
+      "reading": "だけに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "簡単に",
+      "basic_form": "簡単",
+      "reading": "かんたんに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "結論",
+      "basic_form": "結論",
+      "reading": "けつろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "出せる",
+      "basic_form": "出す",
+      "reading": "だせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "問題",
+      "basic_form": "問題",
+      "reading": "もんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ない",
+      "basic_form": "ない",
+      "reading": "ない",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "世論調査",
+      "basic_form": "世論調査",
+      "reading": "よろんちょうさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "結果",
+      "basic_form": "結果",
+      "reading": "けっか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "相まって",
+      "basic_form": "相まって",
+      "reading": "あいまって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "国会",
+      "basic_form": "国会",
+      "reading": "こっかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "継続的",
+      "basic_form": "継続的",
+      "reading": "けいぞくてき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "な",
+      "basic_form": "な",
+      "reading": "な",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "審議",
+      "basic_form": "審議",
+      "reading": "しんぎ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行われている",
+      "basic_form": "行う",
+      "reading": "おこなわれている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "意見",
+      "basic_form": "意見",
+      "reading": "いけん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "隔たり",
+      "basic_form": "隔たり",
+      "reading": "へだたり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "今なお",
+      "basic_form": "今なお",
+      "reading": "いまなお",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "依然として",
+      "basic_form": "依然として",
+      "reading": "いぜんとして",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "大きく",
+      "basic_form": "大きい",
+      "reading": "おおきく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行方",
+      "basic_form": "行方",
+      "reading": "ゆくえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "当面",
+      "basic_form": "当面",
+      "reading": "とうめん",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "まったく",
+      "basic_form": "まったく",
+      "reading": "まったく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "目",
+      "basic_form": "目",
+      "reading": "め",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "離せない",
+      "basic_form": "離す",
+      "reading": "はなせない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "夫婦": {
+      "meaning": "夫婦"
+    },
+    "婚姻時": {
+      "meaning": "結婚時"
+    },
+    "それぞれ": {
+      "meaning": "各自"
+    },
+    "希望する": {
+      "meaning": "希望"
+    },
+    "姓": {
+      "meaning": "姓氏"
+    },
+    "選ぶ": {
+      "meaning": "選擇"
+    },
+    "よう": {
+      "meaning": "樣子（形式名詞）"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "いわゆる": {
+      "meaning": "所謂的"
+    },
+    "選択的夫婦別姓制度": {
+      "meaning": "選擇性夫婦別姓制度"
+    },
+    "めぐる": {
+      "meaning": "圍繞；關於"
+    },
+    "長年": {
+      "meaning": "長年"
+    },
+    "わたる": {
+      "meaning": "經過；持續（にわたり＝長達）"
+    },
+    "議論": {
+      "meaning": "議論；討論"
+    },
+    "続く": {
+      "meaning": "持續"
+    },
+    "推進派": {
+      "meaning": "推動派"
+    },
+    "改姓": {
+      "meaning": "改姓"
+    },
+    "仕事上": {
+      "meaning": "工作上"
+    },
+    "実績": {
+      "meaning": "實績；業績"
+    },
+    "信用": {
+      "meaning": "信用"
+    },
+    "失う": {
+      "meaning": "失去"
+    },
+    "かねない": {
+      "meaning": "有可能會（負面）"
+    },
+    "現状": {
+      "meaning": "現狀"
+    },
+    "問題視する": {
+      "meaning": "視為問題"
+    },
+    "個人": {
+      "meaning": "個人"
+    },
+    "アイデンティティ": {
+      "meaning": "身分認同"
+    },
+    "あっての": {
+      "meaning": "有〜才有〜（前提條件強調）"
+    },
+    "結婚制度": {
+      "meaning": "婚姻制度"
+    },
+    "主張する": {
+      "meaning": "主張"
+    },
+    "国際的": {
+      "meaning": "國際上的"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "夫婦同姓": {
+      "meaning": "夫婦同姓"
+    },
+    "法律": {
+      "meaning": "法律"
+    },
+    "義務づける": {
+      "meaning": "規定為義務"
+    },
+    "国": {
+      "meaning": "國家"
+    },
+    "日本": {
+      "meaning": "日本"
+    },
+    "特殊": {
+      "meaning": "特殊"
+    },
+    "例": {
+      "meaning": "例子"
+    },
+    "指摘": {
+      "meaning": "指出的意見"
+    },
+    "ある": {
+      "meaning": "有；存在"
+    },
+    "制度改正": {
+      "meaning": "制度改革"
+    },
+    "急務": {
+      "meaning": "當務之急"
+    },
+    "声": {
+      "meaning": "聲音；意見"
+    },
+    "強まる": {
+      "meaning": "增強"
+    },
+    "一方": {
+      "meaning": "另一方面"
+    },
+    "慎重派": {
+      "meaning": "謹慎派"
+    },
+    "家族": {
+      "meaning": "家人"
+    },
+    "一体感": {
+      "meaning": "一體感"
+    },
+    "損なう": {
+      "meaning": "損害"
+    },
+    "懸念": {
+      "meaning": "擔憂"
+    },
+    "加える": {
+      "meaning": "加上"
+    },
+    "子ども": {
+      "meaning": "小孩"
+    },
+    "新た": {
+      "meaning": "嶄新的"
+    },
+    "対立": {
+      "meaning": "對立"
+    },
+    "生じる": {
+      "meaning": "產生"
+    },
+    "訴える": {
+      "meaning": "訴求；呼籲"
+    },
+    "両者": {
+      "meaning": "雙方"
+    },
+    "主張": {
+      "meaning": "主張"
+    },
+    "いずれも": {
+      "meaning": "無論哪一個都；兩者都"
+    },
+    "一定": {
+      "meaning": "一定程度的"
+    },
+    "説得力": {
+      "meaning": "說服力"
+    },
+    "持つ": {
+      "meaning": "擁有"
+    },
+    "簡単": {
+      "meaning": "簡單"
+    },
+    "結論": {
+      "meaning": "結論"
+    },
+    "出す": {
+      "meaning": "得出"
+    },
+    "問題": {
+      "meaning": "問題"
+    },
+    "ない": {
+      "meaning": "沒有"
+    },
+    "世論調査": {
+      "meaning": "民調"
+    },
+    "結果": {
+      "meaning": "結果"
+    },
+    "相まって": {
+      "meaning": "與…相結合（書面）"
+    },
+    "国会": {
+      "meaning": "國會"
+    },
+    "継続的": {
+      "meaning": "持續性的"
+    },
+    "審議": {
+      "meaning": "審議"
+    },
+    "行う": {
+      "meaning": "進行"
+    },
+    "意見": {
+      "meaning": "意見"
+    },
+    "隔たり": {
+      "meaning": "分歧；差距"
+    },
+    "依然として": {
+      "meaning": "依然"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "行方": {
+      "meaning": "走向"
+    },
+    "当面": {
+      "meaning": "目前；暫時"
+    },
+    "目": {
+      "meaning": "眼睛（目が離せない＝無法轉移視線）"
+    },
+    "離す": {
+      "meaning": "移開；放開"
+    },
+    "今なお": {
+      "meaning": "如今依然"
+    },
+    "まったく": {
+      "meaning": "完全（まったく目が離せない＝完全無法轉移視線）"
+    }
+  },
+  "particles": {
+    "が": "格助詞，標示句子的主語。",
+    "に": "格助詞，表示時間、對象或變化的結果。",
+    "を": "受格助詞，標示動作的對象。",
+    "と": "引用助詞，或接續形成「〜と相まって」。",
+    "は": "主題助詞，用來提出句子的主題。",
+    "によって": "「由於〜；因〜而」，也用於被動句的動作者。",
+    "や": "並列助詞，列舉部分例子，「…和…等」。",
+    "の": "所有格助詞，表示所屬關係，相當於「的」。",
+    "という": "「所謂的…；像…這樣的」，用於引述說法。",
+    "ならでは": "「唯有〜才有的」，強調獨特性。",
+    "との": "「と＋の」，接在引述內容後修飾名詞。",
+    "も": "「也」，用於列舉或強調。",
+    "で": "格助詞，表示場所、方法或狀態。",
+    "だけに": "「正因為〜」，強調理由。",
+    "から": "起點助詞，「從…」。",
+    "な": "形容動詞（な形容詞）接名詞時的連體形，用來修飾後面的名詞。"
+  },
+  "translations": [
+    [
+      {
+        "text": "讓夫婦在結婚時可以各自選擇希望使用的姓氏，也就是所謂的選擇性夫婦別姓制度，圍繞著這項議題，多年來議論持續不斷。",
+        "word": "選択的夫婦別姓制度"
+      }
+    ],
+    [
+      {
+        "text": "推動派認為，改姓可能導致工作上的實績與信用付諸流水，這樣的現狀是個問題，並主張應有以個人身分認同為前提的婚姻制度。",
+        "word": "あっての"
+      }
+    ],
+    [
+      {
+        "text": "從國際角度來看，也有人指出，以法律規定夫婦必須同姓的國家是日本獨有的特殊案例，要求制度改革已成當務之急的聲浪也逐漸增強。",
+        "word": "ならでは"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，謹慎派則擔憂這可能損害家庭的一體感，並主張還可能衍生出圍繞孩子姓氏的新對立。",
+        "word": "損なう"
+      }
+    ],
+    [
+      {
+        "text": "雙方的主張都具有一定的說服力，並不是能夠輕易下結論的問題。",
+        "word": "説得力"
+      }
+    ],
+    [
+      {
+        "text": "再加上民調結果的影響，國會也持續進行審議，但意見的分歧如今依然很大，這項議論的走向目前完全無法移開目光。",
+        "word": "相まって"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜あっての",
+      "note": "「有〜才有〜」，前提條件強調"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜ならでは",
+      "note": "「唯有〜才有的」"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜と相まって",
+      "note": "「與〜相結合」，書面因果"
+    }
+  ]
+}
