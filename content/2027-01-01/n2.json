@@ -1,0 +1,1021 @@
+{
+  "date": "2027-01-01",
+  "level": "n2",
+  "title": "帰省ラッシュ分散の広がり",
+  "text": "例年、年末年始の帰省ラッシュは交通機関に大きな負担をかけてきたが、近年はその混雑を緩和しようという動きが広がっている。企業の間でリモートワークが定着したことに伴い、休暇を前倒しで取得できる環境が整ったことが、分散帰省を後押ししている。実際、鉄道会社は閑散期の運賃を下げるなどして利用者の分散を促しており、その効果は着実に表れつつある。もっとも、学校行事や親戚の集まりの都合上、休みの時期を自由に選べない家庭も少なくなく、制度が整っているからといって誰もが恩恵を受けられるわけではない。それでもなお、働き方の多様化を契機に、混雑そのものを前提としない帰省のあり方が今後広がっていくものと考えられる。",
+  "tokens": [
+    {
+      "surface_form": "例年",
+      "basic_form": "例年",
+      "reading": "れいねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "年末年始",
+      "basic_form": "年末年始",
+      "reading": "ねんまつねんし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰省",
+      "basic_form": "帰省",
+      "reading": "きせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ラッシュ",
+      "basic_form": "ラッシュ",
+      "reading": "ラッシュ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "交通機関",
+      "basic_form": "交通機関",
+      "reading": "こうつうきかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きな",
+      "basic_form": "大きな",
+      "reading": "おおきな",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "負担",
+      "basic_form": "負担",
+      "reading": "ふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かけてきた",
+      "basic_form": "かける",
+      "reading": "かけてきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "混雑",
+      "basic_form": "混雑",
+      "reading": "こんざつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "緩和しよう",
+      "basic_form": "緩和する",
+      "reading": "かんわしよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "動き",
+      "basic_form": "動き",
+      "reading": "うごき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がっている",
+      "basic_form": "広がる",
+      "reading": "ひろがっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "企業",
+      "basic_form": "企業",
+      "reading": "きぎょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "間",
+      "basic_form": "間",
+      "reading": "あいだ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "リモートワーク",
+      "basic_form": "リモートワーク",
+      "reading": "リモートワーク",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "定着した",
+      "basic_form": "定着する",
+      "reading": "ていちゃくした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に伴い",
+      "basic_form": "に伴う",
+      "reading": "にともない",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "休暇",
+      "basic_form": "休暇",
+      "reading": "きゅうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "前倒し",
+      "basic_form": "前倒し",
+      "reading": "まえだおし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "取得できる",
+      "basic_form": "取得できる",
+      "reading": "しゅとくできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "環境",
+      "basic_form": "環境",
+      "reading": "かんきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整った",
+      "basic_form": "整う",
+      "reading": "ととのった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "分散帰省",
+      "basic_form": "分散帰省",
+      "reading": "ぶんさんきせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "後押ししている",
+      "basic_form": "後押しする",
+      "reading": "あとおししている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "鉄道会社",
+      "basic_form": "鉄道会社",
+      "reading": "てつどうがいしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "閑散期",
+      "basic_form": "閑散期",
+      "reading": "かんさんき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運賃",
+      "basic_form": "運賃",
+      "reading": "うんちん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "下げる",
+      "basic_form": "下げる",
+      "reading": "さげる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "して",
+      "basic_form": "する",
+      "reading": "して",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "利用者",
+      "basic_form": "利用者",
+      "reading": "りようしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "分散",
+      "basic_form": "分散",
+      "reading": "ぶんさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "促しており",
+      "basic_form": "促す",
+      "reading": "うながしており",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "効果",
+      "basic_form": "効果",
+      "reading": "こうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "着実に",
+      "basic_form": "着実だ",
+      "reading": "ちゃくじつに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "表れつつある",
+      "basic_form": "表れる",
+      "reading": "あらわれつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もっとも",
+      "basic_form": "もっとも",
+      "reading": "もっとも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "学校行事",
+      "basic_form": "学校行事",
+      "reading": "がっこうぎょうじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "親戚",
+      "basic_form": "親戚",
+      "reading": "しんせき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "集まり",
+      "basic_form": "集まり",
+      "reading": "あつまり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "都合上",
+      "basic_form": "都合上",
+      "reading": "つごうじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "休み",
+      "basic_form": "休み",
+      "reading": "やすみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "時期",
+      "basic_form": "時期",
+      "reading": "じき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "自由に",
+      "basic_form": "自由だ",
+      "reading": "じゆうに",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "選べない",
+      "basic_form": "選べる",
+      "reading": "えらべない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "家庭",
+      "basic_form": "家庭",
+      "reading": "かてい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少なくなく",
+      "basic_form": "少ない",
+      "reading": "すくなくなく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度",
+      "basic_form": "制度",
+      "reading": "せいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "整っている",
+      "basic_form": "整う",
+      "reading": "ととのっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "からといって",
+      "basic_form": "からといって",
+      "reading": "からといって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "誰も",
+      "basic_form": "誰も",
+      "reading": "だれも",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "恩恵",
+      "basic_form": "恩恵",
+      "reading": "おんけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受けられる",
+      "basic_form": "受けられる",
+      "reading": "うけられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "わけではない",
+      "basic_form": "わけではない",
+      "reading": "わけではない",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "それでもなお",
+      "basic_form": "それでもなお",
+      "reading": "それでもなお",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "働き方",
+      "basic_form": "働き方",
+      "reading": "はたらきかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多様化",
+      "basic_form": "多様化",
+      "reading": "たようか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "契機に",
+      "basic_form": "契機に",
+      "reading": "けいきに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "混雑",
+      "basic_form": "混雑",
+      "reading": "こんざつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "そのもの",
+      "basic_form": "そのもの",
+      "reading": "そのもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "前提としない",
+      "basic_form": "前提とする",
+      "reading": "ぜんていとしない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "帰省",
+      "basic_form": "帰省",
+      "reading": "きせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり方",
+      "basic_form": "あり方",
+      "reading": "ありかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "広がっていく",
+      "basic_form": "広がる",
+      "reading": "ひろがっていく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "考えられる",
+      "basic_form": "考えられる",
+      "reading": "かんがえられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "例年": {
+      "meaning": "往年、每年"
+    },
+    "年末年始": {
+      "meaning": "年末年初"
+    },
+    "帰省": {
+      "meaning": "返鄉"
+    },
+    "ラッシュ": {
+      "meaning": "尖峰、人潮"
+    },
+    "交通機関": {
+      "meaning": "交通機構"
+    },
+    "大きな": {
+      "meaning": "大的"
+    },
+    "負担": {
+      "meaning": "負擔"
+    },
+    "かける": {
+      "meaning": "施加（負擔等）"
+    },
+    "近年": {
+      "meaning": "近年"
+    },
+    "混雑": {
+      "meaning": "擁擠"
+    },
+    "緩和する": {
+      "meaning": "緩解"
+    },
+    "動き": {
+      "meaning": "動向"
+    },
+    "広がる": {
+      "meaning": "擴展、普及開來"
+    },
+    "企業": {
+      "meaning": "企業"
+    },
+    "間": {
+      "meaning": "之間"
+    },
+    "リモートワーク": {
+      "meaning": "遠距工作"
+    },
+    "定着する": {
+      "meaning": "普及、紮根"
+    },
+    "こと": {
+      "meaning": "事情"
+    },
+    "休暇": {
+      "meaning": "休假"
+    },
+    "前倒し": {
+      "meaning": "提前"
+    },
+    "取得できる": {
+      "meaning": "能夠取得"
+    },
+    "環境": {
+      "meaning": "環境"
+    },
+    "整う": {
+      "meaning": "完備、齊全"
+    },
+    "分散帰省": {
+      "meaning": "分散返鄉"
+    },
+    "後押しする": {
+      "meaning": "推動、助力"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "鉄道会社": {
+      "meaning": "鐵路公司"
+    },
+    "閑散期": {
+      "meaning": "淡季"
+    },
+    "運賃": {
+      "meaning": "票價"
+    },
+    "下げる": {
+      "meaning": "降低"
+    },
+    "など": {
+      "meaning": "等等"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "利用者": {
+      "meaning": "使用者"
+    },
+    "分散": {
+      "meaning": "分散"
+    },
+    "促す": {
+      "meaning": "促進"
+    },
+    "効果": {
+      "meaning": "效果"
+    },
+    "着実だ": {
+      "meaning": "穩健的、踏實的"
+    },
+    "表れる": {
+      "meaning": "顯現"
+    },
+    "もっとも": {
+      "meaning": "不過、話雖如此"
+    },
+    "学校行事": {
+      "meaning": "學校活動"
+    },
+    "親戚": {
+      "meaning": "親戚"
+    },
+    "集まり": {
+      "meaning": "聚會"
+    },
+    "都合上": {
+      "meaning": "因為情況、礙於"
+    },
+    "休み": {
+      "meaning": "假期"
+    },
+    "時期": {
+      "meaning": "時期"
+    },
+    "自由だ": {
+      "meaning": "自由的"
+    },
+    "選べる": {
+      "meaning": "能選擇"
+    },
+    "家庭": {
+      "meaning": "家庭"
+    },
+    "少ない": {
+      "meaning": "少的"
+    },
+    "制度": {
+      "meaning": "制度"
+    },
+    "誰も": {
+      "meaning": "任何人"
+    },
+    "恩恵": {
+      "meaning": "恩惠、好處"
+    },
+    "受けられる": {
+      "meaning": "能夠獲得"
+    },
+    "それでもなお": {
+      "meaning": "即便如此"
+    },
+    "働き方": {
+      "meaning": "工作方式"
+    },
+    "多様化": {
+      "meaning": "多樣化"
+    },
+    "そのもの": {
+      "meaning": "本身"
+    },
+    "前提とする": {
+      "meaning": "以〜為前提"
+    },
+    "あり方": {
+      "meaning": "樣貌、應有的方式"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "考えられる": {
+      "meaning": "可以認為"
+    },
+    "その": {
+      "meaning": "那個"
+    },
+    "もの": {
+      "meaning": "（用於「ものと考えられる」等句型）"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "は": "主題助詞，標示句子的主題",
+    "に": "表示對象、方向，或變化的結果",
+    "を": "標示動作的對象",
+    "が": "標示句子的主語",
+    "で": "表示場所、方法或手段",
+    "と": "表示引用或並列",
+    "に伴う": "「伴隨著〜」，表示隨前項而產生後項的變化",
+    "という": "表示引用或說明內容",
+    "や": "列舉用法，「〜和〜等」",
+    "など": "「〜等」，列舉的語氣",
+    "からといって": "「即使因為〜」，表示不能因此一概而論",
+    "わけではない": "「並不是〜」，部分否定",
+    "契機に": "「以〜為契機」"
+  },
+  "translations": [
+    [
+      {
+        "text": "往年，年末年初的返鄉人潮總對交通機構造成極大的負擔，但近年出現了想要緩解這種擁擠狀況的動向。",
+        "word": "帰省"
+      }
+    ],
+    [
+      {
+        "text": "隨著企業間遠距工作的普及，得以提前取得休假的環境逐漸完備，這也推動了分散返鄉。",
+        "word": "後押しする"
+      }
+    ],
+    [
+      {
+        "text": "實際上，鐵路公司透過調降淡季票價等方式促進使用者分散搭乘，其效果正穩健地顯現出來。",
+        "word": "促す"
+      }
+    ],
+    [
+      {
+        "text": "不過，也有不少家庭因學校活動或親戚聚會等因素，無法自由選擇休假時期；並非制度完備，人人就都能享受到好處。",
+        "word": "恩恵"
+      }
+    ],
+    [
+      {
+        "text": "即便如此，以工作方式多樣化為契機，可以預見今後不以擁擠為前提的返鄉型態將會逐漸普及。",
+        "word": "多様化"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜に伴って",
+      "note": "「伴隨著〜」，表示隨前項變化而產生後項的變化，書面語氣"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜を契機に",
+      "note": "「以〜為契機」，較書面的表現方式"
+    }
+  ]
+}
