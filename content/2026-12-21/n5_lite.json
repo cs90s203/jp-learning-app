@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "level": "n5_lite",
+  "title": "わたしの帽子",
+  "text": "わたしの帽子は茶色です。父からのプレゼントです。わたしはこの帽子が好きです。とても大切です。",
+  "tokens": [
+    {"surface_form":"わたし","basic_form":"私","reading":"わたし","pos":"代名詞"},
+    {"surface_form":"の","basic_form":"の","reading":"の","pos":"助詞"},
+    {"surface_form":"帽子","basic_form":"帽子","reading":"ぼうし","pos":"名詞"},
+    {"surface_form":"は","basic_form":"は","reading":"は","pos":"助詞"},
+    {"surface_form":"茶色","basic_form":"茶色","reading":"ちゃいろ","pos":"名詞"},
+    {"surface_form":"です","basic_form":"です","reading":"です","pos":"助動詞"},
+    {"surface_form":"。","basic_form":"。","reading":"。","pos":"記号"},
+    {"surface_form":"父","basic_form":"父","reading":"ちち","pos":"名詞"},
+    {"surface_form":"から","basic_form":"から","reading":"から","pos":"助詞"},
+    {"surface_form":"の","basic_form":"の","reading":"の","pos":"助詞"},
+    {"surface_form":"プレゼント","basic_form":"プレゼント","reading":"プレゼント","pos":"名詞"},
+    {"surface_form":"です","basic_form":"です","reading":"です","pos":"助動詞"},
+    {"surface_form":"。","basic_form":"。","reading":"。","pos":"記号"},
+    {"surface_form":"わたし","basic_form":"私","reading":"わたし","pos":"代名詞"},
+    {"surface_form":"は","basic_form":"は","reading":"は","pos":"助詞"},
+    {"surface_form":"この","basic_form":"この","reading":"この","pos":"連体詞"},
+    {"surface_form":"帽子","basic_form":"帽子","reading":"ぼうし","pos":"名詞"},
+    {"surface_form":"が","basic_form":"が","reading":"が","pos":"助詞"},
+    {"surface_form":"好き","basic_form":"好き","reading":"すき","pos":"形容動詞"},
+    {"surface_form":"です","basic_form":"です","reading":"です","pos":"助動詞"},
+    {"surface_form":"。","basic_form":"。","reading":"。","pos":"記号"},
+    {"surface_form":"とても","basic_form":"とても","reading":"とても","pos":"副詞"},
+    {"surface_form":"大切","basic_form":"大切","reading":"たいせつ","pos":"形容動詞"},
+    {"surface_form":"です","basic_form":"です","reading":"です","pos":"助動詞"},
+    {"surface_form":"。","basic_form":"。","reading":"。","pos":"記号"}
+  ],
+  "vocab": {
+    "私": {"meaning":"我"},
+    "帽子": {"meaning":"帽子"},
+    "茶色": {"meaning":"咖啡色、棕色"},
+    "父": {"meaning":"爸爸、父親"},
+    "プレゼント": {"meaning":"禮物"},
+    "この": {"meaning":"這個"},
+    "好き": {"meaning":"喜歡的"},
+    "とても": {"meaning":"非常"},
+    "大切": {"meaning":"重要的、珍惜的"}
+  },
+  "particles": {
+    "の": "所有格助詞，表示「的」或所屬關係",
+    "は": "主題標記，提示句子的主題",
+    "から": "表示起點，「從～」",
+    "が": "主語標記，標示句子主語或強調對象"
+  },
+  "translations": [
+    [{"text":"我的帽子是咖啡色的。","word":"帽子"}],
+    [{"text":"是爸爸送的禮物。","word":"プレゼント"}],
+    [{"text":"我很喜歡這頂帽子。","word":"好き"}],
+    [{"text":"非常珍惜它。","word":"大切"}]
+  ],
+  "grammar_notes": [
+    {"sentence":0,"pattern":"〜は〜です","note":"「是」的肯定/否定敘述句"},
+    {"sentence":0,"pattern":"〜の（所屬/修飾）","note":"表示所屬關係，或名詞修飾名詞"},
+    {"sentence":2,"pattern":"〜が（主語標記）","note":"標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"},
+    {"sentence":2,"pattern":"な形容詞（現在/否定/過去/過去否定）","note":"な形容詞加です的四段變化"}
+  ]
+}

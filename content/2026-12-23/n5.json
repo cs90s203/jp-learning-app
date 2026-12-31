@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-23",
+  "level": "n5",
+  "title": "コンビニでお弁当を買った",
+  "text": "きょう、学校の帰りにコンビニへ寄った。お腹がすいていたので、お弁当とお茶を買った。レジでお金を払って、袋をもらった。公園のベンチに座って、友達と一緒に食べた。とてもおいしかった。",
+  "tokens": [
+    {
+      "surface_form": "きょう",
+      "basic_form": "今日",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "学校",
+      "basic_form": "学校",
+      "reading": "がっこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰り",
+      "basic_form": "帰り",
+      "reading": "かえり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "コンビニ",
+      "basic_form": "コンビニ",
+      "reading": "こんびに",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "寄った",
+      "basic_form": "寄る",
+      "reading": "よった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "お腹",
+      "basic_form": "お腹",
+      "reading": "おなか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すいていた",
+      "basic_form": "空く",
+      "reading": "すいていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "お弁当",
+      "basic_form": "お弁当",
+      "reading": "おべんとう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "お茶",
+      "basic_form": "お茶",
+      "reading": "おちゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買った",
+      "basic_form": "買う",
+      "reading": "かった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "レジ",
+      "basic_form": "レジ",
+      "reading": "れじ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "お金",
+      "basic_form": "お金",
+      "reading": "おかね",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "払って",
+      "basic_form": "払う",
+      "reading": "はらって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "袋",
+      "basic_form": "袋",
+      "reading": "ふくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "もらった",
+      "basic_form": "もらう",
+      "reading": "もらった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "公園",
+      "basic_form": "公園",
+      "reading": "こうえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ベンチ",
+      "basic_form": "ベンチ",
+      "reading": "べんち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "座って",
+      "basic_form": "座る",
+      "reading": "すわって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一緒",
+      "basic_form": "一緒",
+      "reading": "いっしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "食べた",
+      "basic_form": "食べる",
+      "reading": "たべた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "おいしかった",
+      "basic_form": "おいしい",
+      "reading": "おいしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今日": {
+      "meaning": "今天"
+    },
+    "学校": {
+      "meaning": "學校"
+    },
+    "帰り": {
+      "meaning": "回去；歸途"
+    },
+    "コンビニ": {
+      "meaning": "便利商店"
+    },
+    "寄る": {
+      "meaning": "順道去；靠近"
+    },
+    "お腹": {
+      "meaning": "肚子"
+    },
+    "空く": {
+      "meaning": "餓了（肚子空了）；空出"
+    },
+    "お弁当": {
+      "meaning": "便當"
+    },
+    "お茶": {
+      "meaning": "茶"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "レジ": {
+      "meaning": "收銀台"
+    },
+    "お金": {
+      "meaning": "錢"
+    },
+    "払う": {
+      "meaning": "付錢"
+    },
+    "袋": {
+      "meaning": "袋子"
+    },
+    "もらう": {
+      "meaning": "得到；收到"
+    },
+    "公園": {
+      "meaning": "公園"
+    },
+    "ベンチ": {
+      "meaning": "長椅"
+    },
+    "座る": {
+      "meaning": "坐"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "一緒": {
+      "meaning": "一起"
+    },
+    "食べる": {
+      "meaning": "吃"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "おいしい": {
+      "meaning": "好吃的"
+    }
+  },
+  "particles": {
+    "の": "所有格助詞，表示所屬關係，相當於中文的「的」。",
+    "に": "格助詞，表示時間、對象或到達點。",
+    "へ": "方向助詞，表示移動的方向（口語常與に互換）。",
+    "が": "格助詞，標示句子的主語。",
+    "ので": "原因理由助詞，「因為…」，比から更委婉、書面。",
+    "と": "並列助詞，「和、跟」，表示一起的對象或事物。",
+    "を": "受格助詞，標示動作的對象。",
+    "で": "格助詞，表示動作發生的場所。"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天放學回家路上順道去了便利商店。",
+        "word": "コンビニ"
+      }
+    ],
+    [
+      {
+        "text": "因為肚子餓了，就買了便當和茶。",
+        "word": "お弁当"
+      }
+    ],
+    [
+      {
+        "text": "在收銀台付了錢，拿到了袋子。",
+        "word": "もらう"
+      }
+    ],
+    [
+      {
+        "text": "坐在公園的長椅上，和朋友一起吃了。",
+        "word": "座る"
+      }
+    ],
+    [
+      {
+        "text": "非常好吃。",
+        "word": "おいしい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜ている（進行/狀態）",
+      "note": "表示動作正在進行，或動作結果的持續狀態"
+    },
+    {
+      "sentence": 2,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜で（場所/方法）",
+      "note": "表示動作發生的場所，或使用的方法/工具"
+    },
+    {
+      "sentence": 4,
+      "pattern": "い形容詞（現在/否定/過去/過去否定）",
+      "note": "い形容詞的四段變化：〜い／〜くない／〜かった／〜くなかった"
+    }
+  ]
+}
