@@ -1,0 +1,605 @@
+{
+  "date": "2027-01-02",
+  "level": "n4",
+  "title": "姪との福袋探し",
+  "text": "今日は姪と一緒にデパートへ福袋を買いに行きました。朝早く着いたのに、もう人がたくさん並んでいました。姪はいろいろな福袋を見たり触ったりして、なかなか選べませんでした。結局、お菓子の福袋とアクセサリーの福袋を買うことができて、姪はとても満足そうでした。人気の福袋はすぐ売り切れてしまうので、来年はもっと早く来ようと思います。",
+  "tokens": [
+    {
+      "surface_form": "今日",
+      "basic_form": "今日",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "姪",
+      "basic_form": "姪",
+      "reading": "めい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一緒に",
+      "basic_form": "一緒に",
+      "reading": "いっしょに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "デパート",
+      "basic_form": "デパート",
+      "reading": "デパート",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "へ",
+      "basic_form": "へ",
+      "reading": "へ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買い",
+      "basic_form": "買う",
+      "reading": "かい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行きました",
+      "basic_form": "行く",
+      "reading": "いきました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "朝",
+      "basic_form": "朝",
+      "reading": "あさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "早く",
+      "basic_form": "早い",
+      "reading": "はやく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "着いた",
+      "basic_form": "着く",
+      "reading": "ついた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "のに",
+      "basic_form": "のに",
+      "reading": "のに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もう",
+      "basic_form": "もう",
+      "reading": "もう",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "人",
+      "basic_form": "人",
+      "reading": "ひと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "たくさん",
+      "basic_form": "たくさん",
+      "reading": "たくさん",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "並んでいました",
+      "basic_form": "並ぶ",
+      "reading": "ならんでいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "姪",
+      "basic_form": "姪",
+      "reading": "めい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いろいろな",
+      "basic_form": "いろいろ",
+      "reading": "いろいろな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見たり",
+      "basic_form": "見る",
+      "reading": "みたり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "触ったり",
+      "basic_form": "触る",
+      "reading": "さわったり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "して",
+      "basic_form": "する",
+      "reading": "して",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "なかなか",
+      "basic_form": "なかなか",
+      "reading": "なかなか",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "選べませんでした",
+      "basic_form": "選ぶ",
+      "reading": "えらべませんでした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "結局",
+      "basic_form": "結局",
+      "reading": "けっきょく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "お菓子",
+      "basic_form": "お菓子",
+      "reading": "おかし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "アクセサリー",
+      "basic_form": "アクセサリー",
+      "reading": "アクセサリー",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "買う",
+      "basic_form": "買う",
+      "reading": "かう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "できて",
+      "basic_form": "できる",
+      "reading": "できて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "姪",
+      "basic_form": "姪",
+      "reading": "めい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "満足そう",
+      "basic_form": "満足",
+      "reading": "まんぞくそう",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "でした",
+      "basic_form": "です",
+      "reading": "でした",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人気",
+      "basic_form": "人気",
+      "reading": "にんき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すぐ",
+      "basic_form": "すぐ",
+      "reading": "すぐ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "売り切れてしまう",
+      "basic_form": "売り切れる",
+      "reading": "うりきれてしまう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ので",
+      "basic_form": "ので",
+      "reading": "ので",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来年",
+      "basic_form": "来年",
+      "reading": "らいねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "もっと",
+      "basic_form": "もっと",
+      "reading": "もっと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "早く",
+      "basic_form": "早い",
+      "reading": "はやく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "来よう",
+      "basic_form": "来る",
+      "reading": "こよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思います",
+      "basic_form": "思う",
+      "reading": "おもいます",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今日": {
+      "meaning": "今天"
+    },
+    "姪": {
+      "meaning": "姪女"
+    },
+    "一緒に": {
+      "meaning": "一起"
+    },
+    "デパート": {
+      "meaning": "百貨公司"
+    },
+    "福袋": {
+      "meaning": "福袋"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "朝": {
+      "meaning": "早上"
+    },
+    "早い": {
+      "meaning": "早的、快的"
+    },
+    "着く": {
+      "meaning": "到達"
+    },
+    "もう": {
+      "meaning": "已經"
+    },
+    "人": {
+      "meaning": "人"
+    },
+    "たくさん": {
+      "meaning": "很多"
+    },
+    "並ぶ": {
+      "meaning": "排隊、排列"
+    },
+    "いろいろ": {
+      "meaning": "各式各樣"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "触る": {
+      "meaning": "觸摸"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "なかなか": {
+      "meaning": "遲遲、怎麼也（後常接否定）"
+    },
+    "選ぶ": {
+      "meaning": "選擇"
+    },
+    "結局": {
+      "meaning": "結果、最後"
+    },
+    "お菓子": {
+      "meaning": "點心、零食"
+    },
+    "アクセサリー": {
+      "meaning": "飾品"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "できる": {
+      "meaning": "能、可以"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "満足": {
+      "meaning": "滿足"
+    },
+    "人気": {
+      "meaning": "受歡迎、人氣"
+    },
+    "すぐ": {
+      "meaning": "馬上、立刻"
+    },
+    "売り切れる": {
+      "meaning": "賣完"
+    },
+    "来年": {
+      "meaning": "明年"
+    },
+    "もっと": {
+      "meaning": "更、更加"
+    },
+    "来る": {
+      "meaning": "來"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    }
+  },
+  "particles": {
+    "は": "主題標記，表示句子的主題",
+    "と": "表示一起動作的對象，「跟〜一起」",
+    "に": "表示目的，動詞ます形＋に＋行く，表示「為了做〜而去」",
+    "へ": "表示移動的方向",
+    "を": "標示動作的對象",
+    "のに": "表示「雖然〜卻」的逆接語氣，帶有不滿或意外",
+    "が": "標示句子的主語",
+    "ので": "表示客觀原因，「因為〜」，較から更委婉",
+    "の": "連接兩個名詞，表示所屬或同位關係"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天和姪女一起去百貨公司買福袋。",
+        "word": "福袋"
+      }
+    ],
+    [
+      {
+        "text": "雖然一大早就到了，卻已經有很多人在排隊。",
+        "word": "のに"
+      }
+    ],
+    [
+      {
+        "text": "姪女東看看西摸摸各種福袋，遲遲無法決定。",
+        "word": "なかなか"
+      }
+    ],
+    [
+      {
+        "text": "結果買到了零食福袋和飾品福袋，姪女看起來非常滿足。",
+        "word": "満足"
+      }
+    ],
+    [
+      {
+        "text": "因為人氣福袋很快就會賣完，我想明年要更早來。",
+        "word": "ので"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 1,
+      "pattern": "〜のに（雖然/卻）",
+      "note": "逆接，帶有不滿/意外語氣"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜ので（因為）",
+      "note": "客觀原因，比から更委婉/書面"
+    }
+  ]
+}

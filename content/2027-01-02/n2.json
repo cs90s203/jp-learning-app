@@ -1,0 +1,1129 @@
+{
+  "date": "2027-01-02",
+  "level": "n2",
+  "title": "初売りオンライン化の広がり",
+  "text": "正月明けの風物詩といえば初売りだが、近年はオンライン化の広がりに伴い、その形も大きく様変わりしつつある。早朝から店舗に並ぶ客の数は年々減っているものの、元日のうちからオンラインで福袋の予約を受け付ける小売業者は急増しているのだ。実店舗に足を運ばずとも人気商品を確保できるうえ、天候や混雑に左右されないという利点が消費者に評価されている。もっとも、実物を見ずに購入するため、想像していた商品と違っていたというトラブルも後を絶たない。それにもかかわらず各社は返品対応を充実させるなどして信頼を得ようとしており、初売りのオンライン化は今後さらに加速していくとみられる。特に地方在住者にとっては、都市部の人気店の商品を平等に入手できる点も見逃せない魅力となっている。",
+  "tokens": [
+    {
+      "surface_form": "正月明け",
+      "basic_form": "正月明け",
+      "reading": "しょうがつあけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "風物詩",
+      "basic_form": "風物詩",
+      "reading": "ふうぶつし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いえば",
+      "basic_form": "言う",
+      "reading": "いえば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "初売り",
+      "basic_form": "初売り",
+      "reading": "はつうり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "近年",
+      "basic_form": "近年",
+      "reading": "きんねん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "オンライン化",
+      "basic_form": "オンライン化",
+      "reading": "オンラインか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "広がり",
+      "basic_form": "広がり",
+      "reading": "ひろがり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "伴い",
+      "basic_form": "伴う",
+      "reading": "ともない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "形",
+      "basic_form": "形",
+      "reading": "かたち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きく",
+      "basic_form": "大きい",
+      "reading": "おおきく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "様変わりしつつある",
+      "basic_form": "様変わりする",
+      "reading": "さまがわりしつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "早朝",
+      "basic_form": "早朝",
+      "reading": "そうちょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "店舗",
+      "basic_form": "店舗",
+      "reading": "てんぽ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "並ぶ",
+      "basic_form": "並ぶ",
+      "reading": "ならぶ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "客",
+      "basic_form": "客",
+      "reading": "きゃく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "数",
+      "basic_form": "数",
+      "reading": "かず",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "年々",
+      "basic_form": "年々",
+      "reading": "ねんねん",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "減っている",
+      "basic_form": "減る",
+      "reading": "へっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ものの",
+      "basic_form": "ものの",
+      "reading": "ものの",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "元日",
+      "basic_form": "元日",
+      "reading": "がんじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "オンライン",
+      "basic_form": "オンライン",
+      "reading": "オンライン",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "福袋",
+      "basic_form": "福袋",
+      "reading": "ふくぶくろ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "予約",
+      "basic_form": "予約",
+      "reading": "よやく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受け付ける",
+      "basic_form": "受け付ける",
+      "reading": "うけつける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "小売業者",
+      "basic_form": "小売業者",
+      "reading": "こうりぎょうしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急増している",
+      "basic_form": "急増する",
+      "reading": "きゅうぞうしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実店舗",
+      "basic_form": "実店舗",
+      "reading": "じつてんぽ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "足",
+      "basic_form": "足",
+      "reading": "あし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運ばずとも",
+      "basic_form": "運ぶ",
+      "reading": "はこばずとも",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人気商品",
+      "basic_form": "人気商品",
+      "reading": "にんきしょうひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "確保できる",
+      "basic_form": "確保する",
+      "reading": "かくほできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "うえ",
+      "basic_form": "うえ",
+      "reading": "うえ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "天候",
+      "basic_form": "天候",
+      "reading": "てんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "混雑",
+      "basic_form": "混雑",
+      "reading": "こんざつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "左右されない",
+      "basic_form": "左右する",
+      "reading": "さゆうされない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "利点",
+      "basic_form": "利点",
+      "reading": "りてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "消費者",
+      "basic_form": "消費者",
+      "reading": "しょうひしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "評価されている",
+      "basic_form": "評価する",
+      "reading": "ひょうかされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もっとも",
+      "basic_form": "もっとも",
+      "reading": "もっとも",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実物",
+      "basic_form": "実物",
+      "reading": "じつぶつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見ずに",
+      "basic_form": "見る",
+      "reading": "みずに",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "購入する",
+      "basic_form": "購入する",
+      "reading": "こうにゅうする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ため",
+      "basic_form": "ため",
+      "reading": "ため",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "想像していた",
+      "basic_form": "想像する",
+      "reading": "そうぞうしていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "商品",
+      "basic_form": "商品",
+      "reading": "しょうひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "違っていた",
+      "basic_form": "違う",
+      "reading": "ちがっていた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "トラブル",
+      "basic_form": "トラブル",
+      "reading": "トラブル",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "後",
+      "basic_form": "後",
+      "reading": "あと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "絶たない",
+      "basic_form": "絶つ",
+      "reading": "たたない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "それにもかかわらず",
+      "basic_form": "それにもかかわらず",
+      "reading": "それにもかかわらず",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "各社",
+      "basic_form": "各社",
+      "reading": "かくしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "返品対応",
+      "basic_form": "返品対応",
+      "reading": "へんぴんたいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "充実させる",
+      "basic_form": "充実する",
+      "reading": "じゅうじつさせる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "して",
+      "basic_form": "する",
+      "reading": "して",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "信頼",
+      "basic_form": "信頼",
+      "reading": "しんらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "得よう",
+      "basic_form": "得る",
+      "reading": "えよう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "して",
+      "basic_form": "する",
+      "reading": "して",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "おり",
+      "basic_form": "おる",
+      "reading": "おり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "初売り",
+      "basic_form": "初売り",
+      "reading": "はつうり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "オンライン化",
+      "basic_form": "オンライン化",
+      "reading": "オンラインか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "今後",
+      "basic_form": "今後",
+      "reading": "こんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "加速していく",
+      "basic_form": "加速する",
+      "reading": "かそくしていく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "みられる",
+      "basic_form": "みる",
+      "reading": "みられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "特に",
+      "basic_form": "特に",
+      "reading": "とくに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "地方在住者",
+      "basic_form": "地方在住者",
+      "reading": "ちほうざいじゅうしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "にとって",
+      "basic_form": "にとって",
+      "reading": "にとって",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "人気店",
+      "basic_form": "人気店",
+      "reading": "にんきてん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "商品",
+      "basic_form": "商品",
+      "reading": "しょうひん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "平等に",
+      "basic_form": "平等",
+      "reading": "びょうどうに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "入手できる",
+      "basic_form": "入手する",
+      "reading": "にゅうしゅできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "点",
+      "basic_form": "点",
+      "reading": "てん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見逃せない",
+      "basic_form": "見逃す",
+      "reading": "みのがせない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "魅力",
+      "basic_form": "魅力",
+      "reading": "みりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なっている",
+      "basic_form": "なる",
+      "reading": "なっている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "正月明け": {
+      "meaning": "新年剛過、過完年"
+    },
+    "風物詩": {
+      "meaning": "應景事物、時令風情"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "初売り": {
+      "meaning": "新年首賣、開市"
+    },
+    "近年": {
+      "meaning": "近年"
+    },
+    "オンライン化": {
+      "meaning": "線上化"
+    },
+    "広がり": {
+      "meaning": "擴展、普及"
+    },
+    "伴う": {
+      "meaning": "伴隨"
+    },
+    "その": {
+      "meaning": "那個"
+    },
+    "形": {
+      "meaning": "形式、樣子"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "様変わりする": {
+      "meaning": "徹底改變、改頭換面"
+    },
+    "早朝": {
+      "meaning": "清晨、一大早"
+    },
+    "店舗": {
+      "meaning": "店舖"
+    },
+    "並ぶ": {
+      "meaning": "排隊、排列"
+    },
+    "客": {
+      "meaning": "客人"
+    },
+    "数": {
+      "meaning": "數量"
+    },
+    "年々": {
+      "meaning": "年年、逐年"
+    },
+    "減る": {
+      "meaning": "減少"
+    },
+    "元日": {
+      "meaning": "元旦"
+    },
+    "うち": {
+      "meaning": "之內、期間"
+    },
+    "オンライン": {
+      "meaning": "線上"
+    },
+    "福袋": {
+      "meaning": "福袋"
+    },
+    "予約": {
+      "meaning": "預約"
+    },
+    "受け付ける": {
+      "meaning": "受理、接受"
+    },
+    "小売業者": {
+      "meaning": "零售業者"
+    },
+    "急増する": {
+      "meaning": "急遽增加"
+    },
+    "実店舗": {
+      "meaning": "實體店面"
+    },
+    "足": {
+      "meaning": "腳、（引申）親自前往"
+    },
+    "運ぶ": {
+      "meaning": "搬運、（引申）前往"
+    },
+    "人気商品": {
+      "meaning": "熱門商品"
+    },
+    "確保する": {
+      "meaning": "確保、保住"
+    },
+    "天候": {
+      "meaning": "天氣"
+    },
+    "混雑": {
+      "meaning": "擁擠、混亂"
+    },
+    "左右する": {
+      "meaning": "左右、影響"
+    },
+    "利点": {
+      "meaning": "優點"
+    },
+    "消費者": {
+      "meaning": "消費者"
+    },
+    "評価する": {
+      "meaning": "評價"
+    },
+    "もっとも": {
+      "meaning": "不過、話雖如此"
+    },
+    "実物": {
+      "meaning": "實物、真品"
+    },
+    "見る": {
+      "meaning": "看"
+    },
+    "購入する": {
+      "meaning": "購買"
+    },
+    "想像する": {
+      "meaning": "想像"
+    },
+    "商品": {
+      "meaning": "商品"
+    },
+    "違う": {
+      "meaning": "不同、不一樣"
+    },
+    "トラブル": {
+      "meaning": "糾紛、問題"
+    },
+    "後": {
+      "meaning": "之後"
+    },
+    "絶つ": {
+      "meaning": "斷絕、杜絕"
+    },
+    "それにもかかわらず": {
+      "meaning": "儘管如此"
+    },
+    "各社": {
+      "meaning": "各公司"
+    },
+    "返品対応": {
+      "meaning": "退貨處理"
+    },
+    "充実する": {
+      "meaning": "充實、完善"
+    },
+    "など": {
+      "meaning": "等等"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "信頼": {
+      "meaning": "信賴"
+    },
+    "得る": {
+      "meaning": "獲得"
+    },
+    "おる": {
+      "meaning": "（いる的書面／謙讓語）在、正在"
+    },
+    "今後": {
+      "meaning": "今後"
+    },
+    "さらに": {
+      "meaning": "更加、進一步"
+    },
+    "加速する": {
+      "meaning": "加速"
+    },
+    "みる": {
+      "meaning": "看、（被動形表示）被認為"
+    },
+    "特に": {
+      "meaning": "特別是"
+    },
+    "地方在住者": {
+      "meaning": "居住在地方（非都市）的人"
+    },
+    "都市部": {
+      "meaning": "都市地區"
+    },
+    "人気店": {
+      "meaning": "熱門商店"
+    },
+    "平等": {
+      "meaning": "平等"
+    },
+    "入手する": {
+      "meaning": "取得、入手"
+    },
+    "点": {
+      "meaning": "點、方面"
+    },
+    "見逃す": {
+      "meaning": "錯過、放過"
+    },
+    "魅力": {
+      "meaning": "魅力"
+    },
+    "なる": {
+      "meaning": "變成"
+    }
+  },
+  "particles": {
+    "と": "表示引用內容，或「と言えば」提及話題",
+    "が": "標示句子的主語，句尾也表示轉折「但是」",
+    "は": "主題標記，表示句子的主題",
+    "も": "「也」",
+    "から": "表示起點，「從〜」",
+    "に": "表示對象、方向或轉變結果",
+    "で": "表示方法、手段或場所",
+    "の": "表示所屬或修飾關係",
+    "を": "標示動作的對象",
+    "うえ": "「不僅〜還」，表示附加",
+    "や": "列舉（非窮盡），「和」",
+    "という": "「所謂的〜」，用於引用說法或舉例說明",
+    "ものの": "「雖然〜」，書面逆接",
+    "ため": "表示原因或目的，「因為〜／為了〜」",
+    "にとって": "「對〜來說」，表示立場觀點"
+  },
+  "translations": [
+    [
+      {
+        "text": "提到過年後的應景活動就是新年首賣，但近年隨著線上化的普及，其樣貌也正大幅改變。",
+        "word": "伴う"
+      }
+    ],
+    [
+      {
+        "text": "一大早就在店門口排隊的顧客人數逐年減少，但從元旦當天就開始在線上接受福袋預約的零售業者卻急遽增加。",
+        "word": "ものの"
+      }
+    ],
+    [
+      {
+        "text": "不必親自跑一趟實體店面也能搶到熱門商品，又不受天氣或人潮影響，這樣的優點受到消費者肯定。",
+        "word": "確保する"
+      }
+    ],
+    [
+      {
+        "text": "不過，因為沒看到實物就購買，也不斷傳出商品和想像中不同的糾紛。",
+        "word": "想像する"
+      }
+    ],
+    [
+      {
+        "text": "儘管如此，各公司仍致力於完善退貨處理等措施以取得信賴，新年首賣的線上化預計今後將進一步加速。",
+        "word": "それにもかかわらず"
+      }
+    ],
+    [
+      {
+        "text": "特別對居住在外地的人來說，能平等取得都市熱門店家商品這一點，也是難以忽視的魅力。",
+        "word": "にとって"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜に伴って",
+      "note": "「伴隨〜」，同步變化"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜ものの",
+      "note": "「雖然〜」，書面逆接"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜にもかかわらず",
+      "note": "「儘管〜」，強逆接，較のに更書面"
+    }
+  ]
+}

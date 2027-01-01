@@ -1,0 +1,1200 @@
+{
+  "date": "2027-01-02",
+  "level": "n1_lite",
+  "title": "薬剤師不足をめぐる課題",
+  "text": "地方の薬局で薬剤師が足りず、処方箋を受け取っても数日待たされるケースが増えている。背景には、都市部に薬剤師が集中し、地方で採用してもすぐに辞めてしまうという悪循環がある。実際、ある山間部の町では、薬剤師不足を理由に薬局が閉院に追い込まれた例も報告されている。夜間や休日の対応を求められる業務の負担も大きく、若い世代には敬遠されがちだという。さらに、待遇面でも都市部の大手チェーンに見劣りすることが多く、人材の引き留めを一層難しくしている。行政は奨学金返還の支援などで地方勤務を促しているが、効果は限定的だという指摘もある。薬を受け取るまでの時間が患者の健康に直結する以上、小手先の対策にとどまらず、働き方そのものを見直す必要があるだろう。",
+  "tokens": [
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "薬局",
+      "basic_form": "薬局",
+      "reading": "やっきょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "薬剤師",
+      "basic_form": "薬剤師",
+      "reading": "やくざいし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "足りず",
+      "basic_form": "足りる",
+      "reading": "たりず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "処方箋",
+      "basic_form": "処方箋",
+      "reading": "しょほうせん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受け取って",
+      "basic_form": "受け取る",
+      "reading": "うけとって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "数日",
+      "basic_form": "数日",
+      "reading": "すうじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "待たされる",
+      "basic_form": "待つ",
+      "reading": "またされる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ケース",
+      "basic_form": "ケース",
+      "reading": "ケース",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "増えている",
+      "basic_form": "増える",
+      "reading": "ふえている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "薬剤師",
+      "basic_form": "薬剤師",
+      "reading": "やくざいし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "集中し",
+      "basic_form": "集中する",
+      "reading": "しゅうちゅうし",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地方",
+      "basic_form": "地方",
+      "reading": "ちほう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "採用して",
+      "basic_form": "採用する",
+      "reading": "さいようして",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "すぐに",
+      "basic_form": "すぐに",
+      "reading": "すぐに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "辞めてしまう",
+      "basic_form": "辞める",
+      "reading": "やめてしまう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "悪循環",
+      "basic_form": "悪循環",
+      "reading": "あくじゅんかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "山間部",
+      "basic_form": "山間部",
+      "reading": "さんかんぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "町",
+      "basic_form": "町",
+      "reading": "まち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "薬剤師不足",
+      "basic_form": "薬剤師不足",
+      "reading": "やくざいしぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "理由",
+      "basic_form": "理由",
+      "reading": "りゆう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "薬局",
+      "basic_form": "薬局",
+      "reading": "やっきょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "閉院",
+      "basic_form": "閉院",
+      "reading": "へいいん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "追い込まれた",
+      "basic_form": "追い込む",
+      "reading": "おいこまれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "例",
+      "basic_form": "例",
+      "reading": "れい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "報告されている",
+      "basic_form": "報告する",
+      "reading": "ほうこくされている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "夜間",
+      "basic_form": "夜間",
+      "reading": "やかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "休日",
+      "basic_form": "休日",
+      "reading": "きゅうじつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対応",
+      "basic_form": "対応",
+      "reading": "たいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "求められる",
+      "basic_form": "求める",
+      "reading": "もとめられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "業務",
+      "basic_form": "業務",
+      "reading": "ぎょうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "負担",
+      "basic_form": "負担",
+      "reading": "ふたん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大きく",
+      "basic_form": "大きい",
+      "reading": "おおきく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "若い",
+      "basic_form": "若い",
+      "reading": "わかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "世代",
+      "basic_form": "世代",
+      "reading": "せだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "敬遠されがち",
+      "basic_form": "敬遠する",
+      "reading": "けいえんされがち",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "さらに",
+      "basic_form": "さらに",
+      "reading": "さらに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "待遇面",
+      "basic_form": "待遇面",
+      "reading": "たいぐうめん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "都市部",
+      "basic_form": "都市部",
+      "reading": "としぶ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "大手チェーン",
+      "basic_form": "大手チェーン",
+      "reading": "おおてチェーン",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見劣りする",
+      "basic_form": "見劣りする",
+      "reading": "みおとりする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "多く",
+      "basic_form": "多い",
+      "reading": "おおく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人材",
+      "basic_form": "人材",
+      "reading": "じんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "引き留め",
+      "basic_form": "引き留め",
+      "reading": "ひきとめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "一層",
+      "basic_form": "一層",
+      "reading": "いっそう",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "難しく",
+      "basic_form": "難しい",
+      "reading": "むずかしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "している",
+      "basic_form": "する",
+      "reading": "している",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "行政",
+      "basic_form": "行政",
+      "reading": "ぎょうせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "奨学金返還",
+      "basic_form": "奨学金返還",
+      "reading": "しょうがくきんへんかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "支援",
+      "basic_form": "支援",
+      "reading": "しえん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "など",
+      "basic_form": "など",
+      "reading": "など",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "地方勤務",
+      "basic_form": "地方勤務",
+      "reading": "ちほうきんむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "促している",
+      "basic_form": "促す",
+      "reading": "うながしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "効果",
+      "basic_form": "効果",
+      "reading": "こうか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "限定的",
+      "basic_form": "限定的",
+      "reading": "げんていてき",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘",
+      "basic_form": "指摘",
+      "reading": "してき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "薬",
+      "basic_form": "薬",
+      "reading": "くすり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受け取る",
+      "basic_form": "受け取る",
+      "reading": "うけとる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "まで",
+      "basic_form": "まで",
+      "reading": "まで",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "時間",
+      "basic_form": "時間",
+      "reading": "じかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "患者",
+      "basic_form": "患者",
+      "reading": "かんじゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "健康",
+      "basic_form": "健康",
+      "reading": "けんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "直結する",
+      "basic_form": "直結する",
+      "reading": "ちょっけつする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "以上",
+      "basic_form": "以上",
+      "reading": "いじょう",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小手先",
+      "basic_form": "小手先",
+      "reading": "こてさき",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "対策",
+      "basic_form": "対策",
+      "reading": "たいさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とどまらず",
+      "basic_form": "とどまる",
+      "reading": "とどまらず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "働き方",
+      "basic_form": "働き方",
+      "reading": "はたらきかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "そのもの",
+      "basic_form": "そのもの",
+      "reading": "そのもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "見直す",
+      "basic_form": "見直す",
+      "reading": "みなおす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "必要",
+      "basic_form": "必要",
+      "reading": "ひつよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だろう",
+      "basic_form": "だろう",
+      "reading": "だろう",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "地方": {
+      "meaning": "地方、非都市地區"
+    },
+    "薬局": {
+      "meaning": "藥局"
+    },
+    "薬剤師": {
+      "meaning": "藥師"
+    },
+    "足りる": {
+      "meaning": "足夠"
+    },
+    "処方箋": {
+      "meaning": "處方箋"
+    },
+    "受け取る": {
+      "meaning": "領取、收到"
+    },
+    "数日": {
+      "meaning": "數日"
+    },
+    "待つ": {
+      "meaning": "等待"
+    },
+    "ケース": {
+      "meaning": "案例、情況"
+    },
+    "増える": {
+      "meaning": "增加"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "都市部": {
+      "meaning": "都市地區"
+    },
+    "集中する": {
+      "meaning": "集中"
+    },
+    "採用する": {
+      "meaning": "錄用、雇用"
+    },
+    "すぐに": {
+      "meaning": "馬上"
+    },
+    "辞める": {
+      "meaning": "辭職"
+    },
+    "悪循環": {
+      "meaning": "惡性循環"
+    },
+    "ある": {
+      "meaning": "有（動詞）；某個（連體詞）"
+    },
+    "実際": {
+      "meaning": "實際上"
+    },
+    "山間部": {
+      "meaning": "山區"
+    },
+    "町": {
+      "meaning": "城鎮"
+    },
+    "薬剤師不足": {
+      "meaning": "藥師短缺"
+    },
+    "理由": {
+      "meaning": "理由"
+    },
+    "閉院": {
+      "meaning": "（醫療機構）停業、關閉"
+    },
+    "追い込む": {
+      "meaning": "逼入、逼到（某種處境）"
+    },
+    "例": {
+      "meaning": "例子"
+    },
+    "報告する": {
+      "meaning": "報告、通報"
+    },
+    "夜間": {
+      "meaning": "夜間"
+    },
+    "休日": {
+      "meaning": "假日"
+    },
+    "対応": {
+      "meaning": "應對、處理"
+    },
+    "求める": {
+      "meaning": "要求、尋求"
+    },
+    "業務": {
+      "meaning": "業務、工作"
+    },
+    "負担": {
+      "meaning": "負擔"
+    },
+    "大きい": {
+      "meaning": "大的"
+    },
+    "若い": {
+      "meaning": "年輕的"
+    },
+    "世代": {
+      "meaning": "世代"
+    },
+    "敬遠する": {
+      "meaning": "敬而遠之、迴避"
+    },
+    "さらに": {
+      "meaning": "此外、更加"
+    },
+    "待遇面": {
+      "meaning": "待遇方面"
+    },
+    "大手チェーン": {
+      "meaning": "大型連鎖企業"
+    },
+    "見劣りする": {
+      "meaning": "相形見絀、比不上"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "多い": {
+      "meaning": "多的"
+    },
+    "人材": {
+      "meaning": "人才"
+    },
+    "引き留め": {
+      "meaning": "挽留"
+    },
+    "一層": {
+      "meaning": "更加、越發"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "行政": {
+      "meaning": "行政機關、政府"
+    },
+    "奨学金返還": {
+      "meaning": "獎學金償還"
+    },
+    "支援": {
+      "meaning": "支援、協助"
+    },
+    "地方勤務": {
+      "meaning": "在地方（非都市）任職"
+    },
+    "促す": {
+      "meaning": "促使、促進"
+    },
+    "効果": {
+      "meaning": "效果"
+    },
+    "限定的": {
+      "meaning": "有限的"
+    },
+    "指摘": {
+      "meaning": "指出的問題、指摘"
+    },
+    "薬": {
+      "meaning": "藥"
+    },
+    "時間": {
+      "meaning": "時間"
+    },
+    "患者": {
+      "meaning": "患者"
+    },
+    "健康": {
+      "meaning": "健康"
+    },
+    "直結する": {
+      "meaning": "直接相關、直接關係到"
+    },
+    "小手先": {
+      "meaning": "表面的、敷衍了事的手法"
+    },
+    "対策": {
+      "meaning": "對策"
+    },
+    "とどまる": {
+      "meaning": "停留、止於"
+    },
+    "働き方": {
+      "meaning": "工作方式"
+    },
+    "そのもの": {
+      "meaning": "本身"
+    },
+    "見直す": {
+      "meaning": "重新檢視"
+    },
+    "必要": {
+      "meaning": "必要"
+    },
+    "だろう": {
+      "meaning": "（推測）吧、大概"
+    }
+  },
+  "particles": {
+    "の": "表示所屬或修飾關係",
+    "で": "表示場所、方法或原因",
+    "が": "標示句子的主語",
+    "を": "標示動作的對象",
+    "も": "「也」，或表示「即使〜」的強調",
+    "という": "「所謂的〜」，用於引用說法",
+    "に": "表示對象、方向或轉變結果",
+    "は": "主題標記，表示句子的主題",
+    "や": "列舉（非窮盡），「和」",
+    "など": "表示「等等」，列舉例子",
+    "まで": "表示範圍的終點，「到〜為止」",
+    "以上": "「既然〜」，表示前提與理所當然的結論"
+  },
+  "translations": [
+    [
+      {
+        "text": "地方藥局藥師不足，即使拿到處方箋也常被要等上好幾天，這種情況正在增加。",
+        "word": "薬剤師"
+      }
+    ],
+    [
+      {
+        "text": "背後原因是藥師集中在都市，地方就算錄用了也很快辭職的惡性循環。",
+        "word": "悪循環"
+      }
+    ],
+    [
+      {
+        "text": "事實上，據報導某個山區城鎮的藥局，就因藥師不足被迫關閉。",
+        "word": "追い込む"
+      }
+    ],
+    [
+      {
+        "text": "需要因應夜間和假日看診的業務負擔也很大，據說因此容易被年輕世代迴避。",
+        "word": "敬遠する"
+      }
+    ],
+    [
+      {
+        "text": "此外，待遇方面也常不如都市的大型連鎖企業，使得留住人才更加困難。",
+        "word": "見劣りする"
+      }
+    ],
+    [
+      {
+        "text": "政府雖以獎學金償還補助等方式促進赴地方任職，但也有人指出效果有限。",
+        "word": "促す"
+      }
+    ],
+    [
+      {
+        "text": "既然拿到藥的時間直接關係到患者的健康，就不能只停留在表面的對策，而必須重新檢視工作方式本身。",
+        "word": "とどまる"
+      }
+    ]
+  ],
+  "grammar_notes": []
+}

@@ -1,0 +1,451 @@
+{
+  "date": "2027-01-02",
+  "level": "n5",
+  "title": "花屋で花を買った",
+  "text": "きょう、花屋さんに行きました。お正月の花がたくさんありました。きれいな赤い花を選んで、買いました。店員さんが「いい香りですね」と言いました。うちに帰って、花びんに入れました。部屋が花のいい香りでいっぱいになりました。",
+  "tokens": [
+    {
+      "surface_form": "きょう",
+      "basic_form": "今日",
+      "reading": "きょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "花屋さん",
+      "basic_form": "花屋",
+      "reading": "はなやさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行きました",
+      "basic_form": "行く",
+      "reading": "いきました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "お正月",
+      "basic_form": "お正月",
+      "reading": "おしょうがつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "たくさん",
+      "basic_form": "たくさん",
+      "reading": "たくさん",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "ありました",
+      "basic_form": "ある",
+      "reading": "ありました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "きれいな",
+      "basic_form": "きれい",
+      "reading": "きれいな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "赤い",
+      "basic_form": "赤い",
+      "reading": "あかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "選んで",
+      "basic_form": "選ぶ",
+      "reading": "えらんで",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "買いました",
+      "basic_form": "買う",
+      "reading": "かいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "店員さん",
+      "basic_form": "店員",
+      "reading": "てんいんさん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "いい",
+      "basic_form": "いい",
+      "reading": "いい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "香り",
+      "basic_form": "香り",
+      "reading": "かおり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "ね",
+      "basic_form": "ね",
+      "reading": "ね",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言いました",
+      "basic_form": "言う",
+      "reading": "いいました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "うち",
+      "basic_form": "うち",
+      "reading": "うち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "帰って",
+      "basic_form": "帰る",
+      "reading": "かえって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "花びん",
+      "basic_form": "花びん",
+      "reading": "かびん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "入れました",
+      "basic_form": "入れる",
+      "reading": "いれました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "部屋",
+      "basic_form": "部屋",
+      "reading": "へや",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "花",
+      "basic_form": "花",
+      "reading": "はな",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いい",
+      "basic_form": "いい",
+      "reading": "いい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "香り",
+      "basic_form": "香り",
+      "reading": "かおり",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "いっぱい",
+      "basic_form": "いっぱい",
+      "reading": "いっぱい",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なりました",
+      "basic_form": "なる",
+      "reading": "なりました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今日": {
+      "meaning": "今天"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "花屋": {
+      "meaning": "花店"
+    },
+    "お正月": {
+      "meaning": "新年、正月"
+    },
+    "花": {
+      "meaning": "花"
+    },
+    "たくさん": {
+      "meaning": "很多"
+    },
+    "ある": {
+      "meaning": "有（存在）"
+    },
+    "きれい": {
+      "meaning": "漂亮、乾淨"
+    },
+    "赤い": {
+      "meaning": "紅色的"
+    },
+    "選ぶ": {
+      "meaning": "選擇"
+    },
+    "買う": {
+      "meaning": "買"
+    },
+    "店員": {
+      "meaning": "店員"
+    },
+    "いい": {
+      "meaning": "好的"
+    },
+    "香り": {
+      "meaning": "香氣"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "うち": {
+      "meaning": "家"
+    },
+    "帰る": {
+      "meaning": "回去"
+    },
+    "花びん": {
+      "meaning": "花瓶"
+    },
+    "入れる": {
+      "meaning": "放入"
+    },
+    "部屋": {
+      "meaning": "房間"
+    },
+    "いっぱい": {
+      "meaning": "充滿、滿滿"
+    },
+    "なる": {
+      "meaning": "變成"
+    }
+  },
+  "particles": {
+    "に": "表示地點、對象或變化結果",
+    "が": "標示句子的主語",
+    "の": "表示所屬關係，或名詞修飾名詞",
+    "を": "標示動作的對象",
+    "で": "表示場所、方法或原因",
+    "と": "表示引用內容或並列",
+    "ね": "表示徵求同意或輕微感嘆，「對吧／呢」"
+  },
+  "translations": [
+    [
+      {
+        "text": "今天去了花店。",
+        "word": "花屋"
+      }
+    ],
+    [
+      {
+        "text": "有很多過年用的花。",
+        "word": "お正月"
+      }
+    ],
+    [
+      {
+        "text": "選了一朵漂亮的紅花買下來。",
+        "word": "選ぶ"
+      }
+    ],
+    [
+      {
+        "text": "店員說「很香呢」。",
+        "word": "香り"
+      }
+    ],
+    [
+      {
+        "text": "回家後把花插進花瓶裡。",
+        "word": "花びん"
+      }
+    ],
+    [
+      {
+        "text": "房間充滿了花的香氣。",
+        "word": "いっぱい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜に（時間/対象/到達点）",
+      "note": "表示時間點、動作對象、或到達的地點"
+    },
+    {
+      "sentence": 2,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜と（並列/一起）",
+      "note": "連接名詞表示「和」，或表示「跟誰一起」"
+    },
+    {
+      "sentence": 4,
+      "pattern": "動詞て形",
+      "note": "連接兩個動作（先後順序）、或用於て形句型（ている等）"
+    }
+  ]
+}

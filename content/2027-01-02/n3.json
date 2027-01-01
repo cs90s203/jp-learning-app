@@ -1,0 +1,929 @@
+{
+  "date": "2027-01-02",
+  "level": "n3",
+  "title": "書道を習い始めた理由",
+  "text": "今年の書き初めをきっかけに、書道を習い始めることにした。もともと字が下手で悩んでいたが、友人に「姿勢を正すだけでだいぶ変わるよ」と言われたのがきっかけだった。実際に教室に通ってみると、筆の持ち方や墨の量一つで線の太さが全く変わることに驚かされた。最初は思うような字が書けず落ち込むこともあったが、先生は「うまく書こうとしなくていい、楽しめばいい」と励ましてくれた。その言葉のおかげで肩の力が抜け、以前より字を書くこと自体が楽しく感じられるようになった。",
+  "tokens": [
+    {
+      "surface_form": "今年",
+      "basic_form": "今年",
+      "reading": "ことし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書き初め",
+      "basic_form": "書き初め",
+      "reading": "かきぞめ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "書道",
+      "basic_form": "書道",
+      "reading": "しょどう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "習い始める",
+      "basic_form": "習う",
+      "reading": "ならいはじめる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "した",
+      "basic_form": "する",
+      "reading": "した",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "もともと",
+      "basic_form": "もともと",
+      "reading": "もともと",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "字",
+      "basic_form": "字",
+      "reading": "じ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "下手",
+      "basic_form": "下手",
+      "reading": "へた",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "悩んでいた",
+      "basic_form": "悩む",
+      "reading": "なやんでいた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友人",
+      "basic_form": "友人",
+      "reading": "ゆうじん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "姿勢",
+      "basic_form": "姿勢",
+      "reading": "しせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "正す",
+      "basic_form": "正す",
+      "reading": "ただす",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だいぶ",
+      "basic_form": "だいぶ",
+      "reading": "だいぶ",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "変わる",
+      "basic_form": "変わる",
+      "reading": "かわる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "よ",
+      "basic_form": "よ",
+      "reading": "よ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言われた",
+      "basic_form": "言う",
+      "reading": "いわれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "きっかけ",
+      "basic_form": "きっかけ",
+      "reading": "きっかけ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だった",
+      "basic_form": "です",
+      "reading": "だった",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "実際",
+      "basic_form": "実際",
+      "reading": "じっさい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "教室",
+      "basic_form": "教室",
+      "reading": "きょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "通ってみる",
+      "basic_form": "通う",
+      "reading": "かよってみる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "筆",
+      "basic_form": "筆",
+      "reading": "ふで",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "持ち方",
+      "basic_form": "持ち方",
+      "reading": "もちかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "墨",
+      "basic_form": "墨",
+      "reading": "すみ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "量",
+      "basic_form": "量",
+      "reading": "りょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "一つ",
+      "basic_form": "一つ",
+      "reading": "ひとつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "線",
+      "basic_form": "線",
+      "reading": "せん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "太さ",
+      "basic_form": "太さ",
+      "reading": "ふとさ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "全く",
+      "basic_form": "全く",
+      "reading": "まったく",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "変わる",
+      "basic_form": "変わる",
+      "reading": "かわる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "驚かされた",
+      "basic_form": "驚く",
+      "reading": "おどろかされた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "最初",
+      "basic_form": "最初",
+      "reading": "さいしょ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思う",
+      "basic_form": "思う",
+      "reading": "おもう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ような",
+      "basic_form": "ような",
+      "reading": "ような",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "字",
+      "basic_form": "字",
+      "reading": "じ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書けず",
+      "basic_form": "書く",
+      "reading": "かけず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "落ち込む",
+      "basic_form": "落ち込む",
+      "reading": "おちこむ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あった",
+      "basic_form": "ある",
+      "reading": "あった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "「",
+      "basic_form": "「",
+      "reading": "「",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "うまく",
+      "basic_form": "うまい",
+      "reading": "うまく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "書こう",
+      "basic_form": "書く",
+      "reading": "かこう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "しなくて",
+      "basic_form": "する",
+      "reading": "しなくて",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いい",
+      "basic_form": "いい",
+      "reading": "いい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "楽しめば",
+      "basic_form": "楽しむ",
+      "reading": "たのしめば",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "いい",
+      "basic_form": "いい",
+      "reading": "いい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "」",
+      "basic_form": "」",
+      "reading": "」",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "励ましてくれた",
+      "basic_form": "励ます",
+      "reading": "はげましてくれた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "その",
+      "basic_form": "その",
+      "reading": "その",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "言葉",
+      "basic_form": "言葉",
+      "reading": "ことば",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "おかげで",
+      "basic_form": "おかげで",
+      "reading": "おかげで",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "肩",
+      "basic_form": "肩",
+      "reading": "かた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "力",
+      "basic_form": "力",
+      "reading": "ちから",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "抜け",
+      "basic_form": "抜ける",
+      "reading": "ぬけ",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "以前",
+      "basic_form": "以前",
+      "reading": "いぜん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "字",
+      "basic_form": "字",
+      "reading": "じ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "書く",
+      "basic_form": "書く",
+      "reading": "かく",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "自体",
+      "basic_form": "自体",
+      "reading": "じたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "楽しく",
+      "basic_form": "楽しい",
+      "reading": "たのしく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "感じられる",
+      "basic_form": "感じる",
+      "reading": "かんじられる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "ように",
+      "basic_form": "ように",
+      "reading": "ように",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なった",
+      "basic_form": "なる",
+      "reading": "なった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "今年": {
+      "meaning": "今年"
+    },
+    "書き初め": {
+      "meaning": "新年首次書法（書初）"
+    },
+    "きっかけ": {
+      "meaning": "契機、開端"
+    },
+    "書道": {
+      "meaning": "書法"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "習う": {
+      "meaning": "學習"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "もともと": {
+      "meaning": "本來、原本"
+    },
+    "字": {
+      "meaning": "字"
+    },
+    "下手": {
+      "meaning": "不擅長、笨拙"
+    },
+    "悩む": {
+      "meaning": "煩惱"
+    },
+    "友人": {
+      "meaning": "朋友"
+    },
+    "姿勢": {
+      "meaning": "姿勢"
+    },
+    "正す": {
+      "meaning": "端正、糾正"
+    },
+    "だいぶ": {
+      "meaning": "相當、很"
+    },
+    "変わる": {
+      "meaning": "改變"
+    },
+    "言う": {
+      "meaning": "說"
+    },
+    "実際": {
+      "meaning": "實際"
+    },
+    "教室": {
+      "meaning": "教室"
+    },
+    "通う": {
+      "meaning": "往返、通學"
+    },
+    "筆": {
+      "meaning": "毛筆"
+    },
+    "持ち方": {
+      "meaning": "拿法"
+    },
+    "墨": {
+      "meaning": "墨"
+    },
+    "量": {
+      "meaning": "量"
+    },
+    "一つ": {
+      "meaning": "一個"
+    },
+    "線": {
+      "meaning": "線條"
+    },
+    "太さ": {
+      "meaning": "粗細"
+    },
+    "全く": {
+      "meaning": "完全"
+    },
+    "驚く": {
+      "meaning": "驚訝"
+    },
+    "最初": {
+      "meaning": "一開始"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "落ち込む": {
+      "meaning": "沮喪"
+    },
+    "ある": {
+      "meaning": "有"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "うまい": {
+      "meaning": "厲害、做得好"
+    },
+    "書く": {
+      "meaning": "寫"
+    },
+    "いい": {
+      "meaning": "好的"
+    },
+    "楽しむ": {
+      "meaning": "享受"
+    },
+    "励ます": {
+      "meaning": "鼓勵"
+    },
+    "その": {
+      "meaning": "那個"
+    },
+    "言葉": {
+      "meaning": "話語"
+    },
+    "肩": {
+      "meaning": "肩膀"
+    },
+    "力": {
+      "meaning": "力量"
+    },
+    "抜ける": {
+      "meaning": "脫離、（力氣）放鬆"
+    },
+    "以前": {
+      "meaning": "以前"
+    },
+    "自体": {
+      "meaning": "本身"
+    },
+    "楽しい": {
+      "meaning": "開心的"
+    },
+    "感じる": {
+      "meaning": "感覺"
+    },
+    "なる": {
+      "meaning": "變成"
+    }
+  },
+  "particles": {
+    "の": "表示所屬或修飾關係",
+    "を": "標示動作的對象",
+    "に": "表示對象、時間點或變化結果",
+    "が": "標示句子的主語",
+    "で": "表示方法、手段、場所或原因；也作為斷定助動詞的連接形",
+    "や": "列舉（非窮盡），「和」",
+    "よ": "句尾語氣，提醒或告知對方新資訊",
+    "と": "表示引用內容，或條件「一〜就〜」",
+    "だけ": "表示限定，「只要〜」",
+    "ような": "表示「像〜一樣」的比喻或舉例",
+    "より": "表示比較的基準，「比起〜」",
+    "ように": "表示目標、期望的狀態變化，「變得〜」",
+    "おかげで": "「多虧〜」，正面原因歸因"
+  },
+  "translations": [
+    [
+      {
+        "text": "以今年的書初為契機，決定開始學習書法。",
+        "word": "きっかけ"
+      }
+    ],
+    [
+      {
+        "text": "原本因為字寫得不好而煩惱，朋友跟我說「光是端正姿勢就會差很多喔」，這就是契機。",
+        "word": "姿勢"
+      }
+    ],
+    [
+      {
+        "text": "實際去教室上課後，才驚訝地發現光是拿筆的方式和墨量，就能讓線條的粗細完全不同。",
+        "word": "驚く"
+      }
+    ],
+    [
+      {
+        "text": "一開始寫不出想要的字而感到沮喪，但老師鼓勵我說「不用想著寫得好，享受就好」。",
+        "word": "励ます"
+      }
+    ],
+    [
+      {
+        "text": "多虧了那句話，肩膀的力量放鬆了，比起以前，寫字這件事本身也變得讓人感到開心。",
+        "word": "おかげで"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜ことにする／〜ことになる",
+      "note": "決定／自然而然演變成的結果"
+    },
+    {
+      "sentence": 3,
+      "pattern": "〜ずに",
+      "note": "「不〜地」，書面的ない形替代"
+    },
+    {
+      "sentence": 4,
+      "pattern": "〜おかげで／〜せいで",
+      "note": "「多虧〜」／「都怪〜」，正負面歸因"
+    }
+  ]
+}

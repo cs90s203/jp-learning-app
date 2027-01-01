@@ -1,0 +1,372 @@
+{
+  "date": "2027-01-02",
+  "level": "n4_lite",
+  "title": "はじめての陶芸体験",
+  "text": "先週、はじめて陶芸教室に行ってみました。先生が作り方を丁寧に教えてくれました。粘土は思ったより柔らかくて、形を作るのが難しかったです。自分で作ったお茶碗は少し曲がっていましたが、とても嬉しかったです。",
+  "tokens": [
+    {
+      "surface_form": "先週",
+      "basic_form": "先週",
+      "reading": "せんしゅう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "はじめて",
+      "basic_form": "はじめて",
+      "reading": "はじめて",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "陶芸",
+      "basic_form": "陶芸",
+      "reading": "とうげい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "教室",
+      "basic_form": "教室",
+      "reading": "きょうしつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "行ってみました",
+      "basic_form": "行く",
+      "reading": "いってみました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "先生",
+      "basic_form": "先生",
+      "reading": "せんせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作り方",
+      "basic_form": "作り方",
+      "reading": "つくりかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "丁寧に",
+      "basic_form": "丁寧",
+      "reading": "ていねいに",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "教えてくれました",
+      "basic_form": "教える",
+      "reading": "おしえてくれました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "粘土",
+      "basic_form": "粘土",
+      "reading": "ねんど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "思った",
+      "basic_form": "思う",
+      "reading": "おもった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "より",
+      "basic_form": "より",
+      "reading": "より",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "柔らかくて",
+      "basic_form": "柔らかい",
+      "reading": "やわらかくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "形",
+      "basic_form": "形",
+      "reading": "かたち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作る",
+      "basic_form": "作る",
+      "reading": "つくる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "難しかった",
+      "basic_form": "難しい",
+      "reading": "むずかしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "自分",
+      "basic_form": "自分",
+      "reading": "じぶん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "作った",
+      "basic_form": "作る",
+      "reading": "つくった",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "お茶碗",
+      "basic_form": "お茶碗",
+      "reading": "おちゃわん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "少し",
+      "basic_form": "少し",
+      "reading": "すこし",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "曲がっていました",
+      "basic_form": "曲がる",
+      "reading": "まがっていました",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "とても",
+      "basic_form": "とても",
+      "reading": "とても",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "嬉しかった",
+      "basic_form": "嬉しい",
+      "reading": "うれしかった",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "先週": {
+      "meaning": "上星期"
+    },
+    "はじめて": {
+      "meaning": "第一次"
+    },
+    "陶芸": {
+      "meaning": "陶藝"
+    },
+    "教室": {
+      "meaning": "教室"
+    },
+    "行く": {
+      "meaning": "去"
+    },
+    "先生": {
+      "meaning": "老師"
+    },
+    "作り方": {
+      "meaning": "做法"
+    },
+    "丁寧": {
+      "meaning": "細心、仔細"
+    },
+    "教える": {
+      "meaning": "教"
+    },
+    "粘土": {
+      "meaning": "黏土"
+    },
+    "思う": {
+      "meaning": "覺得、認為"
+    },
+    "柔らかい": {
+      "meaning": "柔軟的"
+    },
+    "形": {
+      "meaning": "形狀"
+    },
+    "作る": {
+      "meaning": "做、製作"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "自分": {
+      "meaning": "自己"
+    },
+    "お茶碗": {
+      "meaning": "碗"
+    },
+    "少し": {
+      "meaning": "一點點"
+    },
+    "曲がる": {
+      "meaning": "彎曲"
+    },
+    "とても": {
+      "meaning": "非常"
+    },
+    "嬉しい": {
+      "meaning": "開心的"
+    }
+  },
+  "particles": {
+    "に": "表示對象或到達點、時間點",
+    "が": "標示句子的主語，句尾時也可表示轉折「但是」",
+    "を": "標示動作的對象",
+    "より": "表示比較的基準，「比起〜」",
+    "の": "將動詞子句名詞化，或表示所屬",
+    "で": "表示方法、手段或場所",
+    "は": "主題標記，表示句子的主題"
+  },
+  "translations": [
+    [
+      {
+        "text": "上星期第一次去嘗試了陶藝教室。",
+        "word": "陶芸"
+      }
+    ],
+    [
+      {
+        "text": "老師很仔細地教我做法。",
+        "word": "丁寧"
+      }
+    ],
+    [
+      {
+        "text": "黏土比想像中柔軟，要捏出形狀很困難。",
+        "word": "難しい"
+      }
+    ],
+    [
+      {
+        "text": "自己做的碗雖然有點歪，但非常開心。",
+        "word": "嬉しい"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜てみる",
+      "note": "嘗試做某事"
+    },
+    {
+      "sentence": 1,
+      "pattern": "〜てあげる／〜てくれる／〜てもらう",
+      "note": "授受表現（幫忙的方向性）"
+    }
+  ]
+}
