@@ -1,0 +1,254 @@
+{
+  "date": "2027-01-02",
+  "level": "n5_lite",
+  "title": "わたしのかばん",
+  "text": "わたしのかばんは青いです。小さくて軽いです。中に本とノートがあります。友達のかばんは赤いです。",
+  "tokens": [
+    {
+      "surface_form": "わたし",
+      "basic_form": "わたし",
+      "reading": "わたし",
+      "pos": "代名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かばん",
+      "basic_form": "かばん",
+      "reading": "かばん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "青い",
+      "basic_form": "青い",
+      "reading": "あおい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "小さくて",
+      "basic_form": "小さい",
+      "reading": "ちいさくて",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "軽い",
+      "basic_form": "軽い",
+      "reading": "かるい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "中",
+      "basic_form": "中",
+      "reading": "なか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "本",
+      "basic_form": "本",
+      "reading": "ほん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "ノート",
+      "basic_form": "ノート",
+      "reading": "ノート",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あります",
+      "basic_form": "ある",
+      "reading": "あります",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "友達",
+      "basic_form": "友達",
+      "reading": "ともだち",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "かばん",
+      "basic_form": "かばん",
+      "reading": "かばん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "赤い",
+      "basic_form": "赤い",
+      "reading": "あかい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "です",
+      "basic_form": "です",
+      "reading": "です",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "わたし": {
+      "meaning": "我"
+    },
+    "かばん": {
+      "meaning": "包包"
+    },
+    "青い": {
+      "meaning": "藍色的"
+    },
+    "小さい": {
+      "meaning": "小的"
+    },
+    "軽い": {
+      "meaning": "輕的"
+    },
+    "中": {
+      "meaning": "裡面"
+    },
+    "本": {
+      "meaning": "書"
+    },
+    "ノート": {
+      "meaning": "筆記本"
+    },
+    "ある": {
+      "meaning": "有（存在）"
+    },
+    "友達": {
+      "meaning": "朋友"
+    },
+    "赤い": {
+      "meaning": "紅色的"
+    }
+  },
+  "particles": {
+    "の": "表示所屬關係，相當於中文的「的」",
+    "は": "主題標記，表示句子的主題",
+    "に": "表示地點或時間",
+    "と": "表示並列，「和」",
+    "が": "標示句子的主語"
+  },
+  "translations": [
+    [
+      {
+        "text": "我的包包是藍色的。",
+        "word": "かばん"
+      }
+    ],
+    [
+      {
+        "text": "小小的，很輕。",
+        "word": "小さい"
+      }
+    ],
+    [
+      {
+        "text": "裡面有書和筆記本。",
+        "word": "ある"
+      }
+    ],
+    [
+      {
+        "text": "朋友的包包是紅色的。",
+        "word": "友達"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 0,
+      "pattern": "〜は〜です／〜ではありません",
+      "note": "「是」的肯定/否定敘述句"
+    },
+    {
+      "sentence": 0,
+      "pattern": "〜の（所屬/修飾）",
+      "note": "表示所屬關係，或名詞修飾名詞"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜と（並列/一起）",
+      "note": "連接名詞表示「和」，或表示「跟誰一起」"
+    },
+    {
+      "sentence": 2,
+      "pattern": "〜が（主語標記）",
+      "note": "標示句子的主語（與は的差異：新資訊/焦點 vs 主題）"
+    }
+  ]
+}

@@ -1,0 +1,1354 @@
+{
+  "date": "2027-01-02",
+  "level": "n1",
+  "title": "外国人材受け入れ拡大をめぐる議論",
+  "text": "少子高齢化による労働力不足を背景に、外国人材の受け入れ拡大をめぐる議論が活発化している。人手不足に直面する業界ほど歓迎の声が強く、即戦力となり得る人材の確保は急務だとされる。一方で、受け入れ体制の不備ゆえに、来日した労働者が劣悪な環境での就労を余儀なくされる事例も後を絶たない。技能実習制度の運用をめぐっては、人権侵害に当たる事例が国内外から指摘されてきた経緯もあり、抜本的な見直しなくして国際社会の信頼を得ることは難しい。言語や生活習慣の違いから生じる摩擦は、制度設計のみで解消できるものではなく、地域社会全体で向き合うべき課題である。人口減少という構造的な問題と相まって、この議論は単なる労働政策にとどまらず、日本社会のあり方そのものを問うものとなりつつある。拙速な制度変更は避けるべきだが、現状を座視するだけの姿勢もまた、責任ある対応とは言いがたい。",
+  "tokens": [
+    {
+      "surface_form": "少子高齢化",
+      "basic_form": "少子高齢化",
+      "reading": "しょうしこうれいか",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "による",
+      "basic_form": "による",
+      "reading": "による",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "労働力不足",
+      "basic_form": "労働力不足",
+      "reading": "ろうどうりょくぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "背景",
+      "basic_form": "背景",
+      "reading": "はいけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "外国人材",
+      "basic_form": "外国人材",
+      "reading": "がいこくじんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "受け入れ",
+      "basic_form": "受け入れ",
+      "reading": "うけいれ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "拡大",
+      "basic_form": "拡大",
+      "reading": "かくだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐる",
+      "basic_form": "めぐる",
+      "reading": "めぐる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "活発化している",
+      "basic_form": "活発化する",
+      "reading": "かっぱつかしている",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人手不足",
+      "basic_form": "人手不足",
+      "reading": "ひとでぶそく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "直面する",
+      "basic_form": "直面する",
+      "reading": "ちょくめんする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "業界",
+      "basic_form": "業界",
+      "reading": "ぎょうかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ほど",
+      "basic_form": "ほど",
+      "reading": "ほど",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "歓迎",
+      "basic_form": "歓迎",
+      "reading": "かんげい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "声",
+      "basic_form": "声",
+      "reading": "こえ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "強く",
+      "basic_form": "強い",
+      "reading": "つよく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "即戦力",
+      "basic_form": "即戦力",
+      "reading": "そくせんりょく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なり得る",
+      "basic_form": "なる",
+      "reading": "なりうる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "人材",
+      "basic_form": "人材",
+      "reading": "じんざい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "確保",
+      "basic_form": "確保",
+      "reading": "かくほ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "急務",
+      "basic_form": "急務",
+      "reading": "きゅうむ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "される",
+      "basic_form": "する",
+      "reading": "される",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "一方で",
+      "basic_form": "一方で",
+      "reading": "いっぽうで",
+      "pos": "接続詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "受け入れ体制",
+      "basic_form": "受け入れ体制",
+      "reading": "うけいれたいせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "不備",
+      "basic_form": "不備",
+      "reading": "ふび",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ゆえに",
+      "basic_form": "ゆえに",
+      "reading": "ゆえに",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "来日した",
+      "basic_form": "来日する",
+      "reading": "らいにちした",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "労働者",
+      "basic_form": "労働者",
+      "reading": "ろうどうしゃ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "劣悪な",
+      "basic_form": "劣悪",
+      "reading": "れつあくな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "環境",
+      "basic_form": "環境",
+      "reading": "かんきょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "就労",
+      "basic_form": "就労",
+      "reading": "しゅうろう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "余儀なくされる",
+      "basic_form": "余儀なくされる",
+      "reading": "よぎなくされる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "事例",
+      "basic_form": "事例",
+      "reading": "じれい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "後",
+      "basic_form": "後",
+      "reading": "あと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "絶たない",
+      "basic_form": "絶つ",
+      "reading": "たたない",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "技能実習制度",
+      "basic_form": "技能実習制度",
+      "reading": "ぎのうじっしゅうせいど",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "運用",
+      "basic_form": "運用",
+      "reading": "うんよう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "めぐっては",
+      "basic_form": "めぐる",
+      "reading": "めぐっては",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人権侵害",
+      "basic_form": "人権侵害",
+      "reading": "じんけんしんがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "当たる",
+      "basic_form": "当たる",
+      "reading": "あたる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "事例",
+      "basic_form": "事例",
+      "reading": "じれい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "国内外",
+      "basic_form": "国内外",
+      "reading": "こくないがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "指摘されてきた",
+      "basic_form": "指摘する",
+      "reading": "してきされてきた",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "経緯",
+      "basic_form": "経緯",
+      "reading": "けいい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり",
+      "basic_form": "ある",
+      "reading": "あり",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "抜本的な",
+      "basic_form": "抜本的",
+      "reading": "ばっぽんてきな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "見直し",
+      "basic_form": "見直し",
+      "reading": "みなおし",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "なくして",
+      "basic_form": "なくして",
+      "reading": "なくして",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "国際社会",
+      "basic_form": "国際社会",
+      "reading": "こくさいしゃかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "信頼",
+      "basic_form": "信頼",
+      "reading": "しんらい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "得る",
+      "basic_form": "得る",
+      "reading": "える",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "こと",
+      "basic_form": "こと",
+      "reading": "こと",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "難しい",
+      "basic_form": "難しい",
+      "reading": "むずかしい",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "言語",
+      "basic_form": "言語",
+      "reading": "げんご",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "や",
+      "basic_form": "や",
+      "reading": "や",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "生活習慣",
+      "basic_form": "生活習慣",
+      "reading": "せいかつしゅうかん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "違い",
+      "basic_form": "違い",
+      "reading": "ちがい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "から",
+      "basic_form": "から",
+      "reading": "から",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "生じる",
+      "basic_form": "生じる",
+      "reading": "しょうじる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "摩擦",
+      "basic_form": "摩擦",
+      "reading": "まさつ",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "制度設計",
+      "basic_form": "制度設計",
+      "reading": "せいどせっけい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "のみ",
+      "basic_form": "のみ",
+      "reading": "のみ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "解消できる",
+      "basic_form": "解消する",
+      "reading": "かいしょうできる",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "です",
+      "reading": "で",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なく",
+      "basic_form": "ない",
+      "reading": "なく",
+      "pos": "形容詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "地域社会",
+      "basic_form": "地域社会",
+      "reading": "ちいきしゃかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "全体",
+      "basic_form": "全体",
+      "reading": "ぜんたい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "で",
+      "basic_form": "で",
+      "reading": "で",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "向き合う",
+      "basic_form": "向き合う",
+      "reading": "むきあう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "べき",
+      "basic_form": "べき",
+      "reading": "べき",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "課題",
+      "basic_form": "課題",
+      "reading": "かだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "である",
+      "basic_form": "である",
+      "reading": "である",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "人口減少",
+      "basic_form": "人口減少",
+      "reading": "じんこうげんしょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "という",
+      "basic_form": "という",
+      "reading": "という",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "構造的な",
+      "basic_form": "構造的",
+      "reading": "こうぞうてきな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "問題",
+      "basic_form": "問題",
+      "reading": "もんだい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "相まって",
+      "basic_form": "相まる",
+      "reading": "あいまって",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "この",
+      "basic_form": "この",
+      "reading": "この",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "議論",
+      "basic_form": "議論",
+      "reading": "ぎろん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "単なる",
+      "basic_form": "単なる",
+      "reading": "たんなる",
+      "pos": "連体詞"
+    },
+    {
+      "surface_form": "労働政策",
+      "basic_form": "労働政策",
+      "reading": "ろうどうせいさく",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "に",
+      "basic_form": "に",
+      "reading": "に",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "とどまらず",
+      "basic_form": "とどまる",
+      "reading": "とどまらず",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "日本社会",
+      "basic_form": "日本社会",
+      "reading": "にほんしゃかい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "あり方",
+      "basic_form": "あり方",
+      "reading": "ありかた",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "そのもの",
+      "basic_form": "そのもの",
+      "reading": "そのもの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "問う",
+      "basic_form": "問う",
+      "reading": "とう",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "もの",
+      "basic_form": "もの",
+      "reading": "もの",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "なりつつある",
+      "basic_form": "なる",
+      "reading": "なりつつある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "拙速な",
+      "basic_form": "拙速",
+      "reading": "せっそくな",
+      "pos": "形容動詞"
+    },
+    {
+      "surface_form": "制度変更",
+      "basic_form": "制度変更",
+      "reading": "せいどへんこう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "避ける",
+      "basic_form": "避ける",
+      "reading": "さける",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "べき",
+      "basic_form": "べき",
+      "reading": "べき",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "だ",
+      "basic_form": "です",
+      "reading": "だ",
+      "pos": "助動詞"
+    },
+    {
+      "surface_form": "が",
+      "basic_form": "が",
+      "reading": "が",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "現状",
+      "basic_form": "現状",
+      "reading": "げんじょう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "を",
+      "basic_form": "を",
+      "reading": "を",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "座視する",
+      "basic_form": "座視する",
+      "reading": "ざしする",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "だけ",
+      "basic_form": "だけ",
+      "reading": "だけ",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "の",
+      "basic_form": "の",
+      "reading": "の",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "姿勢",
+      "basic_form": "姿勢",
+      "reading": "しせい",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "も",
+      "basic_form": "も",
+      "reading": "も",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "また",
+      "basic_form": "また",
+      "reading": "また",
+      "pos": "副詞"
+    },
+    {
+      "surface_form": "、",
+      "basic_form": "、",
+      "reading": "、",
+      "pos": "記号"
+    },
+    {
+      "surface_form": "責任",
+      "basic_form": "責任",
+      "reading": "せきにん",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "ある",
+      "basic_form": "ある",
+      "reading": "ある",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "対応",
+      "basic_form": "対応",
+      "reading": "たいおう",
+      "pos": "名詞"
+    },
+    {
+      "surface_form": "と",
+      "basic_form": "と",
+      "reading": "と",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "は",
+      "basic_form": "は",
+      "reading": "は",
+      "pos": "助詞"
+    },
+    {
+      "surface_form": "言いがたい",
+      "basic_form": "言う",
+      "reading": "いいがたい",
+      "pos": "動詞"
+    },
+    {
+      "surface_form": "。",
+      "basic_form": "。",
+      "reading": "。",
+      "pos": "記号"
+    }
+  ],
+  "vocab": {
+    "少子高齢化": {
+      "meaning": "少子高齡化"
+    },
+    "労働力不足": {
+      "meaning": "勞動力不足"
+    },
+    "背景": {
+      "meaning": "背景"
+    },
+    "外国人材": {
+      "meaning": "外籍人才"
+    },
+    "受け入れ": {
+      "meaning": "接納、接收"
+    },
+    "拡大": {
+      "meaning": "擴大"
+    },
+    "めぐる": {
+      "meaning": "圍繞"
+    },
+    "議論": {
+      "meaning": "討論、議論"
+    },
+    "活発化する": {
+      "meaning": "變得活躍、白熱化"
+    },
+    "人手不足": {
+      "meaning": "人手不足"
+    },
+    "直面する": {
+      "meaning": "面臨、面對"
+    },
+    "業界": {
+      "meaning": "業界"
+    },
+    "歓迎": {
+      "meaning": "歡迎"
+    },
+    "声": {
+      "meaning": "聲音、意見"
+    },
+    "強い": {
+      "meaning": "強的"
+    },
+    "即戦力": {
+      "meaning": "即戰力（立即能上手的人才）"
+    },
+    "なる": {
+      "meaning": "變成"
+    },
+    "人材": {
+      "meaning": "人才"
+    },
+    "確保": {
+      "meaning": "確保"
+    },
+    "急務": {
+      "meaning": "當務之急"
+    },
+    "する": {
+      "meaning": "做"
+    },
+    "一方で": {
+      "meaning": "另一方面"
+    },
+    "受け入れ体制": {
+      "meaning": "接納體制"
+    },
+    "不備": {
+      "meaning": "不完善、缺失"
+    },
+    "来日する": {
+      "meaning": "來日本"
+    },
+    "労働者": {
+      "meaning": "勞工"
+    },
+    "劣悪": {
+      "meaning": "惡劣"
+    },
+    "環境": {
+      "meaning": "環境"
+    },
+    "就労": {
+      "meaning": "就業、工作"
+    },
+    "余儀なくされる": {
+      "meaning": "被迫〜（不得不）"
+    },
+    "事例": {
+      "meaning": "案例"
+    },
+    "後": {
+      "meaning": "之後"
+    },
+    "絶つ": {
+      "meaning": "斷絕、杜絕"
+    },
+    "技能実習制度": {
+      "meaning": "技能實習制度"
+    },
+    "運用": {
+      "meaning": "運用、施行"
+    },
+    "人権侵害": {
+      "meaning": "侵犯人權"
+    },
+    "当たる": {
+      "meaning": "相當於、符合"
+    },
+    "国内外": {
+      "meaning": "國內外"
+    },
+    "指摘する": {
+      "meaning": "指出"
+    },
+    "経緯": {
+      "meaning": "來龍去脈、經過"
+    },
+    "ある": {
+      "meaning": "有"
+    },
+    "抜本的": {
+      "meaning": "根本性的"
+    },
+    "見直し": {
+      "meaning": "重新檢視"
+    },
+    "国際社会": {
+      "meaning": "國際社會"
+    },
+    "信頼": {
+      "meaning": "信賴"
+    },
+    "得る": {
+      "meaning": "獲得"
+    },
+    "こと": {
+      "meaning": "事情（形式名詞）"
+    },
+    "難しい": {
+      "meaning": "困難的"
+    },
+    "言語": {
+      "meaning": "語言"
+    },
+    "生活習慣": {
+      "meaning": "生活習慣"
+    },
+    "違い": {
+      "meaning": "差異"
+    },
+    "生じる": {
+      "meaning": "產生"
+    },
+    "摩擦": {
+      "meaning": "摩擦"
+    },
+    "制度設計": {
+      "meaning": "制度設計"
+    },
+    "解消する": {
+      "meaning": "消除、解決"
+    },
+    "もの": {
+      "meaning": "東西、事物（形式名詞）"
+    },
+    "ない": {
+      "meaning": "沒有、不是"
+    },
+    "地域社会": {
+      "meaning": "地方社會、社區"
+    },
+    "全体": {
+      "meaning": "整體"
+    },
+    "向き合う": {
+      "meaning": "面對"
+    },
+    "べき": {
+      "meaning": "應該"
+    },
+    "課題": {
+      "meaning": "課題、待解決的問題"
+    },
+    "である": {
+      "meaning": "（書面語）是"
+    },
+    "人口減少": {
+      "meaning": "人口減少"
+    },
+    "構造的": {
+      "meaning": "結構性的"
+    },
+    "問題": {
+      "meaning": "問題"
+    },
+    "相まる": {
+      "meaning": "（與〜）相結合"
+    },
+    "この": {
+      "meaning": "這個"
+    },
+    "単なる": {
+      "meaning": "單純的、僅僅是"
+    },
+    "労働政策": {
+      "meaning": "勞動政策"
+    },
+    "とどまる": {
+      "meaning": "停留、止於"
+    },
+    "日本社会": {
+      "meaning": "日本社會"
+    },
+    "あり方": {
+      "meaning": "應有的樣貌、狀態"
+    },
+    "そのもの": {
+      "meaning": "本身"
+    },
+    "問う": {
+      "meaning": "質問、追問"
+    },
+    "拙速": {
+      "meaning": "操之過急、欠缺周全"
+    },
+    "制度変更": {
+      "meaning": "制度變更"
+    },
+    "避ける": {
+      "meaning": "避免"
+    },
+    "現状": {
+      "meaning": "現狀"
+    },
+    "座視する": {
+      "meaning": "坐視不管"
+    },
+    "姿勢": {
+      "meaning": "姿態、態度"
+    },
+    "また": {
+      "meaning": "又、同時"
+    },
+    "責任": {
+      "meaning": "責任"
+    },
+    "対応": {
+      "meaning": "應對、處理"
+    },
+    "言う": {
+      "meaning": "說"
+    }
+  },
+  "particles": {
+    "による": "表示原因或依據，「由於〜」",
+    "を": "標示動作的對象",
+    "に": "表示對象、方向或轉變結果",
+    "の": "表示所屬或修飾關係",
+    "が": "標示句子的主語",
+    "ほど": "表示程度，「越〜越〜」的比較基準",
+    "と": "表示引用內容，或「成為〜」的結果",
+    "は": "主題標記，表示句子的主題",
+    "ゆえに": "「因為〜」，書面語的原因表現",
+    "で": "表示場所、方法或原因；也作斷定助動詞的連接形",
+    "も": "「也」",
+    "なくして": "「沒有〜的話」，書面語的條件表現",
+    "や": "列舉（非窮盡），「和」",
+    "から": "表示起點或原因，「從〜／因為〜」",
+    "のみ": "「僅僅、只」，書面語的限定表現",
+    "べき": "「應該〜」，義務/建議的較強語氣",
+    "という": "「所謂的〜」，用於引用說法"
+  },
+  "translations": [
+    [
+      {
+        "text": "在少子高齡化導致勞動力不足的背景下，關於擴大接納外籍人才的討論日趨熱烈。",
+        "word": "外国人材"
+      }
+    ],
+    [
+      {
+        "text": "越是面臨人手不足的行業，歡迎的聲音就越強烈，確保能立即上手的人才被視為當務之急。",
+        "word": "即戦力"
+      }
+    ],
+    [
+      {
+        "text": "另一方面，由於接納體制的不完善，來日勞工被迫在惡劣環境下工作的案例也屢見不鮮。",
+        "word": "余儀なくされる"
+      }
+    ],
+    [
+      {
+        "text": "關於技能實習制度的運用，一直有國內外指出其存在侵犯人權的案例，若不從根本上檢討，要贏得國際社會的信賴恐怕很難。",
+        "word": "見直し"
+      }
+    ],
+    [
+      {
+        "text": "由語言和生活習慣差異所產生的摩擦，並非光靠制度設計就能解決，而是整個地方社會都應面對的課題。",
+        "word": "摩擦"
+      }
+    ],
+    [
+      {
+        "text": "與人口減少這一結構性問題相結合，這場討論已不僅止於勞動政策，而逐漸演變成對日本社會本身樣貌的叩問。",
+        "word": "相まって"
+      }
+    ],
+    [
+      {
+        "text": "操之過急的制度變更應該避免，但對現狀坐視不管的態度，也很難說是負責任的應對方式。",
+        "word": "座視する"
+      }
+    ]
+  ],
+  "grammar_notes": [
+    {
+      "sentence": 2,
+      "pattern": "〜を余儀なくされる",
+      "note": "「被迫〜」，書面被動"
+    },
+    {
+      "sentence": 5,
+      "pattern": "〜と相まって",
+      "note": "「與〜相結合」，書面因果"
+    }
+  ]
+}
